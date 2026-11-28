@@ -1914,7 +1914,7 @@
 {"key": "rapidaccelerationpartnersraprapflow", "verdict": "keep", "reason_code": "", "reason": "curated source", "by": "rules"}
 {"key": "rapidhvacsolutionsprivatelimited", "verdict": "remove", "reason_code": "traditional", "reason": "reviewed", "by": "review"}
 {"key": "rapidrugsprivatelimited", "verdict": "keep", "reason_code": "", "reason": "reviewed", "name": "Rapidrugs", "sector": "Healthtech & Biotech", "tagline": "Drug solubility and bioavailability technology", "by": "review"}
-{"key": "rapteeenergyprivatelimited", "verdict": "keep", "reason_code": "", "reason": "strong signals: funded, hiring, tech x1", "by": "rules"}
+{"key": "rapteeenergyprivatelimited", "verdict": "remove", "reason_code": "other", "reason": "Duplicate of Raptee.HV (same company, older site)", "by": "review"}
 {"key": "rapteehv", "verdict": "keep", "reason_code": "", "reason": "curated source", "by": "rules"}
 {"key": "raptvisiontechnologyprivatelimited", "verdict": "remove", "reason_code": "traditional", "reason": "services: website development", "by": "rules"}
 {"key": "rasaailabsjkvresearchprivatelimited", "verdict": "keep", "reason_code": "", "reason": "curated source", "by": "rules"}
@@ -2795,3 +2795,90 @@
 {"key": "zybeaktechnologiesprivatelimited", "verdict": "remove", "reason_code": "services", "reason": "reviewed", "by": "review"}
 {"key": "zyenalabstechnologiesprivatelimited", "verdict": "keep", "reason_code": "", "reason": "reviewed", "name": "ZyenaLABS", "sector": "SaaS & Enterprise", "tagline": "Industry-specific AR/VR and AI mobile products", "by": "review"}
 {"key": "zyliqzyliqinc", "verdict": "keep", "reason_code": "", "reason": "curated source", "by": "rules"}
+{"key": "neomotionassistivesolutionsprivatelimited", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Healthtech & Biotech", "name": "NeoMotion", "tagline": "Personalised wheelchairs and motorised add-ons for wheelchair users"}
+{"key": "pibeamlabsprivatelimited", "by": "review", "verdict": "remove", "reason_code": "pending", "reason": "Identity check pending in sheet"}
+{"key": "inventionlabsengineeringproductsprivatelimited", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Healthtech & Biotech", "name": "Invention Labs (Avaz)", "tagline": "Avaz, a communication app for non-verbal children"}
+{"key": "docsappphasorztechnologiesprivatelimited", "by": "review", "verdict": "remove", "reason_code": "other", "reason": "DocsApp was acquired; brand no longer operates"}
+{"key": "dhvaniresearchdevelopmentsolutionprivatelimited", "by": "review", "verdict": "remove", "reason_code": "no_profile", "reason": "No description on record"}
+{"key": "intellizonenergyprivatelimited", "by": "review", "verdict": "remove", "reason_code": "no_profile", "reason": "No description on record"}
+{"key": "tangoeye", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "AI & Data", "name": "Tango Eye", "tagline": "Real-time AI analytics and insights for retail stores"}
+{"key": "infomicrofin", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Fintech", "name": "infoMicroFin", "tagline": "SaaS banking platform for microfinance and financial institutions"}
+{"key": "authlink", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "SaaS & Enterprise", "name": "Authlink", "tagline": "Gives each product unit a digital identity for brands"}
+{"key": "customerlabsinc", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "SaaS & Enterprise", "name": "CustomerLabs", "tagline": "Customer data and marketing stack for SMB marketers"}
+{"key": "saravanangroupofcompanies", "by": "review", "verdict": "remove", "reason_code": "pending", "reason": "Identity check pending in sheet"}
+{"key": "creativewebgraphicsolutionsllc", "by": "review", "verdict": "remove", "reason_code": "services", "reason": "Website design service"}
+{"key": "contus", "by": "review", "verdict": "remove", "reason_code": "services", "reason": "IT services company"}
+{"key": "bairo", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Healthtech & Biotech", "name": "Bairo", "tagline": "Communication software for healthcare teams"}
+{"key": "mocdoc", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Healthtech & Biotech", "name": "MocDoc", "tagline": "Clinic and hospital management software"}
+{"key": "saasworthy", "by": "review", "verdict": "remove", "reason_code": "pending", "reason": "Identity check pending in sheet"}
+{"key": "saksyas", "by": "review", "verdict": "remove", "reason_code": "thin", "reason": "No concrete product described"}
+{"key": "mirrar", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "SaaS & Enterprise", "name": "MirrAR", "tagline": "AR virtual try-on for online jewellery shoppers"}
+{"key": "flicknexs", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Media, Gaming & Content", "name": "Flicknexs", "tagline": "White-label video streaming platforms for OTT businesses"}
+{"key": "melsscrm", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "SaaS & Enterprise", "name": "Melss CRM", "tagline": "Cloud CRM for sales and customer management"}
+{"key": "atatus", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Developer Tools", "name": "Atatus", "tagline": "Full-stack observability and application performance monitoring"}
+{"key": "symmetriq", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Media, Gaming & Content", "name": "Symmetriq", "tagline": "AI revenue management platform for media companies"}
+{"key": "referralyogi", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "SaaS & Enterprise", "name": "Referralyogi", "tagline": "Customer advocacy and referral marketing platform"}
+{"key": "asteorsoftware", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Developer Tools", "name": "Asteor Software", "tagline": "Maker of Techcello, a framework for building SaaS apps"}
+{"key": "zaartechnologies", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Proptech & Construction", "name": "ZAAR", "tagline": "Field app for construction teams"}
+{"key": "oneglobesystems", "by": "review", "verdict": "remove", "reason_code": "services", "reason": "Systems integration company"}
+{"key": "eventozo", "by": "review", "verdict": "remove", "reason_code": "thin", "reason": "No concrete product described"}
+{"key": "happisales", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "SaaS & Enterprise", "name": "Happisales", "tagline": "Field sales and field-force automation software"}
+{"key": "visitdesk", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "SaaS & Enterprise", "name": "Visitdesk", "tagline": "Visitor management system for offices"}
+{"key": "cloudpencilsprivatelimited", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "SaaS & Enterprise", "name": "Cloud Pencils", "tagline": "Cloud ERP for small manufacturers, retailers and traders"}
+{"key": "clofusinnovations", "by": "review", "verdict": "remove", "reason_code": "thin", "reason": "Generic AI and robotics solutions for clients"}
+{"key": "pitchworks", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Fintech", "name": "PitchWorks", "tagline": "Platform for angels and VCs to collaborate and invest in startups"}
+{"key": "finateltechnologies", "by": "review", "verdict": "remove", "reason_code": "services", "reason": "Software development services"}
+{"key": "opteamizecloudsolutionspvtltd", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "HR & Work", "name": "Opteamize", "tagline": "Resource management platform for IT services firms"}
+{"key": "gibbous", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "HR & Work", "name": "Gibbous", "tagline": "HR and payroll automation software"}
+{"key": "bizsol", "by": "review", "verdict": "remove", "reason_code": "services", "reason": "ERP and CRM services"}
+{"key": "beyondgriptechnologysolutions", "by": "review", "verdict": "remove", "reason_code": "services", "reason": "IT services"}
+{"key": "growsmartsmbsolutions", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "SaaS & Enterprise", "name": "GrowSmart", "tagline": "SaaS ERP for small businesses"}
+{"key": "softborne", "by": "review", "verdict": "remove", "reason_code": "services", "reason": "Product development services"}
+{"key": "jkltechnologies", "by": "review", "verdict": "remove", "reason_code": "thin", "reason": "No concrete product described"}
+{"key": "easeroom", "by": "review", "verdict": "remove", "reason_code": "pending", "reason": "Identity check pending in sheet"}
+{"key": "joojisoftware", "by": "review", "verdict": "remove", "reason_code": "thin", "reason": "No concrete product described"}
+{"key": "atworks", "by": "review", "verdict": "remove", "reason_code": "other", "reason": "Entrepreneur support programme, not a startup"}
+{"key": "fnplusclub", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Edtech", "name": "Fnplus Club", "tagline": "Portfolios that prove what learners know beyond their degrees"}
+{"key": "akonect", "by": "review", "verdict": "remove", "reason_code": "pending", "reason": "Identity check pending in sheet"}
+{"key": "solidtrusttechnologiesindiapvtltd", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Edtech", "name": "SolidTrust Technologies", "tagline": "Concept-based learning software for Industry 4.0 using IoT"}
+{"key": "infomegatechnologies", "by": "review", "verdict": "remove", "reason_code": "services", "reason": "IT consulting"}
+{"key": "franc", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "AI & Data", "name": "Franc", "tagline": "No-code AI applications for business operations"}
+{"key": "clsslabs", "by": "review", "verdict": "remove", "reason_code": "thin", "reason": "No concrete product described"}
+{"key": "niqotin", "by": "review", "verdict": "remove", "reason_code": "services", "reason": "Enterprise application services"}
+{"key": "atiumsports", "by": "review", "verdict": "remove", "reason_code": "thin", "reason": "No concrete product described"}
+{"key": "caringelderstechnology", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Healthtech & Biotech", "name": "CaringElders", "tagline": "Software for home health agencies"}
+{"key": "fourcuptechnologies", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Edtech", "name": "Fourcup Technologies", "tagline": "Edtech software for schools and learners"}
+{"key": "ifreetools", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "SaaS & Enterprise", "name": "iFreeTools", "tagline": "Free CRM and custom business apps"}
+{"key": "buffetbee", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "SaaS & Enterprise", "name": "Buffetbee", "tagline": "Restaurant management software"}
+{"key": "lektz", "by": "review", "verdict": "remove", "reason_code": "pending", "reason": "Identity check pending in sheet"}
+{"key": "brammaa", "by": "review", "verdict": "remove", "reason_code": "services", "reason": "Consulting, web and marketing services"}
+{"key": "rootquotient", "by": "review", "verdict": "remove", "reason_code": "services", "reason": "Product engineering studio"}
+{"key": "cloobottechlabs", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "AI & Data", "name": "Cloobot", "tagline": "AI agent platform for enterprise workflows"}
+{"key": "dreaminfinitytechnologyezbillpaymyrental", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Fintech", "name": "DreamInfinity", "tagline": "EZBillPay payment gateway and MyRental tenant management"}
+{"key": "entellusindustries", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Deeptech & Hardware", "name": "Entellus Industries", "tagline": "Rare-earth magnet materials: NdPr metal, alloys and powders"}
+{"key": "jhana", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "AI & Data", "name": "Jhana", "tagline": "AI research and drafting assistant for Indian lawyers"}
+{"key": "meghvaahan", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Space & Defence", "name": "MeghVaahan", "tagline": "UAVs and aircraft and spacecraft systems"}
+{"key": "taxinamobility", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Mobility & EV", "name": "Taxina Mobility", "tagline": "Zero-commission taxi app for drivers"}
+{"key": "sweetkaramcoffeesweetkaramcoffeeindiaprivatelimited", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Consumer & D2C", "name": "Sweet Karam Coffee", "tagline": "D2C brand for South Indian snacks, sweets and filter coffee"}
+{"key": "tradesalatradesalatechnologiespvtltd", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Consumer & D2C", "name": "Tradesala", "tagline": "Online marketplace for Indian products"}
+{"key": "60plusindia", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Healthtech & Biotech", "name": "60Plus India", "tagline": "At-home doctor, nurse and physio visits for seniors"}
+{"key": "aeroinspacetech", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Space & Defence", "name": "Aeroin SpaceTech", "tagline": "Balloon-launched rockets for low-cost payloads to space"}
+{"key": "cosmicsoulprivatelimited", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "AI & Data", "name": "Cosmic Soul", "tagline": "CPU-native AI models for private, offline use"}
+{"key": "cookrcloudifytechnologiesprivatelimited", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Agritech & Food", "name": "Cookr", "tagline": "App for homemade meals from neighbourhood home cooks"}
+{"key": "watsanenvirotechprivatelimited", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Climate & Energy", "name": "Watsan Envirotech", "tagline": "Low-cost water filters and sanitation products"}
+{"key": "holowarejaikrishnatechnologyprivatelimited", "by": "review", "verdict": "remove", "reason_code": "other", "reason": "Duplicate of an existing listing"}
+{"key": "radiantdesign", "by": "review", "verdict": "remove", "reason_code": "other", "reason": "Duplicate of an existing listing"}
+{"key": "karuvi", "by": "review", "verdict": "remove", "reason_code": "other", "reason": "Excluded in sheet review"}
+{"key": "asksolique", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "AI & Data", "name": "AskSolique", "tagline": "AI workspace for tax and regulatory professionals"}
+{"key": "gosenseai", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Cybersecurity", "name": "GoSense.ai", "tagline": "AI security for mobile banking and fintech apps"}
+{"key": "flexiprops", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Fintech", "name": "flexiProps", "tagline": "Wealth operating system for independent wealth managers"}
+{"key": "onebookzenpivotventurestudioprivatelimited", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "SaaS & Enterprise", "name": "Onebook", "tagline": "Cloud ERP for Indian SMEs"}
+{"key": "lystloc", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "HR & Work", "name": "Lystloc", "tagline": "Field-force tracking, attendance and task app"}
+{"key": "huntyourtribe", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "HR & Work", "name": "HuntYourTribe", "tagline": "Lightweight AI applicant tracking for small hiring teams"}
+{"key": "rewinhealthrezovtechnologiespvtltd", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Healthtech & Biotech", "name": "Rewin Health", "tagline": "AI, VR and sensor-based rehabilitation platform"}
+{"key": "piqotechsoftwaresolutionscryotos", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "SaaS & Enterprise", "name": "Cryotos", "tagline": "AI maintenance management (CMMS) software"}
+{"key": "tutelarsolutionsprivatelimited", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Fintech", "name": "Tutelar", "tagline": "Fraud and risk management for transactions"}
+{"key": "teralumensolutions", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Deeptech & Hardware", "name": "TeraLumen", "tagline": "Terahertz imaging for defect detection and coating measurement"}
+{"key": "rapteehvrapteeenergy", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Mobility & EV", "name": "Raptee.HV", "tagline": "High-voltage electric motorcycles with car-grade charging"}
+{"key": "theeplanecompany", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Mobility & EV", "name": "The ePlane Company", "tagline": "Electric air taxis (eVTOL)"}
+{"key": "elementsenergy", "by": "review", "verdict": "keep", "reason_code": "", "reason": "reviewed (New startups tab)", "sector": "Climate & Energy", "name": "Elements Energy", "tagline": "Energy intelligence platform for grid and building data"}

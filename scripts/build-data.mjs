@@ -3,6 +3,7 @@
 //   data/source/startups.csv        raw export of the shared Google Sheet's "Startups" tab (npm run sync-data)
 //   data/source/cleaning.csv        the sheet's "Cleaning results" tab: liveness / location check per company
 //   data/source/exclusions.csv      the sheet's "Exclusions" tab: rows archived after review
+//   data/source/new-startups.csv    the sheet's "New startups" tab: additions not yet merged into "Startups"
 //   data/curation/decisions.jsonl   one curation decision per company (keep / remove / review)
 //   data/localities.json            canonical Chennai neighbourhoods with centroids + aliases
 //   public/logos/*.png              self-hosted logos (npm run fetch-logos)
@@ -217,6 +218,11 @@ function loadLiveness() {
       map.set(companyKey(row.Company), { bucket: "3 REMOVE", reason: clean(row["Evidence & removal basis"]) });
     }
   }
+  for (const row of loadCsv("data/source/new-startups.csv")) {
+    if (!row.Company) continue;
+    const bucket = /^(1 )?clean/i.test(row.Bucket ?? "") ? "1 CLEAN" : /dupe|excluded/i.test(row.Bucket ?? "") ? "3 REMOVE" : "PENDING";
+    if (!map.has(companyKey(row.Company))) map.set(companyKey(row.Company), { bucket, reason: clean(row.Reason) });
+  }
   return map;
 }
 
@@ -224,7 +230,9 @@ function main() {
   const localities = JSON.parse(read("data/localities.json"));
   const decisions = loadDecisions();
   const liveness = loadLiveness();
-  const { data: rows } = Papa.parse(read("data/source/startups.csv"), { header: true, skipEmptyLines: true });
+  const { data: mainRows } = Papa.parse(read("data/source/startups.csv"), { header: true, skipEmptyLines: true });
+  const seenKeys = new Set(mainRows.map((row) => companyKey(clean(row.Company))));
+  const rows = [...mainRows, ...loadCsv("data/source/new-startups.csv").filter((row) => !seenKeys.has(companyKey(clean(row.Company))))];
 
   const report = { generatedAt: new Date().toISOString(), totalRows: rows.length, kept: 0, removed: {}, review: [], uncurated: [], problems: [] };
   const companies = [];
@@ -311,20 +319,35 @@ function main() {
     });
   }
 
-  // Same website = same company listed twice (legal name + brand name). Keep the fuller row.
-  const bestBySite = new Map();
+  // Same company listed twice (legal name + brand name, or a second row from another tab).
+  // Matched on website, or on the brand core of the name within the same sector.
+  // The row with a pin and logo wins; empty fields are filled from the duplicate.
+  const coreName = (name) => name.toLowerCase().replace(/\([^)]*\)/g, " ").replace(/\b(the|private|pvt|limited|ltd|llp|opc|india|technologies|technology|tech|energy|labs|solutions|systems|innovations|company|inc|ai)\b/g, " ").replace(/[^a-z0-9]+/g, "");
+  const score = (c) => (c.lat != null ? 1000 : 0) + (c.logo ? 100 : 0) + (c.tagline ? 20 : 0) + c._filled;
+  const groups = new Map();
+  const groupOf = new Map();
   for (const company of companies) {
-    if (!company._site) continue;
-    const best = bestBySite.get(company._site);
-    if (!best || company._filled > best._filled || (company._filled === best._filled && company.name.length < best.name.length)) {
-      bestBySite.set(company._site, company);
-    }
+    const keys = [company._site && `site:${company._site}`, coreName(company.name).length >= 4 && `name:${company.sector}:${coreName(company.name)}`].filter(Boolean);
+    let group = keys.map((k) => groups.get(k)).find(Boolean);
+    if (!group) group = [];
+    group.push(company);
+    for (const k of keys) groups.set(k, group);
+    groupOf.set(company, group);
   }
-  const deduped = companies.filter((company) => {
-    const best = company._site ? bestBySite.get(company._site) : company;
-    if (best !== company) report.problems.push(`${company.legalName || company.name}: same website as ${best.legalName || best.name} — merged`);
-    return best === company;
-  });
+  const deduped = [];
+  for (const group of new Set(groupOf.values())) {
+    const [best, ...rest] = [...group].sort((a, b) => score(b) - score(a) || a.name.length - b.name.length);
+    for (const other of rest) {
+      for (const field of ["tagline", "description", "careersUrl", "hiringNote", "funding", "founders", "teamSize", "incubator", "website", "logo"]) {
+        if (!best[field] && other[field]) best[field] = other[field];
+      }
+      if (!best.founded && other.founded) best.founded = other.founded;
+      best.funded ||= other.funded;
+      best.scaleup ||= other.scaleup;
+      report.problems.push(`${other.legalName || other.name}: duplicate of ${best.legalName || best.name} — merged`);
+    }
+    deduped.push(best);
+  }
   companies.length = 0;
   for (const { _site, _filled, ...company } of deduped) companies.push(company);
 

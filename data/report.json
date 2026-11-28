@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T03:44:02.314Z",
-  "totalRows": 2865,
-  "kept": 1373,
+  "generatedAt": "2026-11-28T03:52:17.850Z",
+  "totalRows": 2952,
+  "kept": 1410,
   "removed": {
     "not_operating": [
       {
@@ -263,6 +263,18 @@
       {
         "name": "Rail Labs",
         "reason": "Official contact Peenya Bengaluru (own-source)"
+      },
+      {
+        "name": "Holoware (Jaikrishna Technology Private Limited)",
+        "reason": "10/24 reconcile: duplicate of canonical Cleaning results row 2235 Jaikrishna Technology (OPC) Private Limited (holoware.co, 1 CLEAN). Added in error on name-only dedupe - canonical stores the legal entity, not the Holoware brand. Row retained for provenance, not a new company."
+      },
+      {
+        "name": "Radiant Design",
+        "reason": "10/24 reconcile: duplicate of canonical Cleaning results row 993 Rdes Engineering Private Limited (radiantdesign.in, 1 CLEAN). Radiant Design is the brand of Rdes Engineering. Added in error on name-only dedupe. Row retained for provenance, not a new company."
+      },
+      {
+        "name": "Karuvi",
+        "reason": "10/25 reconcile: tonight's unqualified addition was an error. Business Standard Apr 2024: Zoho Corp (Chennai-HQ) CEO Sridhar Vembu announced power tools under Zoho's own new venture/brand 'Karuvi', factory Tenkasi. Legal entity Karuvi Power Tools Systems Pvt Ltd (CIN U29299TN2022PTC150142, RoC-Chennai) is the venture vehicle, not an independent startup. Tracxn founder/seed tag does not disprove corporate-venture status. Matches the closed Oct 24 03:10 20-name disposition (Karuvi = excluded, Zoho venture). Row retained for provenance, not a new company."
       }
     ],
     "no_profile": [
@@ -1569,6 +1581,14 @@
       {
         "name": "Aerodon Chopper Private Limited",
         "reason": "No description on record"
+      },
+      {
+        "name": "Dhvani Research & Development Solution Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Intellizon Energy Private Limited",
+        "reason": "No description on record"
       }
     ],
     "services": [
@@ -2751,6 +2771,50 @@
       {
         "name": "Nexolvetech LLP",
         "reason": "reviewed"
+      },
+      {
+        "name": "Creative Web Graphic Solutions LLC",
+        "reason": "Website design service"
+      },
+      {
+        "name": "CONTUS",
+        "reason": "IT services company"
+      },
+      {
+        "name": "OneGlobe Systems",
+        "reason": "Systems integration company"
+      },
+      {
+        "name": "FinaTel Technologies",
+        "reason": "Software development services"
+      },
+      {
+        "name": "bizsol",
+        "reason": "ERP and CRM services"
+      },
+      {
+        "name": "BeyondGrip Technology Solutions",
+        "reason": "IT services"
+      },
+      {
+        "name": "Softborne",
+        "reason": "Product development services"
+      },
+      {
+        "name": "Infomega Technologies",
+        "reason": "IT consulting"
+      },
+      {
+        "name": "Niqotin",
+        "reason": "Enterprise application services"
+      },
+      {
+        "name": "Brammaa",
+        "reason": "Consulting, web and marketing services"
+      },
+      {
+        "name": "RootQuotient",
+        "reason": "Product engineering studio"
       }
     ],
     "thin": [
@@ -3233,6 +3297,34 @@
       {
         "name": "Spektrum Hotels &Amp; Resorts Private Limited",
         "reason": "reviewed"
+      },
+      {
+        "name": "Saksyas",
+        "reason": "No concrete product described"
+      },
+      {
+        "name": "Eventozo",
+        "reason": "No concrete product described"
+      },
+      {
+        "name": "Clofus Innovations",
+        "reason": "Generic AI and robotics solutions for clients"
+      },
+      {
+        "name": "JKL Technologies",
+        "reason": "No concrete product described"
+      },
+      {
+        "name": "Jooji Software",
+        "reason": "No concrete product described"
+      },
+      {
+        "name": "CLSS Labs",
+        "reason": "No concrete product described"
+      },
+      {
+        "name": "ATIUM Sports",
+        "reason": "No concrete product described"
       }
     ],
     "traditional": [
@@ -5885,6 +5977,10 @@
     ],
     "other": [
       {
+        "name": "Raptee Energy Private Limited",
+        "reason": "Duplicate of Raptee.HV (same company, older site)"
+      },
+      {
         "name": "Epimoney Private Limited",
         "reason": "FlexiLoans is headquartered in Mumbai"
       },
@@ -5931,6 +6027,40 @@
       {
         "name": "Iitm Cdot Samgnya Technologies Foundation",
         "reason": "reviewed"
+      },
+      {
+        "name": "DocsApp (Phasorz Technologies Private Limited)",
+        "reason": "DocsApp was acquired; brand no longer operates"
+      },
+      {
+        "name": "AtWorks",
+        "reason": "Entrepreneur support programme, not a startup"
+      }
+    ],
+    "pending": [
+      {
+        "name": "Pi Beam Labs Private LImited",
+        "reason": "Identity check pending in sheet"
+      },
+      {
+        "name": "Saravanan Group Of Companies",
+        "reason": "Identity check pending in sheet"
+      },
+      {
+        "name": "SaaSworthy",
+        "reason": "Identity check pending in sheet"
+      },
+      {
+        "name": "EaseRoom",
+        "reason": "Identity check pending in sheet"
+      },
+      {
+        "name": "Akonect",
+        "reason": "Identity check pending in sheet"
+      },
+      {
+        "name": "Lektz",
+        "reason": "Identity check pending in sheet"
       }
     ]
   },
@@ -5952,7 +6082,25 @@
   "problems": [
     "Neurasix: pin 12.9790866,77.6364227 is outside Chennai — pin dropped",
     "Wheelocity: pin 10.812027,78.6698483 is outside Chennai — pin dropped",
-    "Medxai Innovations Private Limited: same website as MEDxAI Innovations Pvt Ltd — merged"
+    "The E-Plane Company: duplicate of The ePlane Company (Ubifly Technologies Pvt Ltd) — merged",
+    "Greenvironment Innovation & Marketing India (P) Ltd: duplicate of Greenvironment India — merged",
+    "Raptee.HV (Raptee Energy): duplicate of Raptee.HV — merged",
+    "Finwego: duplicate of Mossbrae Solutions Private Limited — merged",
+    "Franc: duplicate of Franc AI LLP — merged",
+    "MirrAR: duplicate of Mirrar Innovation Technologies Private Limited — merged",
+    "Tutelar Solutions Private Limited: duplicate of Cloudterminal Consultancy Private Limited — merged",
+    "MEDxAI Innovations Pvt Ltd: duplicate of Medxai Innovations Private Limited — merged",
+    "GoSense AI (Sense): duplicate of GoSense.ai — merged",
+    "Rewin Health (Rezov Technologies Pvt Ltd): duplicate of Rewin Health — merged",
+    "Entellus Industries: duplicate of Entellus Industries Private Limited — merged",
+    "AskSolique.ai (Solique Global): duplicate of AskSolique — merged",
+    "Aeroin SpaceTech Private Limited: duplicate of Aeroin SpaceTech — merged",
+    "Taxina Mobility Private Limited: duplicate of Taxina Mobility — merged",
+    "Tradesala Technologies Pvt Ltd: duplicate of Tradesala (Tradesala Technologies Pvt Ltd) — merged",
+    "Watsan Envirotech: duplicate of Watsan Envirotech Private Limited — merged",
+    "Cookr: duplicate of Cookr (Cloudify Technologies Private Limited) — merged",
+    "60Plus India (Arma Citizens Wellness): duplicate of 60Plus India — merged",
+    "Cosmic Soul AI (Cosmic Soul Private Limited): duplicate of Cosmic Soul Private Limited — merged"
   ],
-  "removedCount": 1479
+  "removedCount": 1511
 }
