@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T03:52:17.850Z",
+  "generatedAt": "2026-11-28T03:56:16.790Z",
   "totalRows": 2952,
-  "kept": 1410,
+  "kept": 1409,
   "removed": {
     "not_operating": [
       {
@@ -267,10 +267,6 @@
       {
         "name": "Holoware (Jaikrishna Technology Private Limited)",
         "reason": "10/24 reconcile: duplicate of canonical Cleaning results row 2235 Jaikrishna Technology (OPC) Private Limited (holoware.co, 1 CLEAN). Added in error on name-only dedupe - canonical stores the legal entity, not the Holoware brand. Row retained for provenance, not a new company."
-      },
-      {
-        "name": "Radiant Design",
-        "reason": "10/24 reconcile: duplicate of canonical Cleaning results row 993 Rdes Engineering Private Limited (radiantdesign.in, 1 CLEAN). Radiant Design is the brand of Rdes Engineering. Added in error on name-only dedupe. Row retained for provenance, not a new company."
       },
       {
         "name": "Karuvi",
@@ -6062,6 +6058,16 @@
         "name": "Lektz",
         "reason": "Identity check pending in sheet"
       }
+    ],
+    "duplicate_of_removed": [
+      {
+        "name": "CaringElders Technology",
+        "reason": "Website getlatka.com belongs to a removed listing"
+      },
+      {
+        "name": "Radiant Design",
+        "reason": "Website radiantdesign.in belongs to a removed listing"
+      }
     ]
   },
   "review": [],
@@ -6102,5 +6108,5 @@
     "60Plus India (Arma Citizens Wellness): duplicate of 60Plus India — merged",
     "Cosmic Soul AI (Cosmic Soul Private Limited): duplicate of Cosmic Soul Private Limited — merged"
   ],
-  "removedCount": 1511
+  "removedCount": 1512
 }

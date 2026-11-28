@@ -104,11 +104,15 @@ const firstUrl = (value) => {
   try { return match ? new URL(match).toString() : ""; } catch { return ""; }
 };
 
-// Dedupe on the company's own site; shared hosts (Google Sites, incubator pages) keep their path.
+// Hosts many companies share: a URL on one of these says nothing about which company it is.
+const SHARED_HOSTS = /(^|\.)(linkedin\.com|sites\.google\.com|google\.com|facebook\.com|instagram\.com|x\.com|twitter\.com|youtube\.com|wixsite\.com|wix\.com|wordpress\.com|blogspot\.com|github\.io|notion\.site|carrd\.co|webflow\.io|business\.site|linktr\.ee|medium\.com|crunchbase\.com|tracxn\.com|indianstartupmap\.com|iitm\.ac\.in|rtbi\.in|iitmpravartak\.org\.in)$/i;
+
+// Dedupe on the company's own site. Shared hosts return "" so they never merge two companies.
 const siteKey = (url) => {
   try {
     const parsed = new URL(url);
     const host = parsed.hostname.replace(/^www\./, "").toLowerCase();
+    if (SHARED_HOSTS.test(host)) return "";
     const path = parsed.pathname.replace(/\/+$/, "");
     return path && path !== "/" ? `${host}${path}`.toLowerCase() : host;
   } catch { return ""; }
@@ -220,7 +224,12 @@ function loadLiveness() {
   }
   for (const row of loadCsv("data/source/new-startups.csv")) {
     if (!row.Company) continue;
-    const bucket = /^(1 )?clean/i.test(row.Bucket ?? "") ? "1 CLEAN" : /dupe|excluded/i.test(row.Bucket ?? "") ? "3 REMOVE" : "PENDING";
+    // Same vocabulary as cleaning.csv. Anything unrecognised fails closed: the link is hidden.
+    const raw = clean(row.Bucket);
+    const bucket = /^(1\s)?clean\b/i.test(raw) ? "1 CLEAN"
+      : /^3\b|dupe|excluded|remove/i.test(raw) ? "3 REMOVE"
+      : /^4\b|not chennai/i.test(raw) ? "4 NOT CHENNAI"
+      : "2 UNVERIFIED";
     if (!map.has(companyKey(row.Company))) map.set(companyKey(row.Company), { bucket, reason: clean(row.Reason) });
   }
   return map;
@@ -232,7 +241,11 @@ function main() {
   const liveness = loadLiveness();
   const { data: mainRows } = Papa.parse(read("data/source/startups.csv"), { header: true, skipEmptyLines: true });
   const seenKeys = new Set(mainRows.map((row) => companyKey(clean(row.Company))));
-  const rows = [...mainRows, ...loadCsv("data/source/new-startups.csv").filter((row) => !seenKeys.has(companyKey(clean(row.Company))))];
+  const newRows = loadCsv("data/source/new-startups.csv")
+    .filter((row) => !seenKeys.has(companyKey(clean(row.Company))))
+    .map((row) => ({ ...row, _fromNewTab: true }));
+  const rows = [...mainRows, ...newRows];
+  const removedSites = new Set();
 
   const report = { generatedAt: new Date().toISOString(), totalRows: rows.length, kept: 0, removed: {}, review: [], uncurated: [], problems: [] };
   const companies = [];
@@ -243,7 +256,13 @@ function main() {
     if (!rawName) continue;
     const key = companyKey(rawName);
     const check = liveness.get(key);
+    const rowSite = siteKey(firstUrl(row.Website));
+    if (row._fromNewTab && rowSite && removedSites.has(rowSite)) {
+      (report.removed.duplicate_of_removed ??= []).push({ name: rawName, reason: `Website ${rowSite} belongs to a removed listing` });
+      continue;
+    }
     if (check && /^3 REMOVE|^4 NOT CHENNAI/i.test(check.bucket)) {
+      if (rowSite) removedSites.add(rowSite);
       const code = /^4/.test(check.bucket) ? "not_chennai" : "not_operating";
       (report.removed[code] ??= []).push({ name: rawName, reason: check.reason });
       continue;
@@ -259,6 +278,7 @@ function main() {
       decision = { ...fallback, ...Object.fromEntries(Object.entries(decision).filter(([, value]) => value !== "" && value != null && !(Array.isArray(value) && value.length === 0))) };
     }
     if (decision.verdict === "remove") {
+      if (rowSite) removedSites.add(rowSite);
       (report.removed[decision.reason_code || "other"] ??= []).push({ name: rawName, reason: decision.reason });
       continue;
     }
@@ -288,9 +308,11 @@ function main() {
     const sources = clean(row["Source link"]).split(/\s*[|;]\s*|\s+/).map(firstUrl).filter(Boolean);
     const logoFile = `logos/${slug}.png`;
 
+    const careersUrl = firstUrl(careers);
     companies.push({
       _site: domain,
-      _filled: Object.values(row).filter((value) => clean(value)).length,
+      _siteDown: siteDown,
+      _filled: Object.values(row).filter((value) => typeof value === "string" && clean(value)).length,
       slug,
       name,
       legalName: rawName !== name ? rawName : "",
@@ -309,7 +331,7 @@ function main() {
       teamSize: clean(row["Team size"]),
       funding,
       funded: isFunded(funding),
-      careersUrl: firstUrl(careers),
+      careersUrl: siteDown && domainOf(careersUrl) === domainOf(website) ? "" : careersUrl,
       hiringNote: hiringNoteOf(careers),
       scaleup: Boolean(decision.scaleup),
       incubator: clean(decision.incubator),
@@ -324,21 +346,31 @@ function main() {
   // The row with a pin and logo wins; empty fields are filled from the duplicate.
   const coreName = (name) => name.toLowerCase().replace(/\([^)]*\)/g, " ").replace(/\b(the|private|pvt|limited|ltd|llp|opc|india|technologies|technology|tech|energy|labs|solutions|systems|innovations|company|inc|ai)\b/g, " ").replace(/[^a-z0-9]+/g, "");
   const score = (c) => (c.lat != null ? 1000 : 0) + (c.logo ? 100 : 0) + (c.tagline ? 20 : 0) + c._filled;
+  // Union-find, so a row that matches two existing groups joins them instead of picking one.
+  const parent = companies.map((_, index) => index);
+  const find = (index) => (parent[index] === index ? index : (parent[index] = find(parent[index])));
+  const owner = new Map();
+  companies.forEach((company, index) => {
+    const core = coreName(company.name);
+    const keys = [company._site && `site:${company._site}`, core.length >= 5 && `name:${company.sector}:${core}`].filter(Boolean);
+    for (const k of keys) {
+      if (owner.has(k)) parent[find(index)] = find(owner.get(k));
+      else owner.set(k, index);
+    }
+  });
   const groups = new Map();
-  const groupOf = new Map();
-  for (const company of companies) {
-    const keys = [company._site && `site:${company._site}`, coreName(company.name).length >= 4 && `name:${company.sector}:${coreName(company.name)}`].filter(Boolean);
-    let group = keys.map((k) => groups.get(k)).find(Boolean);
-    if (!group) group = [];
-    group.push(company);
-    for (const k of keys) groups.set(k, group);
-    groupOf.set(company, group);
-  }
+  companies.forEach((company, index) => {
+    const root = find(index);
+    if (!groups.has(root)) groups.set(root, []);
+    groups.get(root).push(company);
+  });
   const deduped = [];
-  for (const group of new Set(groupOf.values())) {
+  for (const group of groups.values()) {
     const [best, ...rest] = [...group].sort((a, b) => score(b) - score(a) || a.name.length - b.name.length);
     for (const other of rest) {
-      for (const field of ["tagline", "description", "careersUrl", "hiringNote", "funding", "founders", "teamSize", "incubator", "website", "logo"]) {
+      // Text only. Links and logos stay with the row they came from: a name match is not proof two
+      // rows share a website, and a duplicate's link may be one the liveness check suppressed.
+      for (const field of ["tagline", "description", "hiringNote", "funding", "founders", "teamSize", "incubator"]) {
         if (!best[field] && other[field]) best[field] = other[field];
       }
       if (!best.founded && other.founded) best.founded = other.founded;
@@ -349,7 +381,7 @@ function main() {
     deduped.push(best);
   }
   companies.length = 0;
-  for (const { _site, _filled, ...company } of deduped) companies.push(company);
+  for (const { _site, _siteDown, _filled, ...company } of deduped) companies.push(company);
 
   companies.sort((a, b) => Number(b.scaleup) - Number(a.scaleup) || a.name.localeCompare(b.name));
   report.kept = companies.length;
