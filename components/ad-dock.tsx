@@ -26,8 +26,8 @@ export default function AdDock({ slots, contact, price, listPrice, offerLabel }:
           </a>
         ) : (
           <a key={slot.id} className="ad-slot ad-slot-open" href={`${contact}?slot=${slot.id}`} onClick={() => track("ad_slot_enquiry", { slot: slot.id })}>
-            <span>Your startup here</span>
-            <b>{offerLabel && listPrice && <s>{listPrice.replace(/\s*\/.*$/, "")}</s>}{price}</b>
+            <span>Your logo here</span>
+            <b>{offerLabel && listPrice && <s>{listPrice.replace(/\s*\/.*$/, "")}</s>}{price.replace(/\s*\/\s*month$/, "/mo")}</b>
           </a>
         );
       })}
