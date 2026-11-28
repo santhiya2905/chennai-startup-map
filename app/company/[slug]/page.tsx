@@ -6,7 +6,7 @@ import CompanyLogo from "@/components/company-logo";
 import { allCompanies, getCompany, relatedCompanies } from "@/lib/companies";
 import { SITE_URL } from "@/lib/site";
 import { Breadcrumbs, SiteFooter, SiteHeader } from "@/components/site-chrome";
-import { areaPath, breadcrumbLd, companySummary, isIndexable, jsonLdScript, sectorPath } from "@/lib/seo";
+import { areaPath, breadcrumbLd, companySummary, incubatorOf, incubatorPath, isIndexable, jsonLdScript, sectorPath } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -33,15 +33,16 @@ export default async function CompanyPage({ params }: Params) {
   const company = getCompany((await params).slug);
   if (!company) notFound();
   const related = relatedCompanies(company);
-  const facts = [
-    ["Sector", company.sector],
-    ["Neighbourhood", company.area],
+  const incubator = incubatorOf(company.incubator);
+  const facts: [string, string, string?][] = ([
+    ["Sector", company.sector, sectorPath(company.sector)],
+    ["Neighbourhood", company.area, areaPath(company.area)],
     ["Founded", company.founded ? String(company.founded) : ""],
     ["Founders", company.founders],
     ["Team size", company.teamSize],
     ["Funding", company.funding],
-    ["Incubator", company.incubator],
-  ].filter(([, value]) => value);
+    ["Incubator", company.incubator, incubator ? incubatorPath(incubator.slug) : undefined],
+  ] as [string, string, string?][]).filter(([, value]) => value);
 
   const crumbs = [
     { name: "Chennai Startup Map", path: "/" },
@@ -89,7 +90,7 @@ export default async function CompanyPage({ params }: Params) {
           <section>
             <h2>Details</h2>
             <dl className="facts" style={{ marginTop: 0 }}>
-              {facts.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
+              {facts.map(([label, value, href]) => <div key={label}><dt>{label}</dt><dd>{href ? <Link href={href}>{value}</Link> : value}</dd></div>)}
             </dl>
             <p className="panel-sources">
               {company.sources.length > 0 && <>Source: {company.sources.map((source, i) => (

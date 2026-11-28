@@ -1,6 +1,6 @@
 import Link from "next/link";
 import SubscribeForm from "./subscribe-form";
-import { areaList, areaPath, sectorList, sectorPath, UPDATED_LABEL } from "@/lib/seo";
+import { areaList, areaPath, incubatorList, incubatorPath, sectorList, sectorPath, UPDATED_LABEL } from "@/lib/seo";
 
 export function SiteHeader() {
   return (
@@ -52,6 +52,8 @@ export function SiteFooter({ hidden = false }: { hidden?: boolean }) {
             <li><Link href="/">Map of Chennai startups</Link></li>
             <li><Link href="/startups">Startup directory</Link></li>
             <li><Link href="/hiring">Startups hiring in Chennai</Link></li>
+            <li><Link href="/funded">Funded startups in Chennai</Link></li>
+            {incubatorList().map((incubator) => <li key={incubator.slug}><Link href={incubatorPath(incubator.slug)}>{incubator.title}</Link></li>)}
             <li><Link href="/news">Chennai startup news</Link></li>
             <li><Link href="/insights">Chennai startup ecosystem in numbers</Link></li>
             <li><Link href="/submit">Add a startup</Link></li>

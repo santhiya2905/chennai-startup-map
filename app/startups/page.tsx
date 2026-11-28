@@ -3,7 +3,7 @@ import Link from "next/link";
 import CompanyGrid from "@/components/company-grid";
 import { Breadcrumbs, SiteFooter, SiteHeader } from "@/components/site-chrome";
 import { allCompanies } from "@/lib/companies";
-import { UPDATED_MONTH, areaList, areaPath, breadcrumbLd, itemListLd, jsonLdScript, sectorList, sectorPath } from "@/lib/seo";
+import { UPDATED_MONTH, areaList, areaPath, breadcrumbLd, itemListLd, jsonLdScript, sectorList, sectorPath, incubatorList, incubatorPath } from "@/lib/seo";
 
 export function generateMetadata(): Metadata {
   const total = allCompanies().length;
@@ -35,6 +35,12 @@ export default function DirectoryPage() {
         <h2>By neighbourhood</h2>
         <ul className="hub-chips">
           {areaList().filter((area) => area.count >= 3).map((area) => <li key={area.slug}><Link href={areaPath(area.name)}>{area.name} <span>{area.count}</span></Link></li>)}
+        </ul>
+        <h2>By incubator and stage</h2>
+        <ul className="hub-chips">
+          {incubatorList().map((incubator) => <li key={incubator.slug}><Link href={incubatorPath(incubator.slug)}>{incubator.title} <span>{incubator.count}</span></Link></li>)}
+          <li><Link href="/funded">Funded startups <span>{companies.filter((company) => company.funded).length}</span></Link></li>
+          <li><Link href="/hiring">Hiring now <span>{companies.filter((company) => company.hiring).length}</span></Link></li>
         </ul>
         <h2>Notable Chennai startups</h2>
         <CompanyGrid companies={notable} />

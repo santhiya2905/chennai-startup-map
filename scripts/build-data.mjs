@@ -175,6 +175,25 @@ function parseYear(value) {
   return Number.isFinite(year) && year <= new Date().getFullYear() ? year : null;
 }
 
+// Funding cells carry research notes ("CONFLICT: ...", "(Tracxn SECONDARY)"). Keep only the public claim.
+const FUNDING_NOISE = /conflict|secondary|not independently|unverified|not verified|obscured|not reconciled|not ?current|not proof|neither|retained|ownabout|explicitly|not treated|not this company|fetched|not all primary|not (an )?equity|not cash|undated|due diligence|employer job|amount\/date|^not |\bnot (a|an|all|automatically|summed|new|closed|evidence|identified|disclosed)\b|do not|was wrong|stale|prospective|in talks|historical job|aggregator|capex|not adopted|affiliation per|tracxn|preqin|pitchbook|mca:|getlatka/i;
+function publicFunding(raw) {
+  const text = clean(raw)
+    .replace(/\s*\([^)]*\)/g, (part) => (FUNDING_NOISE.test(part) ? "" : part))
+    .replace(/([a-z])(\d)/g, "$1 $2")
+    .replace(/(\d)(crore|lakh|rounds?|million)/gi, "$1 $2")
+    .replace(/:(?=\S)/g, ": ");
+  if (/^(not stated|n\/?a|unknown|none|-)$/i.test(text)) return "";
+  return text
+    .split(/(?<=[.;])\s+|\s+\|\s+/)
+    .filter((part) => !FUNDING_NOISE.test(part) && !/^(unfunded|no )/i.test(part))
+    .reduce((kept, part) => (kept && kept.length + part.length > 220 ? kept : `${kept} ${part}`.trim()), "")
+    .replace(/[;,|\s]+$/, "")
+    .trim();
+}
+
+const normalizeIncubator = (value) => (/^(iitm\b|iit madras)/i.test(value) ? "IIT Madras" : value);
+
 function isFunded(funding) {
   if (!funding) return false;
   if (/^bootstrapped\b/i.test(funding) && !/seed|series|raised|\$|₹|rs\.?|crore|grant|angel/i.test(funding)) return false;
@@ -303,7 +322,7 @@ function main() {
     for (let n = 2; usedSlugs.has(slug); n++) slug = `${slugify(name)}-${n}`;
     usedSlugs.add(slug);
 
-    const funding = clean(row.Funding);
+    const funding = publicFunding(row.Funding);
     const careers = clean(row["Careers page / hiring signals"]);
     const sources = clean(row["Source link"]).split(/\s*[|;]\s*|\s+/).map(firstUrl).filter(Boolean);
     const logoFile = `logos/${slug}.png`;
@@ -334,7 +353,7 @@ function main() {
       careersUrl: siteDown && domainOf(careersUrl) === domainOf(website) ? "" : careersUrl,
       hiringNote: hiringNoteOf(careers),
       scaleup: Boolean(decision.scaleup),
-      incubator: clean(decision.incubator),
+      incubator: normalizeIncubator(clean(decision.incubator)),
       logoSource: clean(row["Logo URL"]),
       logo: existsSync(new URL(`public/${logoFile}`, ROOT)) ? `/${logoFile}` : "",
       sources: sources.slice(0, 3).map((url) => ({ url, label: sourceLabel(url) })),
