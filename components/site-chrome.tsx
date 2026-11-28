@@ -1,4 +1,5 @@
 import Link from "next/link";
+import SubscribeForm from "./subscribe-form";
 import { areaList, areaPath, sectorList, sectorPath, UPDATED_LABEL } from "@/lib/seo";
 
 export function SiteHeader() {
@@ -35,6 +36,7 @@ export function SiteFooter({ hidden = false }: { hidden?: boolean }) {
   const areas = areaList().filter((area) => area.name !== "Greater Chennai").slice(0, 24);
   return (
     <footer className={hidden ? "sr-only" : "site-footer"}>
+      {!hidden && <SubscribeForm source="footer" />}
       <div className="site-footer-grid">
         <section>
           <h2>Startups by sector</h2>

@@ -5,7 +5,12 @@ import { readFileSync, writeFileSync } from "node:fs";
 const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.startupschennai.com";
 const companies = JSON.parse(readFileSync(new URL("../data/startups.json", import.meta.url), "utf8"));
 const segment = (c) => (c.careersUrl && c.funded ? "1 hiring + funded" : c.funded ? "2 funded" : c.careersUrl ? "3 hiring" : "4 listed");
-const cell = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+// Quote every cell; neutralise leading = + - @ so spreadsheet apps never run a cell as a formula.
+const cell = (v) => {
+  let s = String(v ?? "");
+  if (/^[=+\-@\t\r]/.test(s)) s = `'${s}`;
+  return `"${s.replace(/"/g, '""')}"`;
+};
 
 const rows = companies
   .filter((c) => c.website)

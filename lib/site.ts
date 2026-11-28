@@ -2,3 +2,6 @@
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL
   ?? "https://www.startupschennai.com";
+
+// Where submissions, ad requests and new subscribers are emailed. Server-only use.
+export const INBOX = process.env.SUBMISSION_EMAIL_TO ?? "shivaani2905@gmail.com";

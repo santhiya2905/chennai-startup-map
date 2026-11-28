@@ -656,3 +656,18 @@ button { cursor: pointer; }
 .badge-embed button { margin-top: 8px; padding: 7px 12px; border: 0; border-radius: 8px; background: var(--accent); color: #fff; font-size: 12px; font-weight: 700; }
 .profile { align-items: start; }
 .profile-side .facts { grid-template-columns: 104px 1fr; }
+
+/* ---------- Digest signup ---------- */
+.subscribe { display: grid; grid-template-columns: 1fr minmax(280px, 420px); align-items: center; gap: 18px; margin: 0 0 34px; padding: 20px 22px; border: 1px solid var(--line); border-radius: 16px; background: linear-gradient(135deg, rgba(150, 101, 189, .18), rgba(17, 9, 25, .8)); }
+.subscribe b { color: var(--ink); font-size: 16px; }
+.subscribe p { margin: 4px 0 0; color: #c7bfd0; font-size: 13px; }
+.subscribe-row { display: flex; gap: 8px; }
+.subscribe-row input { flex: 1; min-width: 0; height: 42px; padding: 0 12px; border: 1px solid var(--line); border-radius: 10px; outline: 0; background: #0b0610; color: var(--ink); font-size: 14px; }
+.subscribe-row input:focus { border-color: var(--accent-hover); }
+.subscribe-row button { height: 42px; padding: 0 16px; border: 0; border-radius: 10px; background: var(--accent); color: #fff; font-size: 13px; font-weight: 800; white-space: nowrap; }
+.subscribe-row button:hover { background: var(--accent-hover); }
+.subscribe-error { grid-column: 1 / -1; margin: 0; color: #e6a3d9; font-size: 12.5px; }
+.subscribe-done { margin: 0 0 34px; padding: 16px 20px; border-radius: 14px; background: rgba(61, 138, 90, .2); color: #bfe9cc; font-size: 14px; }
+.news-page #subscribe .subscribe { margin-bottom: 22px; }
+.news-panel footer a + a { margin-left: 10px; }
+@media (max-width: 760px) { .subscribe { grid-template-columns: 1fr; } }

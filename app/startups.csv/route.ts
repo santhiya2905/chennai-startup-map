@@ -3,7 +3,12 @@ import { absolute } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-const cell = (value: unknown) => `"${String(value ?? "").replace(/"/g, '""')}"`;
+// Quote every cell; neutralise leading = + - @ so spreadsheet apps never run a cell as a formula.
+const cell = (value: unknown) => {
+  let text = String(value ?? "");
+  if (/^[=+\-@\t\r]/.test(text)) text = `'${text}`;
+  return `"${text.replace(/"/g, '""')}"`;
+};
 
 export function GET() {
   const header = ["name", "sector", "area", "founded", "tagline", "description", "website", "careers", "funding", "founders", "incubator", "lat", "lng", "profile"];
