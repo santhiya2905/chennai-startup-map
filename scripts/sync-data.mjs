@@ -6,6 +6,6 @@ const response = await fetch(url);
 
 if (!response.ok) throw new Error(`Sheet download failed: ${response.status}`);
 
-await mkdir("public/data", { recursive: true });
-await writeFile("public/data/startups.csv", Buffer.from(await response.arrayBuffer()));
-console.log("Startup data synced to public/data/startups.csv");
+await mkdir("data/source", { recursive: true });
+await writeFile("data/source/startups.csv", Buffer.from(await response.arrayBuffer()));
+console.log("Sheet synced to data/source/startups.csv. Run npm run data next.");

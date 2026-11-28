@@ -1,202 +1,249 @@
 "use client";
 
-import L from "leaflet";
-import "leaflet.markercluster";
+import maplibregl, {
+  type GeoJSONSource, type LngLatBoundsLike, type Map as MapLibreMap, type MapLayerMouseEvent, type Marker, type Popup,
+} from "maplibre-gl";
+import "maplibre-gl/dist/maplibre-gl.css";
 import { useEffect, useRef } from "react";
-import { MapContainer, TileLayer, useMap } from "react-leaflet";
-import type { Startup } from "./types";
+import { initialOf, type CompanySummary } from "@/lib/shared";
+
+export type MapBounds = { west: number; south: number; east: number; north: number };
 
 type StartupMapProps = {
-  startups: Startup[];
-  selected: Startup | null;
-  onSelect: (startup: Startup) => void;
+  companies: CompanySummary[];
+  byRank: Map<number, CompanySummary>;
+  selected: CompanySummary | null;
+  onSelect: (slug: string) => void;
+  onGroup: (slugs: string[]) => void;
+  onBounds: (bounds: MapBounds) => void;
+  /** Pixels covered by floating UI, so fly-to targets land in the visible part of the map. */
+  padding: { top: number; right: number; bottom: number };
 };
 
-type StartupMarker = L.Marker & { startupData?: Startup };
+// OpenFreeMap: free vector tiles from OpenStreetMap data, no API key or usage cap.
+const STYLE_URL = "https://tiles.openfreemap.org/styles/positron";
+const CHENNAI: [number, number] = [80.215, 13.03];
+const MAX_BOUNDS: LngLatBoundsLike = [[79.35, 12.35], [80.85, 13.75]];
+const CLUSTER_MAX_ZOOM = 16;
+const PURPLE = { light: "#b892da", mid: "#9665bd", deep: "#6f3d98" };
 
-const CHENNAI_CENTER: [number, number] = [13.0475, 80.209];
-
-export default function StartupMap({ startups, selected, onSelect }: StartupMapProps) {
-  return (
-    <MapContainer
-      center={CHENNAI_CENTER}
-      zoom={11}
-      minZoom={9}
-      maxZoom={20}
-      zoomControl={false}
-      zoomAnimation
-      markerZoomAnimation
-      fadeAnimation
-      zoomAnimationThreshold={8}
-      easeLinearity={0.18}
-      className="map-canvas"
-    >
-      <TileLayer
-        attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
-        url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
-        maxNativeZoom={19}
-        maxZoom={20}
-      />
-      <ClusteredMarkers startups={startups} selected={selected} onSelect={onSelect} />
-    </MapContainer>
-  );
+function toGeoJSON(companies: CompanySummary[]): GeoJSON.FeatureCollection<GeoJSON.Point> {
+  return {
+    type: "FeatureCollection",
+    features: companies.filter((company) => company.lat != null && company.lng != null).map((company) => ({
+      type: "Feature",
+      geometry: { type: "Point", coordinates: [company.lng as number, company.lat as number] },
+      properties: { slug: company.slug, rank: company.rank, logo: company.logo ? 1 : 0 },
+    })),
+  };
 }
 
-function ClusteredMarkers({ startups, selected, onSelect }: StartupMapProps) {
-  const map = useMap();
-  const clusterRef = useRef<L.MarkerClusterGroup | null>(null);
-  const markersRef = useRef(new Map<string, StartupMarker>());
-  const previousSelectedRef = useRef<string | null>(null);
-  const mapClickedMarkerRef = useRef<string | null>(null);
+const escapeHtml = (value: string) =>
+  value.replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char] as string);
+
+// Logos are self-hosted paths produced by the data build; every string is escaped before it reaches markup.
+function logoHtml(company: CompanySummary) {
+  return company.logo
+    ? `<img src="${escapeHtml(company.logo)}" alt="" loading="lazy" decoding="async" draggable="false" />`
+    : `<b>${escapeHtml(initialOf(company.name))}</b>`;
+}
+
+const tipHtml = (company: CompanySummary) =>
+  `<strong>${escapeHtml(company.name)}</strong><span>${escapeHtml(company.sector)} · ${escapeHtml(company.area)}</span>`;
+
+/** Quiet, warm-grey city map so the purple startup layer carries the colour. */
+function styleBasemap(map: MapLibreMap) {
+  const paint: [string, string, unknown][] = [
+    ["background", "background-color", "#f4f2ee"],
+    ["water", "fill-color", "#cddfe6"],
+    ["park", "fill-color", "#e3ebdf"],
+    ["landcover_wood", "fill-color", "#e3ebdf"],
+    ["landuse_residential", "fill-color", "#efede8"],
+    ["building", "fill-color", "#ebe8e2"],
+  ];
+  for (const [layer, property, value] of paint) if (map.getLayer(layer)) map.setPaintProperty(layer, property, value);
+  for (const layer of map.getStyle().layers ?? []) {
+    if (/boundary|country|state/.test(layer.id)) map.setLayoutProperty(layer.id, "visibility", "none");
+  }
+}
+
+export default function StartupMap(props: StartupMapProps) {
+  const container = useRef<HTMLDivElement>(null);
+  const mapRef = useRef<MapLibreMap | null>(null);
+  const ready = useRef(false);
+  const latest = useRef(props);
+  latest.current = props;
+  const logoMarkers = useRef(new Map<string, Marker>());
+  const selectedMarker = useRef<Marker | null>(null);
 
   useEffect(() => {
-    const cluster = L.markerClusterGroup({
-      maxClusterRadius: 45,
-      disableClusteringAtZoom: 16,
-      showCoverageOnHover: false,
-      spiderfyOnMaxZoom: true,
-      removeOutsideVisibleBounds: true,
-      animate: true,
-      animateAddingMarkers: false,
-      chunkedLoading: true,
-      chunkInterval: 50,
-      chunkDelay: 10,
-      iconCreateFunction: createClusterIcon,
+    if (!container.current) return;
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const map = new maplibregl.Map({
+      container: container.current,
+      style: STYLE_URL,
+      center: CHENNAI,
+      zoom: window.innerWidth < 760 ? 10.2 : 11,
+      minZoom: 9,
+      maxZoom: 18.5,
+      maxBounds: MAX_BOUNDS,
+      attributionControl: { compact: true },
+      dragRotate: false,
+      pitchWithRotate: false,
+      fadeDuration: reducedMotion ? 0 : 200,
     });
+    map.touchZoomRotate.disableRotation();
+    map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
+    map.addControl(new maplibregl.GeolocateControl({ positionOptions: { enableHighAccuracy: false }, fitBoundsOptions: { maxZoom: 14 } }), "bottom-right");
+    mapRef.current = map;
+    const tooltip: Popup = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 14, className: "map-tip" });
 
-    cluster.addTo(map);
-    clusterRef.current = cluster;
+    const companyAt = (rank: unknown) => latest.current.byRank.get(Number(rank));
+
+    // Logos are DOM markers, so only individual companies that actually have one get them.
+    const syncLogos = () => {
+      if (!ready.current || !map.isSourceLoaded("startups")) return;
+      const next = new Map<string, Marker>();
+      for (const feature of map.querySourceFeatures("startups", { filter: ["all", ["!", ["has", "point_count"]], ["==", ["get", "logo"], 1]] })) {
+        const slug = String(feature.properties?.slug);
+        if (next.has(slug)) continue;
+        let marker = logoMarkers.current.get(slug);
+        if (!marker) {
+          const company = companyAt(feature.properties?.rank);
+          if (!company) continue;
+          const element = document.createElement("button");
+          element.type = "button";
+          element.className = "company-marker";
+          element.innerHTML = `<span class="marker-logo">${logoHtml(company)}</span><span class="marker-tip">${tipHtml(company)}</span>`;
+          element.setAttribute("aria-label", `${company.name}, ${company.area}`);
+          element.addEventListener("click", (event) => {
+            event.stopPropagation();
+            latest.current.onSelect(company.slug);
+          });
+          marker = new maplibregl.Marker({ element, anchor: "center" }).setLngLat((feature.geometry as GeoJSON.Point).coordinates as [number, number]).addTo(map);
+        }
+        next.set(slug, marker);
+      }
+      for (const [slug, marker] of logoMarkers.current) if (!next.has(slug)) marker.remove();
+      logoMarkers.current = next;
+    };
+
+    const reportBounds = () => {
+      const bounds = map.getBounds();
+      latest.current.onBounds({ west: bounds.getWest(), south: bounds.getSouth(), east: bounds.getEast(), north: bounds.getNorth() });
+    };
+
+    map.once("style.load", () => {
+      styleBasemap(map);
+      map.addSource("startups", {
+        type: "geojson",
+        data: toGeoJSON(latest.current.companies),
+        cluster: true,
+        clusterMaxZoom: CLUSTER_MAX_ZOOM,
+        clusterRadius: 56,
+        clusterMinPoints: 3,
+      });
+      const tier = (light: unknown, mid: unknown, deep: unknown) => ["step", ["get", "point_count"], light, 25, mid, 120, deep];
+      map.addLayer({
+        id: "cluster-halo", type: "circle", source: "startups", filter: ["has", "point_count"],
+        paint: { "circle-color": tier(PURPLE.light, PURPLE.mid, PURPLE.deep) as never, "circle-opacity": 0.18, "circle-radius": tier(22, 28, 36) as never },
+      });
+      map.addLayer({
+        id: "clusters", type: "circle", source: "startups", filter: ["has", "point_count"],
+        paint: {
+          "circle-color": tier(PURPLE.light, PURPLE.mid, PURPLE.deep) as never,
+          "circle-radius": tier(14, 18, 23) as never,
+          "circle-stroke-color": "#ffffff", "circle-stroke-width": 2,
+        },
+      });
+      map.addLayer({
+        id: "cluster-count", type: "symbol", source: "startups", filter: ["has", "point_count"],
+        layout: { "text-field": ["get", "point_count_abbreviated"], "text-font": ["Noto Sans Bold"], "text-size": 12, "text-allow-overlap": true },
+        paint: { "text-color": "#ffffff" },
+      });
+      map.addLayer({
+        id: "points", type: "circle", source: "startups", filter: ["all", ["!", ["has", "point_count"]], ["==", ["get", "logo"], 0]],
+        paint: { "circle-color": PURPLE.mid, "circle-radius": ["interpolate", ["linear"], ["zoom"], 10, 4, 15, 7], "circle-stroke-color": "#ffffff", "circle-stroke-width": 2 },
+      });
+
+      map.on("click", "clusters", async (event: MapLayerMouseEvent) => {
+        const feature = event.features?.[0];
+        if (!feature) return;
+        const clusterId = Number(feature.properties?.cluster_id);
+        const source = map.getSource<GeoJSONSource>("startups");
+        if (!source) return;
+        const zoom = await source.getClusterExpansionZoom(clusterId);
+        if (zoom > CLUSTER_MAX_ZOOM || map.getZoom() >= CLUSTER_MAX_ZOOM - 0.5) {
+          const leaves = await source.getClusterLeaves(clusterId, 500, 0);
+          latest.current.onGroup(leaves.map((leaf) => String(leaf.properties?.slug)));
+        } else {
+          map.easeTo({ center: (feature.geometry as GeoJSON.Point).coordinates as [number, number], zoom: zoom + 0.3, duration: 500 });
+        }
+      });
+      map.on("click", "points", (event: MapLayerMouseEvent) => {
+        const slug = event.features?.[0]?.properties?.slug;
+        if (slug) latest.current.onSelect(String(slug));
+      });
+      map.on("mousemove", "points", (event: MapLayerMouseEvent) => {
+        const feature = event.features?.[0];
+        const company = feature && companyAt(feature.properties?.rank);
+        if (!company) return;
+        tooltip.setLngLat((feature.geometry as GeoJSON.Point).coordinates as [number, number]).setHTML(tipHtml(company)).addTo(map);
+      });
+      for (const layer of ["clusters", "points"]) {
+        map.on("mouseenter", layer, () => { map.getCanvas().style.cursor = "pointer"; });
+        map.on("mouseleave", layer, () => { map.getCanvas().style.cursor = ""; tooltip.remove(); });
+      }
+
+      ready.current = true;
+      syncLogos();
+      reportBounds();
+    });
+    map.on("render", syncLogos);
+    map.on("moveend", reportBounds);
+
+    const resize = new ResizeObserver(() => map.resize());
+    resize.observe(container.current);
 
     return () => {
-      cluster.clearLayers();
-      map.removeLayer(cluster);
-      clusterRef.current = null;
-      markersRef.current.clear();
+      resize.disconnect();
+      for (const marker of logoMarkers.current.values()) marker.remove();
+      logoMarkers.current.clear();
+      ready.current = false;
+      map.remove();
+      mapRef.current = null;
     };
-  }, [map]);
+  }, []);
 
   useEffect(() => {
-    const cluster = clusterRef.current;
-    if (!cluster) return;
+    const map = mapRef.current;
+    if (!map || !ready.current) return;
+    for (const marker of logoMarkers.current.values()) marker.remove();
+    logoMarkers.current.clear();
+    map.getSource<GeoJSONSource>("startups")?.setData(toGeoJSON(props.companies));
+  }, [props.companies]);
 
-    cluster.clearLayers();
-    markersRef.current.clear();
-
-    const markers: StartupMarker[] = [];
-    for (const startup of startups) {
-      if (startup.lat == null || startup.lng == null) continue;
-
-      const marker = L.marker([startup.lat, startup.lng], {
-        icon: createCompanyIcon(startup),
-        keyboard: true,
-        riseOnHover: true,
-        title: startup.company,
-      }) as StartupMarker;
-
-      marker.startupData = startup;
-      marker.bindTooltip(
-        `<strong>${escapeText(startup.company)}</strong><span>${escapeText(startup.area || "Chennai")}</span>`,
-        { direction: "top", offset: L.point(0, -19), opacity: 1 },
-      );
-      marker.on("click", () => {
-        mapClickedMarkerRef.current = startup.id;
-        onSelect(startup);
-      });
-      markersRef.current.set(startup.id, marker);
-      markers.push(marker);
-    }
-
-    cluster.addLayers(markers);
-  }, [onSelect, startups]);
-
+  // Selected company: its own marker above everything, and a camera move into the uncovered part of the map.
   useEffect(() => {
-    const previousId = previousSelectedRef.current;
-    const previousMarker = previousId ? markersRef.current.get(previousId) : null;
-    if (previousMarker) {
-      previousMarker.closeTooltip();
-      previousMarker.setZIndexOffset(0);
-      previousMarker.getElement()?.classList.remove("is-active");
-    }
+    const map = mapRef.current;
+    selectedMarker.current?.remove();
+    selectedMarker.current = null;
+    const company = props.selected;
+    if (!map || !company || company.lat == null || company.lng == null) return;
+    const element = document.createElement("div");
+    element.className = "company-marker is-active";
+    element.innerHTML = `<span class="marker-logo">${logoHtml(company)}</span><span class="marker-label">${escapeHtml(company.name)}</span>`;
+    selectedMarker.current = new maplibregl.Marker({ element, anchor: "center" }).setLngLat([company.lng, company.lat]).addTo(map);
+    const { padding } = latest.current;
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    map.flyTo({
+      center: [company.lng, company.lat],
+      zoom: Math.max(map.getZoom(), 15),
+      padding: { top: padding.top, right: padding.right, bottom: padding.bottom, left: 0 },
+      duration: reducedMotion ? 0 : 1000,
+      essential: true,
+    });
+  }, [props.selected]);
 
-    previousSelectedRef.current = selected?.id ?? null;
-    if (!selected || selected.lat == null || selected.lng == null) return;
-
-    const marker = markersRef.current.get(selected.id);
-    if (!marker) return;
-    const selectedFromMap = mapClickedMarkerRef.current === selected.id;
-    mapClickedMarkerRef.current = null;
-
-    const revealMarker = () => {
-      marker.setZIndexOffset(1000);
-      marker.getElement()?.classList.add("is-active");
-      marker.openTooltip();
-    };
-
-    const currentZoom = map.getZoom();
-    const targetZoom = selectedFromMap
-      ? (currentZoom < 16 ? Math.min(currentZoom + 1, 16) : currentZoom)
-      : Math.max(currentZoom, 16);
-    const companyPoint = map.project([selected.lat, selected.lng], targetZoom);
-    const panelOffset = window.innerWidth >= 768 ? 155 : 0;
-    const cameraCenter = map.unproject(companyPoint.add([panelOffset, 0]), targetZoom);
-    const needsCameraMove = map.getCenter().distanceTo(cameraCenter) > 12 || targetZoom !== currentZoom;
-
-    if (needsCameraMove) {
-      map.stop();
-      map.once("moveend", revealMarker);
-      map.flyTo(cameraCenter, targetZoom, {
-        duration: selectedFromMap ? 0.72 : Math.min(1.18, 0.76 + Math.abs(targetZoom - currentZoom) * 0.08),
-      });
-      return () => {
-        map.off("moveend", revealMarker);
-      };
-    }
-
-    revealMarker();
-  }, [map, selected]);
-
-  return null;
-}
-
-function createCompanyIcon(startup: Startup) {
-  const logo = startup.logoUrl
-    ? `<img class="map-marker-logo" src="${escapeAttribute(startup.logoUrl)}" alt="" loading="lazy" decoding="async" onerror="this.remove()" />`
-    : `<b>${escapeText(startup.company.charAt(0).toUpperCase())}</b>`;
-
-  return L.divIcon({
-    className: "company-map-marker-wrap",
-    html: `<span class="company-map-marker"><span class="map-marker-logo-frame">${logo}</span></span>`,
-    iconSize: [38, 38],
-    iconAnchor: [19, 19],
-    tooltipAnchor: [0, -19],
-  });
-}
-
-function createClusterIcon(cluster: L.MarkerCluster) {
-  const children = cluster.getAllChildMarkers() as StartupMarker[];
-  const representative = children.find((marker) => marker.startupData?.logoUrl)?.startupData ?? children[0]?.startupData;
-  const count = cluster.getChildCount();
-  const size = count > 99 ? 52 : count > 19 ? 48 : 44;
-  const logo = representative?.logoUrl
-    ? `<img class="map-marker-logo" src="${escapeAttribute(representative.logoUrl)}" alt="" loading="lazy" decoding="async" onerror="this.remove()" />`
-    : `<b>${escapeText(representative?.company.charAt(0).toUpperCase() || "?")}</b>`;
-
-  return L.divIcon({
-    className: "startup-cluster-wrap",
-    html: `<span class="startup-cluster"><span class="map-marker-logo-frame">${logo}</span><i>${count}</i></span>`,
-    iconSize: [size, size],
-    iconAnchor: [size / 2, size / 2],
-  });
-}
-
-function escapeAttribute(value: string) {
-  return value
-    .replaceAll("&", "&amp;")
-    .replaceAll('"', "&quot;")
-    .replaceAll("<", "&lt;")
-    .replaceAll(">", "&gt;");
-}
-
-function escapeText(value: string) {
-  return escapeAttribute(value).replaceAll("'", "&#39;");
+  return <div ref={container} className="map-canvas" />;
 }

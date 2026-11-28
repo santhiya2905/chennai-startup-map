@@ -1,0 +1,5958 @@
+{
+  "generatedAt": "2026-11-28T03:44:02.314Z",
+  "totalRows": 2865,
+  "kept": 1373,
+  "removed": {
+    "not_operating": [
+      {
+        "name": "GoFrugal",
+        "reason": "loads"
+      },
+      {
+        "name": "Digifin",
+        "reason": "10/22: site dead - parked lander page (browser)"
+      },
+      {
+        "name": "OptaCredit",
+        "reason": "10/22: corroborated shutdown - domain parked (10/11, no recovery), LinkedIn/staff activity ends 2019, last press 2018 (LiveMint/TOI), no 2025-26 operating evidence found."
+      },
+      {
+        "name": "KPN Farm Fresh",
+        "reason": "loads"
+      },
+      {
+        "name": "Acsz Tech Private Limited",
+        "reason": "10/22: Acsz Tech = Wizi (credit-card mgmt fintech), acquired by M2P Fintech Sep 2021 (Hindu BusinessLine); LinkedIn page rebranded 'Wizi - Acquired by M2P Fintech'; no independent operations since acquisition."
+      },
+      {
+        "name": "Digiglobeatomic Isotope Research Consult (OPC) Private Limited",
+        "reason": "10/23: registry listings only x2 consecutive days (corporatedir/tofler/finexo/credonex), no site, no activity. Registry Active is not operating proof."
+      },
+      {
+        "name": "Minaatral Power Systems Private Limited",
+        "reason": "10/22: site dead - Wix domain not connected (browser)"
+      },
+      {
+        "name": "Screel Labs Private Limited",
+        "reason": "10/23: YNOS lists Ceased since 2023; no operating evidence found."
+      },
+      {
+        "name": "Herspace Fitness Studio",
+        "reason": "loads"
+      },
+      {
+        "name": "Clashing Atom",
+        "reason": "10/23: no identity found in web/registry search x2 consecutive days."
+      },
+      {
+        "name": "Earthiy Technovation Private Limited",
+        "reason": "10/23: registry listings only x2 consecutive days, no site or dated activity found."
+      },
+      {
+        "name": "Digital Flora",
+        "reason": "10/23: YNOS Ceased + Tracxn deadpool; site unreachable in browser (connection failed)."
+      },
+      {
+        "name": "Freshcon Agritech Private Limited",
+        "reason": "loads"
+      },
+      {
+        "name": "Sabiee Garage (OPC) Private Limited",
+        "reason": "15 Oct 2026: Existing removalflag preserved, not deleted. CIN U45102TN2023OPC159982 exactentity; Tracxn sabieegarage.com lead. Fetch/browserfailed, operationunverified; no confirmedshutdown. Sources: https://mycorporateinfo.com/business/sabiee-garage-opc-private-limited ; https://tracxn.com/d/companies/sabieegarage/__3iFgyczy2CEezwnh4FWTqgu1dDm8vP2eDAuX8mSyTAE"
+      },
+      {
+        "name": "Finnotch Consulting",
+        "reason": "10/22: site dead - Cloudflare Error 1001 DNS resolution (browser)"
+      },
+      {
+        "name": "Haberdasher Ventures Private Limited",
+        "reason": "10/22: corroborated shutdown - ZaubaCorp + Instafinancials both show Strike Off (U18100TN2017PTC119923), founder LinkedIn says exited Haberdasher 2020; two independent registry aggregators + founder exit = struck-off."
+      },
+      {
+        "name": "Alermelmangai Silk House (OPC) Private Limited",
+        "reason": "loads"
+      },
+      {
+        "name": "Soul And Sayah Fashions LLP",
+        "reason": "error Exceeded 30 redirects."
+      },
+      {
+        "name": "Mookuthi Jewellery LLP",
+        "reason": "loads"
+      },
+      {
+        "name": "Singara Chettiar Golds Private Limited",
+        "reason": "10/23: registry listings only x2 consecutive days (zaubacorp/tracxn/corporatedir), no site or activity."
+      },
+      {
+        "name": "Blefio Wostrel Private Limited",
+        "reason": "10/23: registry listings only x2 consecutive days (doond/companydetails/mycorporateinfo), no site or activity."
+      },
+      {
+        "name": "Plantaxome Global Innovations LLP",
+        "reason": "10/22: site dead - Hostinger parked (browser)"
+      },
+      {
+        "name": "Celldzyne Life Sciences Private Limited",
+        "reason": "10/23 20:30 recheck: site still 502 Bad Gateway 3rd consecutive day; presence registry/profile-only (Tofler, ynos, exa 09/2026 profile), no dated activity; LinkedIn page only. Removed per dead-site rule."
+      },
+      {
+        "name": "Avencia Consultants Private Limited",
+        "reason": "10/22: site dead - parked lander page (browser)"
+      },
+      {
+        "name": "Mad Boujee Designs LLP",
+        "reason": "10/22: site dead - Wix domain not connected (browser)"
+      },
+      {
+        "name": "Barberaa Beauty Services Private Limited",
+        "reason": "DNS fail"
+      },
+      {
+        "name": "Viomax Enviro Solutions Pvt Ltd",
+        "reason": "10/22: site dead - Hostinger parked (browser)"
+      },
+      {
+        "name": "Indlyo - Bio Textile &Amp; Fabrication House LLP",
+        "reason": "10/22: site dead - parked lander page (browser)"
+      },
+      {
+        "name": "Velicicore Private Limited",
+        "reason": "10/23 20:30 recheck: site still unreachable 3rd consecutive day; registry-only (LinkedIn + Startup India register), no dated activity. Removed per dead-site rule."
+      },
+      {
+        "name": "Swaaadle Tech Private Limited",
+        "reason": "10/22: site dead - parked lander page (browser)"
+      },
+      {
+        "name": "Food Printer Private Limited",
+        "reason": "10/22: site dead - parked lander page (browser)"
+      },
+      {
+        "name": "Swarna Dhanya Private Limited",
+        "reason": "10/22: site dead - parked lander page (browser)"
+      },
+      {
+        "name": "Frelish Foods Private Limited",
+        "reason": "loads"
+      },
+      {
+        "name": "Puroholic Private Limited",
+        "reason": "10/22: site dead - parked lander page (browser)"
+      },
+      {
+        "name": "Amba Food Ventures Private Limited",
+        "reason": "loads"
+      },
+      {
+        "name": "Oltre Technologies Private Limited",
+        "reason": "10/22: site dead - parked lander page (browser)"
+      },
+      {
+        "name": "Javisa Innovations Private Limited",
+        "reason": "10/22: site dead - Cloudflare Error 1001 DNS resolution (browser)"
+      },
+      {
+        "name": "Kan - Ket Health Spa And Wellness Private Limited",
+        "reason": "loads"
+      },
+      {
+        "name": "Kefi Home Health Care Private Limited",
+        "reason": "10/22: site dead - parked lander page (browser)"
+      },
+      {
+        "name": "Lpsg Indiabrands Consulting LLP",
+        "reason": "10/22: site dead - placeholder page only (browser)"
+      },
+      {
+        "name": "Nautone Private Limited",
+        "reason": "10/22: site dead - parked lander page (browser)"
+      },
+      {
+        "name": "Brandinghit Consultants (OPC) Private Limited",
+        "reason": "10/22: site dead - cPanel default page, no site configured (browser)"
+      },
+      {
+        "name": "Deputex Private Limited",
+        "reason": "10/22: site dead - DNS failure x3, calibrated vs NXDOMAIN control (browser)"
+      },
+      {
+        "name": "Agua Women'S Leadership",
+        "reason": "10/22: site dead - tunnel/DNS connect failure (browser)"
+      },
+      {
+        "name": "Endless Stationery Private Limited",
+        "reason": "loads"
+      },
+      {
+        "name": "Arudhraa Engineering Solutions Private Limited",
+        "reason": "10/22: site dead - Cloudflare Error 1001 DNS resolution (browser)"
+      },
+      {
+        "name": "Hws Pumps And Valves LLP",
+        "reason": "10/23: registry listings only x2 consecutive days; site SSL protocol error both schemes x2; pumps/valves trade."
+      },
+      {
+        "name": "B2Bnc Private Limited",
+        "reason": "10/22: site dead - parked lander page (browser)"
+      },
+      {
+        "name": "Instamerge Consulting Private Limited",
+        "reason": "10/22: site dead - Cloudflare Error 1001 DNS resolution (browser)"
+      },
+      {
+        "name": "Growith Gotaxfiling Private Limited",
+        "reason": "10/22: site dead - parked lander page (browser)"
+      },
+      {
+        "name": "Ctub Softesh Private Limited",
+        "reason": "10/22: site dead - Cloudflare Error 1001 DNS resolution (browser)"
+      },
+      {
+        "name": "Sparqle Lifestyle Diamonds Private Limited",
+        "reason": "HTTP 402 at root"
+      },
+      {
+        "name": "Genpedia Private Limited",
+        "reason": "10/23: domain parked/for-sale (redirects to hugedomains); registry listings only, no activity."
+      },
+      {
+        "name": "Open Horizon Digital Media LLP",
+        "reason": "10/22: site dead - parked lander page (browser)"
+      },
+      {
+        "name": "Dezya Mart LLP",
+        "reason": "10/23: registry listings only x2 consecutive days (qorpiq/zaubacorp/charteredone), no site or activity."
+      },
+      {
+        "name": "Juru Yoga Pvt Ltd",
+        "reason": "loads"
+      },
+      {
+        "name": "Agarwal Shifting Experts Packers And Movers",
+        "reason": "no website listed; 10/10 overnight search found no first-party site confirming Chennai (still unverified)"
+      },
+      {
+        "name": "Krb Clean Energy Private Limited",
+        "reason": "loads"
+      },
+      {
+        "name": "Relicom Infratech Private Limited",
+        "reason": "10/22: site dead - parked lander page (browser)"
+      },
+      {
+        "name": "Uniport Traveltech Private Limited",
+        "reason": "10/22: site dead - parked lander page (browser)"
+      },
+      {
+        "name": "Haha Stays",
+        "reason": "no website listed; 10/10 overnight search found no first-party site confirming Chennai (still unverified)"
+      },
+      {
+        "name": "Livemyhostel Private Limited",
+        "reason": "no website listed; 10/10 overnight search found no first-party site confirming Chennai (still unverified)"
+      },
+      {
+        "name": "Camo Mobility",
+        "reason": "10/22: site dead - parked lander page (browser)"
+      },
+      {
+        "name": "Chai Kings",
+        "reason": "loads"
+      },
+      {
+        "name": "Rail Labs",
+        "reason": "Official contact Peenya Bengaluru (own-source)"
+      }
+    ],
+    "no_profile": [
+      {
+        "name": "Vorwarts Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Dma Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Meritus AI Learning Experiences Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Thunai Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Days AI Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Ad Idem Technology Solutions LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Yazhvin Software Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Skaiquant Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "N2N Strong AI Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Atvel International Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Tivor Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Ramasubramanian AI Software Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Leanael Excellence (OPC) Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Strategic Stealth Machines Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Bcatalyst Labs Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Thales Data Learning Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Lmbees Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Quantum Epoch Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Au79 Consulting Services Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Tensorlogic Solutions Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Agg Technology Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Quai Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Orchivis Technology Solutions Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Aivibe Software Services Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Narentis AI Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Digitech Evoqe Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Evio AI Technology Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Aithiran Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Mylifeos AI Global (OPC) Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Innovistai Solutions Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Piaxis AI Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Entrhub Business Services (OPC) Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Testware Informatics Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Swadata Analytics Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Xplor Green Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Scopedatabase",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Chakaralaya Analytics Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Avironix Private Limited",
+        "reason": "No description or website"
+      },
+      {
+        "name": "Acme India Medical Drones",
+        "reason": "No description or website"
+      },
+      {
+        "name": "Tsclarity Systems Private Limited",
+        "reason": "Generic name, no description"
+      },
+      {
+        "name": "Tamopahaa Technologies Private Limited",
+        "reason": "Generic name, no description"
+      },
+      {
+        "name": "Royalark Defense Solutions Private Limited",
+        "reason": "No description or website"
+      },
+      {
+        "name": "Eishaa Communications Systems Private Limited",
+        "reason": "No description or website"
+      },
+      {
+        "name": "Richie Soft Private Limited",
+        "reason": "Generic software name, no description"
+      },
+      {
+        "name": "Adjags Private Limited",
+        "reason": "No description, generic name"
+      },
+      {
+        "name": "Adease Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Trendsculpt",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Pixel Light Studio Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Digital Agristack Transaction Enterprise Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Hinnova Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Vanbro Vet Tech Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Earthwise Farm LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Nayanam Simulation Tech Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Lupiter Technologies LLP",
+        "reason": "No description; interior design category, unrecognised"
+      },
+      {
+        "name": "Z-Mesh Innovations Private Limited",
+        "reason": "No description; interior design category, unrecognised"
+      },
+      {
+        "name": "Visatosh Acoustics (OPC) Private Limited",
+        "reason": "No description or website"
+      },
+      {
+        "name": "Hykaa Product India Private Limited",
+        "reason": "No description or website"
+      },
+      {
+        "name": "Senvira Engineering Private Limited",
+        "reason": "No description; construction engineering, unrecognised"
+      },
+      {
+        "name": "Menkol Industries Private Limited",
+        "reason": "No description or website"
+      },
+      {
+        "name": "Teraact City Private Limited",
+        "reason": "No description or website"
+      },
+      {
+        "name": "Tetakisu Engineering Private Limited",
+        "reason": "No description; construction category, unrecognised"
+      },
+      {
+        "name": "Ramptask Innovations Private Limited",
+        "reason": "No description; construction category, unrecognised"
+      },
+      {
+        "name": "Senela International Ventures Private Limited",
+        "reason": "No description; construction category, unrecognised"
+      },
+      {
+        "name": "Diatom Designs LLP",
+        "reason": "No description; construction design, unrecognised"
+      },
+      {
+        "name": "Tyche Payment Solutions Private Limited",
+        "reason": "No description; unrecognised payments company"
+      },
+      {
+        "name": "Finaara Technologies Private Limited",
+        "reason": "No description; unrecognised fintech"
+      },
+      {
+        "name": "Nilfee Fintech Private Limited",
+        "reason": "No description; unrecognised fintech"
+      },
+      {
+        "name": "Syncorb Fintech Private Limited",
+        "reason": "No description; unrecognised fintech"
+      },
+      {
+        "name": "Inocyx Technologies Private Limited",
+        "reason": "No description; unrecognised company"
+      },
+      {
+        "name": "Finsigma Inclusive Services Private Limited",
+        "reason": "No description; unrecognised company"
+      },
+      {
+        "name": "Finnbee Financial Services LLP",
+        "reason": "No description; unrecognised financial services LLP"
+      },
+      {
+        "name": "Nervos E Technology Private Limited",
+        "reason": "No description or website"
+      },
+      {
+        "name": "Credit Hive Technologies Private Limited",
+        "reason": "No description or website; Coimbatore address"
+      },
+      {
+        "name": "Backspace Tech India Private Limited",
+        "reason": "No description; unrecognised company"
+      },
+      {
+        "name": "Heravi Pink Store Private Limited",
+        "reason": "No description; unrecognised retail brand"
+      },
+      {
+        "name": "Earthwise Collective Private Limited",
+        "reason": "No description; unrecognised apparel label"
+      },
+      {
+        "name": "Dipsy Personal Care &Amp; Cosmetics LLP",
+        "reason": "No description; unrecognised cosmetics LLP"
+      },
+      {
+        "name": "Stitch Story Innovative Design (OPC) Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Stoovs Ecommerce Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Ironvalley Solutions LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Chandragantis Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Celebrate Enterprises Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Vectorshield Naturals LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Edc Projects LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Phoenix Industrial Marine Inspections And Logistics Services LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Crenodez Studio",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Astrad Technologies",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Tankforma Engineering Pvt Ltd",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Sabari Adamas Industries Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Mavzora Technologies LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Femlogic Technologies India Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Thiquantum Analytics Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Thinkinnov Solution Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Dorvin Infotech Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Lmnas Cloud Solutions LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "All Direction Source Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Maintwiz Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Querily Labs Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Bhachu Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Stupa IT Services Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Singara Chettiar (OPC) Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Torro Digihub Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Vish Gyana Technology Solutions Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Jsp Enviro Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Rod Wheel Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Ges Ko Membranes Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Pluggreen Ev Mobility Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Inventus Battery Energy Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Aatral Hydrogen Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Uniqlean Global Solutions LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Zemblance Hydrocarbons Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Greenrich Grow India Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Trigen Decarbonisation Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Smac E Mobility LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Zedbee Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Minionlabs India Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Lyfenet Solutions Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Eesh Perceptive System Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Kariot Solutions Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Ibyd Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Tranquil Celeste Consumer Technology Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Positive Conversations Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Zmartware Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Gi Agrotech India Pvt Ltd",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Feedine Foodworks Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Origin Nutrition Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "3N Health Foods Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Jei Aqua Tech Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Pawschef Foods Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Cinqamis Ventures LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Heeradhya Foods Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Duhkaar Food & Beverages Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Chennai Currys Mr.Idly Mrs.Saambhaarr Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Vealthy Lounge Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Moyar Foods Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Hogist Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Sambar Factory And Foods Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Reevas Consumers Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Yowan Food And Beverages Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Mastercert LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Ultra Optipure Water Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Zetafusion Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Nevo Sugar Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Beverages Imbibed Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Agrahara Kitchen Foods &Amp; Naturals Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Marabu Rootz Food Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Highrices Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Sukra Infotek Solutions Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Triumph Edge Innovation Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Eipp Solutions Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Silphion Research Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Geneaura Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Olene Life Sciences Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "3I Medical Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Live Right Life Holistic Health India Private Limited",
+        "reason": "No description; unrelated website, unrecognised"
+      },
+      {
+        "name": "Acu Boutique Private Limited",
+        "reason": "No description, unrecognised wellness firm"
+      },
+      {
+        "name": "Medingen Healthcare Private Limited",
+        "reason": "No description, unrecognised"
+      },
+      {
+        "name": "Ki3 Private Limited",
+        "reason": "No description, unrecognised"
+      },
+      {
+        "name": "Trimonks Digi Tech Private Limited",
+        "reason": "No description, likely digital agency"
+      },
+      {
+        "name": "Hectamart Private Limited",
+        "reason": "No description, unrecognised"
+      },
+      {
+        "name": "Myrmc Solutions Private Limited",
+        "reason": "No description, unrecognised"
+      },
+      {
+        "name": "Creatize Technologies Private Limited",
+        "reason": "No description or website"
+      },
+      {
+        "name": "Aadhigrp (OPC) Private Limited",
+        "reason": "No description or website"
+      },
+      {
+        "name": "Coldchainx Global Private Limited",
+        "reason": "No description, unrecognised"
+      },
+      {
+        "name": "Maddy Logistics LLP",
+        "reason": "Boilerplate description, no website"
+      },
+      {
+        "name": "Dokonaly Cargo Management Service Private Limited",
+        "reason": "No description or website"
+      },
+      {
+        "name": "Magneto Logiloop Private Limited",
+        "reason": "No description or website"
+      },
+      {
+        "name": "Wosm Shipping Private Limited",
+        "reason": "No description or website"
+      },
+      {
+        "name": "AI Cyber Solutions Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Glow & Grow Hr Consultancy Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Groveman Global Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Upskilltraining House Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "A And B Hr Associates Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Congruence Hr Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Go4Global Consulting Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Maidsy Technology Solutions Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Nithkavi Consultancy (OPC) Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Ascentforce Services Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Flometriq Filtration And Instrumentation Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Madras Research And Consulting Station Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Ritz Serve Oil And Gas Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Dyrocon Airtech Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Nagman Flow-Level Systems And Solutions LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Bindal Multipack LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Fusolve Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Vlh Leather Exports Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Cosmocrawler Space Exploration (OPC) Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Alpha Sonix Ndt Solutions Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Honeynbeaute (OPC) Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Unavar Food Inspection And Certification Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Tripoint Infra Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Eurus Helios Energy Infra Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Gosocharging Eco Power Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Kinetiq Energy Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Kinetic Industries Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Noonray Energy Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Mhc Cranes And Hoists Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Vasko Lh2 India Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Clenergy Innovations Private Limited",
+        "reason": "No description; unrecognised energy company"
+      },
+      {
+        "name": "Ace Renewtech Green Energie Private Limited",
+        "reason": "No description; likely solar installer, unrecognised"
+      },
+      {
+        "name": "Dominio Innovations Private Limited",
+        "reason": "No description or website"
+      },
+      {
+        "name": "Smie Industries Private Limited",
+        "reason": "Description is boilerplate; business unknown"
+      },
+      {
+        "name": "Tranquillity Technique Service India Private Limited",
+        "reason": "No description or website"
+      },
+      {
+        "name": "Ledify Innovations Private Limited",
+        "reason": "No description; unrecognised retailer"
+      },
+      {
+        "name": "Visatis Private Limited",
+        "reason": "No description; unrecognised"
+      },
+      {
+        "name": "Subk Retail LLP",
+        "reason": "No description or website"
+      },
+      {
+        "name": "Cruz Infotech LLP",
+        "reason": "No description; unrecognised"
+      },
+      {
+        "name": "Avikaaraya Retails Private Limited",
+        "reason": "No description or website"
+      },
+      {
+        "name": "Okuufit Private Limited",
+        "reason": "No description; unrecognised"
+      },
+      {
+        "name": "Pserv360 Private Limited",
+        "reason": "Vague corporate description, no clear product"
+      },
+      {
+        "name": "Byq India Private Limited",
+        "reason": "No description or website"
+      },
+      {
+        "name": "Myoz International Private Limited",
+        "reason": "Generic e-commerce objects, no product detail"
+      },
+      {
+        "name": "Ozellar Marine Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Reachgig Corporation Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Humcen Global Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Brandmidas Hospitality & Aviation Services Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Pampull Business Solutions LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Vendinvent Solutions Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Karminn Marine Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Digitsthra Creative Analytics LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Maas Factree Solutions Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Rayafeel Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Marks India Advisory Services Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Southshore Innovations Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Evomarine Ventures Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Sustainability Nexgen Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Serven Services Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Lis Startup Legalities LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Synerdyn Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Bags N Tags LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Corporate Pathavan LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Venture Assist Consulting Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Atmosquare Marketing & Advertising Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Oakstrat Consulting LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Traecit Business Consultants LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Hemath And Hemath Legal Consultant LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Macdes Innovation Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Nirbhav Automation Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Unibose Engineering India Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Udo Bots Innovations Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Prodot Painting Service Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Harp Car Parking Systems Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Mechonyx Automation Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Mister Bot Education",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Ecoo Hyper Retail Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Oneclick Support Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Rhb Mart Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Fourth Second Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Ezcost Wholesale Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Toys Wagon (OPC) Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Delium Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Ignacious Eroscart Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Foridun Retail Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Jbc Ventures Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Horizon Secure Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Bioteknix Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Vigilmate Solutions Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Sentta Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Defesa Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Sundara Lakshmi Electronics Security System",
+        "reason": "No description on record"
+      },
+      {
+        "name": "K Manjula",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Regional Story Tellers Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Star E Database Systems Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Shri Kamatchi Creative Studios LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Am Media And Sports Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Ssb Films Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "House Of Tuhil Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Makmis Leather Technology Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Odavaas Lifestyle Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Cinemapark Production Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Technical Textiles India",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Mojofito India Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Udaii",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Freshapps Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Ouja Development Center India Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Srish Logistics Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Dolphin Ship Management And Consultancy Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Gogo Cabs Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Angelic Online Services India Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Leggo Mobility Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Trailerman LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Asian Global Shipping Agencies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Hitro Logistics Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Shree Shubam Rentals Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Abadan Shipping Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Ayishanasrin Metal Alloys Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Biodronox Processes Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Vajra Recycling Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Skv E-Waste Recycling Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Thaal Innovations Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Cirklr E Waste Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Raymold Luminaires Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Qlnz Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Tunichal Automations (OPC) Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Vjsp System Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Cikit Electricals & Technologies India Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Kathir Sudhir Automation India Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Ucidam Design System Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Rotogenix India Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Chennai Institute Of Advanced Research Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Ferr Rivet Technologies And Solutions LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Terul Electronics (OPC) Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Mavs Global Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Skye Devices Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Ew2 We Ecotechnologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Pinak Global Prototyping Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Streamfiber (OPC) Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Krish Electro Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Scopus International Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Appzoid Technologies Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Meraki Infra Global",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Taara Labs Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Ficus Telecom Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Limaco Management Consultancy Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Vk Migration Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Flymechanics Travel Management LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Baradia Holidays Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Courtyard Tours Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Vsbeauty India Tours And Travels Privatelimited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Kiha Travels LLP",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Kaspviator Ventures Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Flytra Services Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Cabn India Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Vamsa Tech Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Ruuraa Holidays Private Limited",
+        "reason": "No description on record"
+      },
+      {
+        "name": "Aerodon Chopper Private Limited",
+        "reason": "No description on record"
+      }
+    ],
+    "services": [
+      {
+        "name": "Beau Roi Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ethos Analytics LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Convergent Data Science Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Cybryne IT Services And Consulting Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Nura Analytix LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ameinar International Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Amarint Consulting Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bayancloudtech Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Rsquare Konnect",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Exponential Analytics",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Clarityiq Analytics Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Blackfoxoffice",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Aforanalytics IT Solution Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Claritypeak Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Kiyo R&Amp;Amp;D Center And Laboratory LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Catarais Analytics Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Projas Consultancy Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Dharshini Diya Infotec (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Deeplance Solutions Private Limited",
+        "reason": "Generic digital and data solutions for clients"
+      },
+      {
+        "name": "Gygantech",
+        "reason": "Technology services and digital transformation consulting"
+      },
+      {
+        "name": "Kun Aerospace Private Limited",
+        "reason": "Engineering services provider to aerospace and energy"
+      },
+      {
+        "name": "Skylynk Unmanned Systems Private Limited",
+        "reason": "Website is a drone training academy"
+      },
+      {
+        "name": "Spatialmate Consultancy Private Limited",
+        "reason": "Consultancy registered in Dindigul, no product info"
+      },
+      {
+        "name": "Amigoo Aerospace Solutions Private Limited",
+        "reason": "Wire harness engineering services for OEMs"
+      },
+      {
+        "name": "Vimanam Airspace Private Limited",
+        "reason": "Drone aerial survey and mapping service provider"
+      },
+      {
+        "name": "Podhigai Ads Private Limited",
+        "reason": "Outdoor advertising agency"
+      },
+      {
+        "name": "Karvs Marketing Solutions Private Limited",
+        "reason": "Digital marketing and design agency"
+      },
+      {
+        "name": "Pickle Monk Advertising",
+        "reason": "Video production and branding studio"
+      },
+      {
+        "name": "Zaazau Private Limited",
+        "reason": "Content creation and social media management services"
+      },
+      {
+        "name": "Pressplay Collective Private Limited",
+        "reason": "Visual storytelling and production studio"
+      },
+      {
+        "name": "Surespace",
+        "reason": "Outdoor advertising media company"
+      },
+      {
+        "name": "Breedcoins",
+        "reason": "Web3 game development shop for clients"
+      },
+      {
+        "name": "H264U Creations LLP",
+        "reason": "Branding and digital marketing agency"
+      },
+      {
+        "name": "Catuskoti Entertainment Private Limited",
+        "reason": "Campaign and media production agency"
+      },
+      {
+        "name": "Dealflow Acquisition Ventures LLP",
+        "reason": "Digital marketing and sales consulting"
+      },
+      {
+        "name": "Traderoom Management LLP",
+        "reason": "Personal branding and marketing agency"
+      },
+      {
+        "name": "Websterfly Solutions (OPC) Private Limited",
+        "reason": "Design and digital marketing agency"
+      },
+      {
+        "name": "Meinigar Media",
+        "reason": "Digital transformation marketing agency"
+      },
+      {
+        "name": "Cxshowcommerce Tech Private Limited",
+        "reason": "Branding consultation organisation"
+      },
+      {
+        "name": "Brand Mascots India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Alpha Productions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Fika Creatives Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Brandtom &Amp; Brandter India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "We Define Net",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Soft Flyers Entrepreneurs",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Simba Signs",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Deepmark Solutions",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Optivia Business Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Dbl Medias Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Nigiyaka Media Ventures Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Mono Marketing Enterprises Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Vreon Tech India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Irex Studio LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Iq Techmax Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Deo Verse Innovative Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Prosuraksha Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Yugantaka Systems Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Triverse Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Genxrverse",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Digital Meridian Technology Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Dariyal Games Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Envision Sim Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Is360 Technologies And Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Hexmesh Products &Amp; Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Mn Engineering Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Sdre Analytical Laboratory Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ameee Ndt Inspection Engineers Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Cufi Mobility Consulting Private Limited",
+        "reason": "EV training, consulting and engineering staffing"
+      },
+      {
+        "name": "Catatech Systems Private Limited",
+        "reason": "Data and AI consulting for enterprises"
+      },
+      {
+        "name": "Squaremetre Valuers LLP",
+        "reason": "Asset valuation and engineering consultancy"
+      },
+      {
+        "name": "Deedot Studios Private Limited",
+        "reason": "Creative and digital media agency"
+      },
+      {
+        "name": "Jd Engineering &Amp; Consultants LLP",
+        "reason": "BIM and structural detailing services"
+      },
+      {
+        "name": "Dj Swift Allied Services Private Limited",
+        "reason": "Generic IT-enabled services/BPO objects clause"
+      },
+      {
+        "name": "Feynman Techsol Private Limited",
+        "reason": "Structural engineering and testing services"
+      },
+      {
+        "name": "Ashani Cost Consultants Private Limited",
+        "reason": "Construction cost consultancy"
+      },
+      {
+        "name": "Bim And Dez Service Private Limited",
+        "reason": "BIM and design services firm"
+      },
+      {
+        "name": "Virtuza Bimnxt LLP",
+        "reason": "BIM services firm"
+      },
+      {
+        "name": "Easy Chem Engineering Private Limited",
+        "reason": "Engineering consultancy for process industries"
+      },
+      {
+        "name": "Greyspace Engineering Services Private Limited",
+        "reason": "Structural design and detailing services"
+      },
+      {
+        "name": "Iepcc Solutions Private Limited",
+        "reason": "Engineering and project support services"
+      },
+      {
+        "name": "Urbora Private Limited",
+        "reason": "Urban design and research consultancy"
+      },
+      {
+        "name": "Wcms Investment Solutions Private Limited",
+        "reason": "Fundraising advisory and financial services since 2004"
+      },
+      {
+        "name": "Bokdia Grofin Business Services LLP",
+        "reason": "Business aggregator and financial services LLP"
+      },
+      {
+        "name": "Felicity Famille Offices Private Limited",
+        "reason": "Family office and concierge services"
+      },
+      {
+        "name": "Critixe Solutions Private Limited",
+        "reason": "Tax, audit and accounting services"
+      },
+      {
+        "name": "Finpreneurs Consulting LLP",
+        "reason": "Consulting LLP"
+      },
+      {
+        "name": "Ssg Insurance Brokers And Risk Managers Private Limited",
+        "reason": "Insurance broking services"
+      },
+      {
+        "name": "Taxla Services Private Limited",
+        "reason": "Tax, audit and compliance services"
+      },
+      {
+        "name": "Hedgy Wealth Management (OPC) Private Limited",
+        "reason": "Wealth management consultancy"
+      },
+      {
+        "name": "Smart Well Fluid Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bionyme Laboratories Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bioanalytica Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Chemgro Bioenergy Solutions (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Viora Innovation Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bioforge Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Litaa Academy LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Divapreneur Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Steam Troops Innovation Labs Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Qualithiran Safeworthy Solutions LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Mruthaa Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Zybeak Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Savage Works Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ecollege Academy Global Education Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Eladder4 U Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Microvic Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Quantevo Biztech (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Mathgym Learning India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ace Skill Development Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Max E-Smart Skills Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Acenovation India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Edufynd Global Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Edathena Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Think-Study Education Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Uec Abroad Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Cyfer Code Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Aanaivarukkum Shiksha Global Educational Consultancy LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Digital Epcs Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Rdes Engineering Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Jenesis Horizon Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Innovian Engineering Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Equad Engineering Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Digitekera Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Grafiqi Designworks Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Prodotype Design House Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Advertflair Studio Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Sree Raghavendra Electric Services Pvt Ltd",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Sv International Technologies",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Gaia Geo Science India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Lionshare Invention (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ifluids Engineering",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Tecdra Engineering Solutions LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Katworks Engineering Tech",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Penguincil.Design",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Citistrata Research Foundation",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Leading Edge Mediaa",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Scaleupsolutions And Programerr Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Gway Tech Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bee Aura Tech Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Yozy Techlabs Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Dgiverse Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ecosoft Zolutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Fl Smartech Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Largstone Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bhautik 3D Innovations(OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Rotehuegel Research Business Consultancy Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Simbioen Labs And Scientific Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Prsn Green Project Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Scada Geoinformatics Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Intris Consulting Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ascentya Research And Development Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Litelab Design Consultants LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Jayamm Digital Marketing",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Muthu Innovators &Amp; Creators Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Grctnc Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Zenvibes Digitech Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Transnodes Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Valuematters Org Consulting Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Destratum Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Sopos Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Pratique Cfo Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Vhigna Innovations Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Sagsontech Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Mindtreasury Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Crest Instruments",
+        "reason": "reviewed"
+      },
+      {
+        "name": "I-Cis Automation Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Prematix Software Solution Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Peninsular Research Operation Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bioneem Tec India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Axxelent Pharma Science Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Metawise Private Limited",
+        "reason": "Web3 marketing agency"
+      },
+      {
+        "name": "Dotex Creative Solutions Private Limited",
+        "reason": "Branding and digital marketing agency"
+      },
+      {
+        "name": "Grapdes Partners Private Limited",
+        "reason": "Branding, web and digital marketing agency"
+      },
+      {
+        "name": "Toss The Coin Private Limited",
+        "reason": "Marketing consulting firm"
+      },
+      {
+        "name": "Rbsorting Hat Private Limited",
+        "reason": "E-commerce enablement services for brands"
+      },
+      {
+        "name": "Canit Solutions Private Limited",
+        "reason": "360-degree digital agency"
+      },
+      {
+        "name": "Mnmarketzy Solutions Private Limited",
+        "reason": "Marketing and event management services"
+      },
+      {
+        "name": "Tech Tycoon Digital Solution LLP",
+        "reason": "AI consulting and digital services"
+      },
+      {
+        "name": "Cleverworks Interactive Private Limited",
+        "reason": "Healthcare digital marketing agency"
+      },
+      {
+        "name": "Stratrite Consulting Services Private Limited",
+        "reason": "Marketing and GTM consulting firm"
+      },
+      {
+        "name": "Krealogy Consultancy Private Limited",
+        "reason": "Marketing consultancy"
+      },
+      {
+        "name": "Brand Mindz Global Technology Private Limited",
+        "reason": "Branding and marketing agency"
+      },
+      {
+        "name": "Leadsmark Enterprises LLP",
+        "reason": "B2B lead generation agency"
+      },
+      {
+        "name": "Tanlax Commerce Private Limited",
+        "reason": "Digital marketing services"
+      },
+      {
+        "name": "Giftorz Advertising And Digital Marketing LLP",
+        "reason": "Advertising and digital marketing agency"
+      },
+      {
+        "name": "Reachwell Venturz Private Limited",
+        "reason": "Brand consulting agency"
+      },
+      {
+        "name": "Markstat",
+        "reason": "Business consulting and partnerships"
+      },
+      {
+        "name": "Digises",
+        "reason": "360-degree digital marketing company"
+      },
+      {
+        "name": "Zuan Technologies Private Limited",
+        "reason": "Google Ads management agency"
+      },
+      {
+        "name": "Cretium Business Solutions LLP",
+        "reason": "Design and digital marketing agency"
+      },
+      {
+        "name": "Sijang Sensory Branding Technology Private Limited",
+        "reason": "Sensory branding services for businesses"
+      },
+      {
+        "name": "Dotpng Creative Private Limited",
+        "reason": "Social media and digital marketing agency"
+      },
+      {
+        "name": "Pretty And Pixie",
+        "reason": "Digital marketing agency"
+      },
+      {
+        "name": "Pixel Monkey",
+        "reason": "Digital marketing agency"
+      },
+      {
+        "name": "Blue Koi Advisors",
+        "reason": "Business transformation and investment advisory"
+      },
+      {
+        "name": "Rakita Technologies LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ardens Hr Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Coreimpaqt-S (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Sukiru Talent Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Vinos Resource Management Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Nihon Edutech Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Workfreaks Corporate Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Cecureus Hr Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ieqs Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Neni Projects And Management Services LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Digishout Marcom Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Maven Academy LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Fourthforce Surveillance Indo Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Adr Techno Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Dexterity Design Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Chemlogic Solutions Private Limited (OPC)",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Branditude Corporate Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Tevel Cyber Corps Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Valkan Engineering An Aadhmin Alliance Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Solaura Power Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Sivanesan Subbiah Engineering LLP",
+        "reason": "Material handling equipment design and project execution"
+      },
+      {
+        "name": "Francis Suresh Balan",
+        "reason": "Clean energy consulting firm founded 1992"
+      },
+      {
+        "name": "Undo Bot Private Limited",
+        "reason": "Digital marketing and IT consultancy"
+      },
+      {
+        "name": "Aaccenos Solutions Private Limited",
+        "reason": "Research consortium offering R&D project services"
+      },
+      {
+        "name": "Jc Renewables (OPC) Private Limited",
+        "reason": "BIPV design consulting services"
+      },
+      {
+        "name": "Hydrogen Kilo Watt Technologies Private Limited",
+        "reason": "Engineering services for hydrogen and BESS"
+      },
+      {
+        "name": "Synergyrevo Global Business Services Private Limited",
+        "reason": "BPO services provider"
+      },
+      {
+        "name": "Sedin Technologies",
+        "reason": "Technology engineering and AI consulting for enterprises"
+      },
+      {
+        "name": "Rightnouu Aeim Technologies Private Limited",
+        "reason": "Multi-domain project execution services"
+      },
+      {
+        "name": "Vectra Corporate Services (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Impresario Homisafe LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Samudra Consultants Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Vetri Audit Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Iclean Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Saffrawn Facility Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ehs360 Labs Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Unitech Nexagen Solutions LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Cloent Innovations Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Thondri Ventures Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Electech O&Amp;M Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Le Intelligensia Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Test 2 Build Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Gft Advisors Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Sarva Robotics And Automation Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Innohat Systems Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Virtualpro Business Services LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Movolution Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Nexspaze Digital Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Savibas Automation Systems",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Astra Industrial Robotics",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Haasi Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Robota K2S",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ack Robotics",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Fortiserve Facility Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Cyberfort Digisec Solution Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Einshield Cybersecurity Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ashes Cybersecurity Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Altair Secure (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Trackbio Technologies LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Cyber Security Works Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Z-Axis Aggregators Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Infysec Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "D Cube",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Connex Dotz Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Holocraft Immersive Tech Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bhishma Media Lab Tamil Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Quantum Frameworks Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Mahi Infomedia LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Satvik Effects 365 And AI Innovation Studio Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Media Resonance LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Rsr Content Creation Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Shiloh Communication (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Stable Sapien Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Seyon-Di Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Theace Digital Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Admiral Vtms Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Itsho Industrial Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Mananyaa Techno Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Akhsheya Envirotech Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Fldec Systems Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Eubix Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Z System Intelligent Controls Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Flowmeasures Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Neovolt Engineering Solutions LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Novitat Engineering Solutions LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Dcubed Techno Solutions LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Primaeam Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Retech Lasers Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Universys Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Computer Transworld (IT) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Vidhra Networks Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Transcom Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Tranzwave Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Feasable Communications Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Forcecom Technology LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Tech3L Digital Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Z-Oli Networks Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Digics Network Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ginkos India",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Revopt Solution India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Nexolvetech LLP",
+        "reason": "reviewed"
+      }
+    ],
+    "thin": [
+      {
+        "name": "Vistrive Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ahqaf Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ncrypta Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "2Gethrs Data Fortress Innovations Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Varphi Ventures Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ravir Engineering Private Limited",
+        "reason": "Defence engineering firm; product vs contract work unclear"
+      },
+      {
+        "name": "Lunabotix Private Limited",
+        "reason": "Vague description, no product stated"
+      },
+      {
+        "name": "Ribzen Systems Private Limited",
+        "reason": "Pure marketing fluff, no product stated"
+      },
+      {
+        "name": "Beyonity Motors Private Limited",
+        "reason": "Lists everything from space to EVs; unclear focus"
+      },
+      {
+        "name": "North Pole Ventures Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Isupport Farming Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Millet Mart Ventures Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Vr Emerge India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Visionlab AI Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Xreuminov Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "D2Vr Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Evionics Automobile Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Iserveu Technology Private Limited",
+        "reason": "Known fintech infra firm; main HQ possibly Bhubaneswar"
+      },
+      {
+        "name": "Paybiz Technologies India Private Limited",
+        "reason": "Only marketing fluff; product unclear"
+      },
+      {
+        "name": "Haoda Payment Solutions Private Limited",
+        "reason": "No description; possibly a Chennai payments startup"
+      },
+      {
+        "name": "Tangible Thoughts Private Limited",
+        "reason": "Patent-commercialisation arm; products unclear"
+      },
+      {
+        "name": "Fabriplay Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Elcollectivo Endeavours Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Greenglobe Probiotics And Renewables Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Geoblue Water Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Parasuram Material Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Agrid Scientific LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Hetrogenebiotech Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bioflag Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Green Alchemy Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Thinkforge Ventures Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Temples Of India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Intellied Innovations Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Pentalark International Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Super Samurais Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Edukali Learning Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bodhitree Immertech Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Rinigo Technology Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Prezis Techno Produkt (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bluevance India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Frandzzo Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Crimsonedge Systems Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Razorback Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Grn Innovations Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Coovum Smart Systems And Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Hivericks Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Adventis Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Phantom Smart Labs Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Iomutans Solutions (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "First Gen E-Com India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Anneo Biotech Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Aran Empire Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ms Vision X Apr Labs Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Spotlooks Saas Solutions LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Threos Healthcare Pvt Ltd",
+        "reason": "reviewed"
+      },
+      {
+        "name": "S10 Health Safecare Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Sai Ram Medical Devices Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Truckrr Information Services Private Limited",
+        "reason": "No description; name suggests trucking information platform"
+      },
+      {
+        "name": "Purple Austyn Technologies (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Worksfresh Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Asvrl Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ezlease Ventures Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Technoleiter Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Blue Bright Energy LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Cyclowind Dynamics Private Limited",
+        "reason": "No description; name suggests wind-turbine tech"
+      },
+      {
+        "name": "Carbonminus Maharashtra One Private Limited",
+        "reason": "Appears to be a Cminus project SPV; possible duplicate"
+      },
+      {
+        "name": "Verdax New Energy Private Limited",
+        "reason": "Clean energy startup; description is generic fluff"
+      },
+      {
+        "name": "Libraa C Tech LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Niha Robotics Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Jag Robotics",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Zaptern Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Wicamro Solutions",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Hygie & Sani India Facility Services (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Exa Ecommerce Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Circlexperts Internet Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Canbmine Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Cyberhakz Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ln Infosec Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Madras Fintech Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Wardline Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Belenus Venture LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Chinma Cyber Security Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Keel Cyber Guardian Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Keerambadi Cyberspace Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Cynxt Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Codesecure Solutions",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Taanii Global Entertainment Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Generation360 Media Solutions",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Baanhem Ventures Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ippodhu Digital Media Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Webtime Movie Ocean Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Snyder Looms Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Harinila Textiles (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Anushree Multi Trades Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Rifa General (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ware Ecom Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Versez Tessile Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Fifo Future Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Behindinnovations Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Vinjamuri Innovations Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Suraksham Mobility Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Enviqual Technologies LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Greenrich Enviro Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Green Tree Enviro Energy Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ifox Ooh Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Wasted 360 Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Dr Jothi Hhcc",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Wkt Enviro Systems Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Genuine Reviver Industries Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Vbind Innovation Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bigsibucks Innovation Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Elbound Systems Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Amply Innovations Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Tukincorp Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Novalogic Systems (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Mobile Square Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Mirai Sensing Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Lageego Tour De Cabs Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Vishwaroopam Global Ventures (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Spektrum Hotels &Amp; Resorts Private Limited",
+        "reason": "reviewed"
+      }
+    ],
+    "traditional": [
+      {
+        "name": "Thamira Aerospace Private Limited",
+        "reason": "Precision CNC parts manufacturing job shop"
+      },
+      {
+        "name": "Peridot Advanced Materials Private Limited",
+        "reason": "Carbon fibre parts manufacturing and trading"
+      },
+      {
+        "name": "St Advanced Composites Private Limited",
+        "reason": "Composite parts manufacturer"
+      },
+      {
+        "name": "One Source Enterprises",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Jai Jawan Digital Marketing And IT Services LLP",
+        "reason": "services: digital marketing; name: marketing"
+      },
+      {
+        "name": "Pixtor",
+        "reason": "services: digital marketing"
+      },
+      {
+        "name": "Expandx",
+        "reason": "services: advertising agency"
+      },
+      {
+        "name": "Pixelate Brandlabs Private Limited",
+        "reason": "services: advertising agency"
+      },
+      {
+        "name": "Pacegreenlife Agro Private Limited",
+        "reason": "traditional: import"
+      },
+      {
+        "name": "Vijaiagrii Foods Buy N Earn Private Limited",
+        "reason": "traditional: trading"
+      },
+      {
+        "name": "Organic Positive India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Fapro-Farmer'S Products Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Stripe Impex Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Farm To Kart Agro Retail And Trades Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Kew Organic Farm Private Limited",
+        "reason": "traditional: manufacturer"
+      },
+      {
+        "name": "Winwal Agro International Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Sk Green Traders Private Limited",
+        "reason": "traditional: traders; name: traders"
+      },
+      {
+        "name": "Kio Farm Private Limited",
+        "reason": "traditional: manufacturer"
+      },
+      {
+        "name": "Zoomfarms Organic Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Vital Green Food Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Frutunes Food Products Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Mistwood Farms Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Green Cattle City Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Udo Institute Foundation",
+        "reason": "traditional: manufacturing"
+      },
+      {
+        "name": "Healthy Bowl Agro Foods Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Thooya Bhoomi",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bhairava Antiageing Private Limited",
+        "reason": "traditional: manufacturer"
+      },
+      {
+        "name": "Jen Organic Products Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Uyirvalam Foods Agro LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Terra Bio Naturals Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Red Wings International Private Limited",
+        "reason": "traditional: export"
+      },
+      {
+        "name": "Proteios Green Private Limited",
+        "reason": "traditional: exporters"
+      },
+      {
+        "name": "Aa Millet Foods And Enterprises Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bhoominalam Myharvest Farms Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Trafo Essentials Private Limited",
+        "reason": "traditional: rice"
+      },
+      {
+        "name": "Monumental Gifts Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Grafar Technology Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Helios Evc Solutions Private Limited",
+        "reason": "services: consulting; traditional: manufacturing"
+      },
+      {
+        "name": "Mpover India Tyre Eservice And Amc Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Scranta India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ponnar Valves India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "United Industries Auto Plastic Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Stark Hydraulics Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Nau Tech Asia Private Limited",
+        "reason": "traditional: casting"
+      },
+      {
+        "name": "Faradays Stamping Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Btech Precision Engineering (India) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ecodroppz Auto Care Services LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Rajus Equipments Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Smart Tooling Solution Private Limited",
+        "reason": "Precision mold design and manufacturing job shop"
+      },
+      {
+        "name": "Cybele Electra Private Limited",
+        "reason": "Wire and cable manufacturer"
+      },
+      {
+        "name": "Basetech Plastics Private Limited",
+        "reason": "Plastic injection molding parts maker"
+      },
+      {
+        "name": "Airtronic Ev Technologies Private Limited",
+        "reason": "EV parts manufacturing, charger installs and trading"
+      },
+      {
+        "name": "Mam Industries (OPC) Private Limited",
+        "reason": "Tooling manufacturer and engineering services"
+      },
+      {
+        "name": "Shiran Engineering Services Private Limited",
+        "reason": "Custom tooling and factory automation job work"
+      },
+      {
+        "name": "Drivetime 24 Automotive Private Limited",
+        "reason": "Used car retailer"
+      },
+      {
+        "name": "Studiotatva Dezigns Private Limited",
+        "reason": "Custom stainless steel fabrication studio"
+      },
+      {
+        "name": "Id Interiors And Design Studio Private Limited",
+        "reason": "Interior design firm"
+      },
+      {
+        "name": "Elraado Labs",
+        "reason": "Laboratory furniture manufacturer"
+      },
+      {
+        "name": "Yogarv Enterprises Private Limited",
+        "reason": "Hardware/fasteners trading business"
+      },
+      {
+        "name": "Enaall Civil And Interiors Private Limited",
+        "reason": "Civil and interiors contractor"
+      },
+      {
+        "name": "Lix Furniture &Amp; Seating Business Private Limited",
+        "reason": "Furniture and seating maker"
+      },
+      {
+        "name": "Pixel & Mortar Interior Services Privatelimited",
+        "reason": "Interior services firm"
+      },
+      {
+        "name": "Green Kalam Interior Designers Private Limited",
+        "reason": "Interior designers"
+      },
+      {
+        "name": "D2V Architectural Consultancy &Amp; Interiors LLP",
+        "reason": "Architecture consultancy and interiors"
+      },
+      {
+        "name": "Ndl Interiors Private Limited",
+        "reason": "Interior design firm"
+      },
+      {
+        "name": "Ztoa Furniconcepts India Private Limited",
+        "reason": "Interior decoration and furnishing services"
+      },
+      {
+        "name": "Elephanto Decor Private Limited",
+        "reason": "Interior design and execution company"
+      },
+      {
+        "name": "Freshview Interiors Private Limited",
+        "reason": "Interior design and build firm"
+      },
+      {
+        "name": "Pearl Interior And Infra Private Limited",
+        "reason": "Interior execution firm; tech claims secondary"
+      },
+      {
+        "name": "Casa Dezina Interiors Private Limited",
+        "reason": "Interior design firm"
+      },
+      {
+        "name": "Alma Architecture And Interior Design Private Limited",
+        "reason": "Architecture and interior design practice"
+      },
+      {
+        "name": "Avyaya Interior Private Limited",
+        "reason": "Interior design and execution firm"
+      },
+      {
+        "name": "Macrealities Design Private Limited",
+        "reason": "Interior and design services studio"
+      },
+      {
+        "name": "Woodeck India Private Limited",
+        "reason": "Modular furniture maker"
+      },
+      {
+        "name": "Backyard Story Private Limited",
+        "reason": "Architecture and design firm"
+      },
+      {
+        "name": "Buildcube Architects Private Limited",
+        "reason": "Architecture firm"
+      },
+      {
+        "name": "Aidia Tech LLP",
+        "reason": "LED display manufacturing and trading"
+      },
+      {
+        "name": "Trilogue Studio LLP",
+        "reason": "Architecture and design studio"
+      },
+      {
+        "name": "Evergrain Plywood Private Limited",
+        "reason": "Interior decorators"
+      },
+      {
+        "name": "Zoku Design And Technologies Private Limited",
+        "reason": "Handcrafted metal texture design studio"
+      },
+      {
+        "name": "Limestone Designs Private Limited",
+        "reason": "Interior design studio"
+      },
+      {
+        "name": "Hpr Venturess India Private Limited",
+        "reason": "Toilet cubicle partition supplier"
+      },
+      {
+        "name": "Studio Nra-Node Rivulet Architects",
+        "reason": "Architecture firm"
+      },
+      {
+        "name": "Vibrant Homes",
+        "reason": "Home interior design company"
+      },
+      {
+        "name": "Aish Living Private Limited",
+        "reason": "Architecture and interior design firm"
+      },
+      {
+        "name": "Komonk Design Studio (OPC) Private Limited",
+        "reason": "Interior design studio"
+      },
+      {
+        "name": "Tharagai Buildworks (OPC) Private Limited",
+        "reason": "Interior and building construction contractor"
+      },
+      {
+        "name": "Spacioworks Interio Private Limited",
+        "reason": "Architecture, construction and interior design firm"
+      },
+      {
+        "name": "Prangio Designs Private Limited",
+        "reason": "Interior design firm"
+      },
+      {
+        "name": "Jkpro Projects & Interior Solutions Private Limited",
+        "reason": "Architecture and interior design firm"
+      },
+      {
+        "name": "Kapa Interiors Private Limited",
+        "reason": "Interior design firm"
+      },
+      {
+        "name": "Spacelush Interiors Private Limited",
+        "reason": "Interior design firm, no product info"
+      },
+      {
+        "name": "Demure Interiors Private Limited",
+        "reason": "Turnkey interior design and execution firm"
+      },
+      {
+        "name": "Aadhiraa Business Solutions Private Limited",
+        "reason": "Wallcoverings, flooring and decor product supplier"
+      },
+      {
+        "name": "Rsm Infinite Dimensions Private Limited",
+        "reason": "Modular kitchen and wardrobe manufacturer since 2006"
+      },
+      {
+        "name": "Pes Projects Private Limited",
+        "reason": "Turnkey interior and lab fit-out contractor"
+      },
+      {
+        "name": "Renovpro Home Decor LLP",
+        "reason": "Painting contractor and home renovation services"
+      },
+      {
+        "name": "Woodenmantra Handcrafts And Interiors Private Limited",
+        "reason": "Handcrafted furniture and interiors"
+      },
+      {
+        "name": "Livsmart Interior Private Limited",
+        "reason": "Interior company with furniture factory"
+      },
+      {
+        "name": "Interiorise",
+        "reason": "Affordable home and office interior design firm"
+      },
+      {
+        "name": "Kevin Jose Builders Private Limited",
+        "reason": "Building contractor"
+      },
+      {
+        "name": "Instaa Precast India (OPC)Pvt Ltd",
+        "reason": "Precast building construction company"
+      },
+      {
+        "name": "Indtam Engineering Private Limited",
+        "reason": "Pre-engineered steel structure fabricator"
+      },
+      {
+        "name": "Mcube Readymix Private Limited",
+        "reason": "Ready-mix concrete supplier"
+      },
+      {
+        "name": "M.S. Tools And Mfg Company Private Limited",
+        "reason": "Carbide cutting tools manufacturer"
+      },
+      {
+        "name": "Brickbus Technologies Private Limited",
+        "reason": "Construction materials trader"
+      },
+      {
+        "name": "Kepl Engineering Private Limited",
+        "reason": "EPC contracting company"
+      },
+      {
+        "name": "Susag Mep Engineers Private Limited",
+        "reason": "MEP contracting company"
+      },
+      {
+        "name": "Vapra Enterprises Private Limited",
+        "reason": "Mining, aggregates and ready-mix concrete"
+      },
+      {
+        "name": "Simple Facade Solutions Private Limited",
+        "reason": "Facade cleaning and maintenance services"
+      },
+      {
+        "name": "Ing Europtech Private Limited",
+        "reason": "Woodworking machinery importer and trader"
+      },
+      {
+        "name": "Great Infra Integrated Private Limited",
+        "reason": "Roads, bridges and civil construction company"
+      },
+      {
+        "name": "Yuvamodern Builders Private Limited",
+        "reason": "Builders/construction company"
+      },
+      {
+        "name": "Lithikesh Trading &Amp; Infrastructure Developers Private Limited",
+        "reason": "Trading and infrastructure developer"
+      },
+      {
+        "name": "Satiq Concrete Manufacturer Private Limited",
+        "reason": "Concrete manufacturer"
+      },
+      {
+        "name": "Royalrvs Tele Fab Private Limited",
+        "reason": "Fabrication company"
+      },
+      {
+        "name": "Mohandoss Infra LLP",
+        "reason": "Infrastructure/construction firm"
+      },
+      {
+        "name": "Poclane Construction Equipment India Private Limited",
+        "reason": "Construction equipment business"
+      },
+      {
+        "name": "Tesco Structures LLP",
+        "reason": "Structural construction firm"
+      },
+      {
+        "name": "Admire Emulsions And Sealants India Private Limited",
+        "reason": "Paints, emulsions and sealants maker"
+      },
+      {
+        "name": "A S Homes And Developers Private Limited",
+        "reason": "Home builder and developer"
+      },
+      {
+        "name": "Madras Materials And Construction Private Limited",
+        "reason": "Construction materials and contracting"
+      },
+      {
+        "name": "Gts Facility Management Services Private Limited",
+        "reason": "Facility management services"
+      },
+      {
+        "name": "Dc360 Labs Private Limited",
+        "reason": "Architecture and construction services firm"
+      },
+      {
+        "name": "Polaris Infra Solutions Private Limited",
+        "reason": "Aluminium sections and windows supplier"
+      },
+      {
+        "name": "Future Max Contracting Private Limited",
+        "reason": "Industrial contracting company"
+      },
+      {
+        "name": "Adr Contracting Private Limited",
+        "reason": "Civil construction and interiors contractor"
+      },
+      {
+        "name": "Chen Infra India Projects Private Limited",
+        "reason": "Infrastructure construction company"
+      },
+      {
+        "name": "Lannar Smart Homes Private Limited",
+        "reason": "Home construction company, Kerala-based"
+      },
+      {
+        "name": "Shree Vishwachariya Private Limited",
+        "reason": "Real estate plotted developments"
+      },
+      {
+        "name": "Leuven Construction Private Limited",
+        "reason": "Construction company"
+      },
+      {
+        "name": "G-Confiance Engineering Service Private Limited",
+        "reason": "MEP and fire-fighting contractor"
+      },
+      {
+        "name": "Chin Dbc Private Limited",
+        "reason": "Civil and EPC construction company"
+      },
+      {
+        "name": "Nivyera Ventures Private Limited",
+        "reason": "Real estate and construction developer"
+      },
+      {
+        "name": "Refranox Insulation Private Limited",
+        "reason": "Industrial insulation and refractory works"
+      },
+      {
+        "name": "Firstnest Constructions Private Limited",
+        "reason": "Construction company"
+      },
+      {
+        "name": "Kaadosh Real Estates Private Limited",
+        "reason": "Real estate and construction company"
+      },
+      {
+        "name": "Kennz Technologies LLP",
+        "reason": "Water treatment and sports court contractor since 2005"
+      },
+      {
+        "name": "Unico Housing Finance Private Limited",
+        "reason": "Housing finance lender"
+      },
+      {
+        "name": "Nestavia Home Finance Private Limited",
+        "reason": "Housing finance lender"
+      },
+      {
+        "name": "Nuberry Stores Private Limited",
+        "reason": "Kids clothing retailer"
+      },
+      {
+        "name": "Sasa Printwear Private Limited",
+        "reason": "Printwear/garment business"
+      },
+      {
+        "name": "Naturesjoy Herbal Cosmetics Private Limited",
+        "reason": "Herbal cosmetics maker, no tech angle"
+      },
+      {
+        "name": "Ecozara Initiatives Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ryka Worldwide Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Vasana Fashion Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Performance Apparel Enterprises Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Lets Buysarees Online Service Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Amor Eliz Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Raul Clothing LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Maj Silver Arts Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Kalai House Of Linen",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Sk Textile Hotspot (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Sweetsultan Clothing Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bluethread Originals (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Beauty Verse Private Limited",
+        "reason": "services: our services; traditional: salon"
+      },
+      {
+        "name": "Opal Trenzi Fashion (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Rajat Emporium LLP",
+        "reason": "traditional: manufacture"
+      },
+      {
+        "name": "Tanshvi Apparels LLP",
+        "reason": "traditional: apparels"
+      },
+      {
+        "name": "The Style Fusion Unisex Saloon (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Tutuscare LLP",
+        "reason": "traditional: manufacturer"
+      },
+      {
+        "name": "Needha Gold Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Taravalli Jewelry Store Private Limited",
+        "reason": "traditional: gold"
+      },
+      {
+        "name": "Value Mount Lixiviate Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Urbanzaveri Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Tvfm Synergy LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Purushu Arie Fashions &Amp; Apparels (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Inkowo Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Crowd Designs Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Knot44 Merch LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Finer Thread Wearables (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Labeleco.Shop (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "House Of Kimyrah Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Da Extensionzz Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Divas Mantra Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Moses And Stanis LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Fashion Equation Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Uranus Oil Corp LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ensens Perfumery Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Superpristine India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Plaskon Plastics Eco Circular Private Limited",
+        "reason": "services: consulting; traditional: chemicals"
+      },
+      {
+        "name": "Harsh Vlh Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Akra Minerals LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Wishkrish Agrosciences Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Wintech Polysol Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Kidin Industries Private Limited",
+        "reason": "traditional: chemicals; name: industries"
+      },
+      {
+        "name": "Saluszen Additives India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Nanda Devi Bio Energy LLP",
+        "reason": "traditional: chemicals"
+      },
+      {
+        "name": "Queensvial Industries India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Mahaveer Surfactants International Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Barrenwort Enterprises Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Industria Quimica LLP",
+        "reason": "services: service provider; traditional: chemicals"
+      },
+      {
+        "name": "Shanthi Resins Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bayutech",
+        "reason": "services: consulting; traditional: chemicals"
+      },
+      {
+        "name": "A1 Aqua Treat Solution Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Jain Titanium Private Limited",
+        "reason": "traditional: chemicals"
+      },
+      {
+        "name": "Naviyaantech LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Sahaba Hygiene Products Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Haley Consumer Products Private Limited",
+        "reason": "traditional: chemicals"
+      },
+      {
+        "name": "Refmax Refrigerants LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bchemix Private Limited",
+        "reason": "traditional: chemicals"
+      },
+      {
+        "name": "Scheller Enterprises Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Intelli Fluid Tech India Private Limited",
+        "reason": "services: consultancy; traditional: chemicals"
+      },
+      {
+        "name": "Varnam Impex Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bluepeak Agro LLP",
+        "reason": "services: consultants; traditional: chemicals"
+      },
+      {
+        "name": "Petrocoat Speciality Chemicals Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Infineon Poly Solutions India Private Limited",
+        "reason": "services: consulting; traditional: chemicals"
+      },
+      {
+        "name": "Actvpak Chem (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Silicate India Private Limited",
+        "reason": "traditional: chemicals"
+      },
+      {
+        "name": "Chemzest Technoproducts Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Rac Global Chemicals LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "V4Tech Conchem LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Vibrant Colortech Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Arka Green Paint LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Havilah Traders",
+        "reason": "traditional: traders; name: traders"
+      },
+      {
+        "name": "S2M Nutraceuticals",
+        "reason": "traditional: chemicals"
+      },
+      {
+        "name": "Nanoviv Technologies India Private Limited",
+        "reason": "traditional: chemicals"
+      },
+      {
+        "name": "Sree Sanga Solutions Private Limited",
+        "reason": "traditional: chemicals"
+      },
+      {
+        "name": "Saraak Agrochemicals",
+        "reason": "traditional: chemicals"
+      },
+      {
+        "name": "Amvyrad Greenrich Private Limited",
+        "reason": "services: consultants; traditional: manufacturers"
+      },
+      {
+        "name": "Zovial Imperium Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Labzee Biotech Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Affyclone Laboratories Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bio Kits India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Brahmo Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Nexo Global Biocide And Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Origin Law Labs Private Limited",
+        "reason": "services: legal services"
+      },
+      {
+        "name": "Scotsgrad Consulting Services Private Limited",
+        "reason": "services: consulting; name: services"
+      },
+      {
+        "name": "Brk Soft Corporate Services Private Limited",
+        "reason": "services: consulting; traditional: promoters; name: services"
+      },
+      {
+        "name": "Shakshi School Of Business Management Private Limited",
+        "reason": "traditional: import"
+      },
+      {
+        "name": "Uru Instruments Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Rotarymaster Manufacturing Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Koenig Conveyors Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Praktik Consulting Engineers Private Limited",
+        "reason": "services: consulting; traditional: construction"
+      },
+      {
+        "name": "Virucut India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Sthalam Decors Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Inrada O.G.R.S. Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Irg Innovative Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Scorpio Sealings Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Kalpavriksha Growth Solutions Private Limited",
+        "reason": "traditional: manufacturing"
+      },
+      {
+        "name": "Rapid Hvac Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Wehark Solutions Private Limited",
+        "reason": "traditional: wholesale"
+      },
+      {
+        "name": "Jokar Creations Private Limited",
+        "reason": "services: digital marketing"
+      },
+      {
+        "name": "Officeonly (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Reverseaxis Private Limited",
+        "reason": "services: consulting"
+      },
+      {
+        "name": "Trioath Engineering Private Limited",
+        "reason": "services: manpower"
+      },
+      {
+        "name": "Ibeam Engineering Services Private Limited",
+        "reason": "traditional: steel; name: services"
+      },
+      {
+        "name": "Planytics Solutions Private Limited",
+        "reason": "traditional: manufacturing"
+      },
+      {
+        "name": "Stellarfringe Services Private Limited",
+        "reason": "services: manpower; traditional: security services; name: services"
+      },
+      {
+        "name": "Axisrooms Travel Distribution Solutions Private Limited",
+        "reason": "traditional: travel"
+      },
+      {
+        "name": "Britly Technologies India Private Limited",
+        "reason": "services: consulting"
+      },
+      {
+        "name": "Ipuvi Solution Private Limited",
+        "reason": "services: consulting"
+      },
+      {
+        "name": "Green Publishing India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Arush Cleantek Private Limited",
+        "reason": "traditional: hospital"
+      },
+      {
+        "name": "Akino Tech Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Refiny Industries Private Limited",
+        "reason": "traditional: manufacturer; name: industries"
+      },
+      {
+        "name": "Carbyne Energy Technologies Private Limited",
+        "reason": "traditional: manufacturing"
+      },
+      {
+        "name": "Avris Environment Technologies Private Limited",
+        "reason": "services: consultancy; traditional: manufacturing"
+      },
+      {
+        "name": "Samudhyoga Waste Chakra Private Limited",
+        "reason": "traditional: fabrication"
+      },
+      {
+        "name": "Pyxis Healthcare Private Limited",
+        "reason": "traditional: manufacture"
+      },
+      {
+        "name": "Rio Fuels Caare Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Goldenstar Innovation Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Esd Engineering &Amp; Consulting Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Aaditya Raksha Renewables Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Locogrow Solutions Private Limited",
+        "reason": "services: service provider"
+      },
+      {
+        "name": "Ecocycle Solar LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Foodezeeonwheels Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Starfin Secure Services LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Nst Hi Tech Recycling Private Limited",
+        "reason": "traditional: steel"
+      },
+      {
+        "name": "Harmony Environmental Systems Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Sora Trades Private Limited",
+        "reason": "traditional: trading"
+      },
+      {
+        "name": "Foodigo.In",
+        "reason": "services: service provider"
+      },
+      {
+        "name": "Bluebase Software Services Private Limited",
+        "reason": "services: software services; name: services"
+      },
+      {
+        "name": "Flick Deals (OPC) Private Limited",
+        "reason": "traditional: dealer"
+      },
+      {
+        "name": "Concinnate Technology Solutions India Private Limited",
+        "reason": "services: consulting"
+      },
+      {
+        "name": "Bayoftech Private Limited",
+        "reason": "traditional: manufacturers"
+      },
+      {
+        "name": "Thingks Infomatics LLP",
+        "reason": "services: software services"
+      },
+      {
+        "name": "Telfi Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Thath Sath Ventures Private Limited",
+        "reason": "traditional: manufacturers"
+      },
+      {
+        "name": "South North Hospitality Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Shivaz Oilrefinery Private Limited",
+        "reason": "traditional: export"
+      },
+      {
+        "name": "Sensa Impex Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Benani Foods Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Uzhavarbumi Agro Products Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Kaaikani Bites Manufacturing Private Limited",
+        "reason": "traditional: manufacturing"
+      },
+      {
+        "name": "Cw Trades Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Flame Zero LLP",
+        "reason": "traditional: manufacture"
+      },
+      {
+        "name": "Sakro Enterprises Private Limited",
+        "reason": "traditional: distribution; name: enterprises"
+      },
+      {
+        "name": "Manjappai Ecom Solutions Private Limited",
+        "reason": "services: consulting"
+      },
+      {
+        "name": "Prachodhaya Foods Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Mooladhara Organic Products Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Craveluxe (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Rabbagash (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Fresh Crush Ventures LLP",
+        "reason": "traditional: catering"
+      },
+      {
+        "name": "Karpagavriksha Farms And Foods Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Seamless Speciality Foods And Beverages Private Limited",
+        "reason": "traditional: trader"
+      },
+      {
+        "name": "Arnicka Agro Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Meharaj Foods Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Donedeal Foods And Services LLP",
+        "reason": "traditional: boutique; name: services"
+      },
+      {
+        "name": "Foodgrove India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ookam Technology Services Private Limited",
+        "reason": "services: it services; name: services"
+      },
+      {
+        "name": "Black Arrow Data Matrix Private Limited",
+        "reason": "services: it services"
+      },
+      {
+        "name": "Power IT Services Private Limited",
+        "reason": "services: it services; name: services"
+      },
+      {
+        "name": "Cssup Consultancy Services Private Limited",
+        "reason": "services: consultancy; traditional: catering; name: consultancy"
+      },
+      {
+        "name": "Clarity Travel Solutions Private Limited",
+        "reason": "services: it services; traditional: travel"
+      },
+      {
+        "name": "Accexell LLP",
+        "reason": "services: it services"
+      },
+      {
+        "name": "Meiiporul Solutions Private Limited",
+        "reason": "services: it services"
+      },
+      {
+        "name": "Hireal Technologies Private Limited",
+        "reason": "services: it services; traditional: manufacturing"
+      },
+      {
+        "name": "Hostcupid Web Solutions Private Limited",
+        "reason": "services: it services"
+      },
+      {
+        "name": "Harivara Global Service Private Limited",
+        "reason": "services: it services"
+      },
+      {
+        "name": "Cestrum Technologies Private Limited",
+        "reason": "services: it services"
+      },
+      {
+        "name": "Zupain Tech Private Limited",
+        "reason": "services: it services; traditional: distribution"
+      },
+      {
+        "name": "Spantag Technologies Private Limited",
+        "reason": "services: it services"
+      },
+      {
+        "name": "Risein Tech Private Limited",
+        "reason": "services: it services; traditional: dealer"
+      },
+      {
+        "name": "Mangoleap Private Limited",
+        "reason": "services: it services"
+      },
+      {
+        "name": "Clazyworks Technologies Private Limited",
+        "reason": "services: it services"
+      },
+      {
+        "name": "Itgs Services Private Limited",
+        "reason": "services: it services; name: services"
+      },
+      {
+        "name": "Kanippu Systems Private Limited",
+        "reason": "services: it services"
+      },
+      {
+        "name": "Hoopoe Infoedge Private Limited",
+        "reason": "services: it services"
+      },
+      {
+        "name": "Grayshift Technologies (OPC) Private Limited",
+        "reason": "services: it services"
+      },
+      {
+        "name": "Buildingblocks Software Services Private Limited",
+        "reason": "services: software services; name: services"
+      },
+      {
+        "name": "Alsync Global Solutions (OPC) Private Limited",
+        "reason": "services: it services"
+      },
+      {
+        "name": "Zaire Technologies LLP",
+        "reason": "services: it services"
+      },
+      {
+        "name": "Seraminds Consulting Private Limited",
+        "reason": "services: consulting; traditional: manufacturing"
+      },
+      {
+        "name": "Accuknox India Private Limited",
+        "reason": "services: it services"
+      },
+      {
+        "name": "Schopfer Stratagem Private Limited",
+        "reason": "services: it services"
+      },
+      {
+        "name": "Appist IT Solutions Private Limited",
+        "reason": "services: it services"
+      },
+      {
+        "name": "Flexmotiv Technologies Private Limited",
+        "reason": "traditional: manufacturing"
+      },
+      {
+        "name": "Yantur Manufacturing Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Quicklab Services Private Limited",
+        "reason": "services: manpower; traditional: manufacturing; name: services"
+      },
+      {
+        "name": "Gmn Healthcare Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Wegomeds Health Care Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ecocharm Private Limited",
+        "reason": "traditional: manufacturer"
+      },
+      {
+        "name": "Nanotech Equipments Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ecoscape Life Science Private Limited",
+        "reason": "traditional: distributors"
+      },
+      {
+        "name": "Aog Ventures Private Limited",
+        "reason": "Wellness hospitality stays via franchising, not tech product"
+      },
+      {
+        "name": "Bhn Surgicals Private Limited",
+        "reason": "Surgical instrument manufacturer and supplier"
+      },
+      {
+        "name": "Unigene Pharmaceuticals Private Limited",
+        "reason": "Pharma marketing and distribution company"
+      },
+      {
+        "name": "Lumbar Healthtech Private Limited",
+        "reason": "Medical product importer and authorised agent"
+      },
+      {
+        "name": "Pagirvu Enterprises LLP",
+        "reason": "Rural agriculture promotion enterprise, no tech product"
+      },
+      {
+        "name": "Nanotek Solutions",
+        "reason": "Distributor and servicer of imported scientific instruments"
+      },
+      {
+        "name": "Noarch Innovations Private Limited",
+        "reason": "Technology product distributor"
+      },
+      {
+        "name": "Climetuves Engineering Private Limited",
+        "reason": "Reseller of foreign principals' engineering products"
+      },
+      {
+        "name": "Mags Biomechinst Products And Services LLP",
+        "reason": "Vague products-and-services trading firm"
+      },
+      {
+        "name": "Officeoye Corporate Supplies Private Limited",
+        "reason": "Corporate gifting supplier"
+      },
+      {
+        "name": "Gigatek Batteries Private Limited",
+        "reason": "Battery trading and distribution"
+      },
+      {
+        "name": "Vasi Financial Services Private Limited",
+        "reason": "Loan channel partner for banks and NBFCs"
+      },
+      {
+        "name": "Hydrohype LLP",
+        "reason": "Branded water bottle promotions"
+      },
+      {
+        "name": "Dazzlemonk (OPC) Private Limited",
+        "reason": "Numismatics collectibles retailer"
+      },
+      {
+        "name": "Thulasi International Private Limited",
+        "reason": "Export facilitation for manufacturers"
+      },
+      {
+        "name": "Reliable Oem Industries",
+        "reason": "Self-adhesive tape conversion manufacturer"
+      },
+      {
+        "name": "Godwin Logistics",
+        "reason": "Cargo logistics operator with generic tech claims"
+      },
+      {
+        "name": "Apm Kingstrack Technologies",
+        "reason": "Generic GPS tracker device manufacturer/seller"
+      },
+      {
+        "name": "Seatusker Ship Management Private Limited",
+        "reason": "Ship management company"
+      },
+      {
+        "name": "Rkl Shipping &Amp; Logistics Private Limited",
+        "reason": "Freight shipping and logistics operator"
+      },
+      {
+        "name": "Suguna Stamp And Seal Private Limited",
+        "reason": "Document pickup and courier delivery service"
+      },
+      {
+        "name": "Up4 International Private Limited",
+        "reason": "General logistics services company"
+      },
+      {
+        "name": "Honeycore Products Private Limited",
+        "reason": "Paper honeycomb packaging manufacturer"
+      },
+      {
+        "name": "Kaap Cargo Logistics Solutions Private Limited",
+        "reason": "Freight forwarding services"
+      },
+      {
+        "name": "Phoenix Warehousing And Logistics Services Private Limited",
+        "reason": "3PL warehousing operator"
+      },
+      {
+        "name": "Thillaiyaan Overseas Private Limited",
+        "reason": "Export-import trader"
+      },
+      {
+        "name": "Dhanya Logistics Private Limited",
+        "reason": "Logistics and manpower services provider"
+      },
+      {
+        "name": "S&S Logistics Management Services LLP",
+        "reason": "Logistics services with generic tech claims"
+      },
+      {
+        "name": "Accelerate Forwarding Private Limited",
+        "reason": "Freight forwarding and customs brokerage"
+      },
+      {
+        "name": "Oceanmarque Shipping Private Limited",
+        "reason": "Generic logistics services provider"
+      },
+      {
+        "name": "Boppudi Logistics & Shipping India Private Limited",
+        "reason": "Transport operator of a real estate group"
+      },
+      {
+        "name": "Vigneswara Logistics Private Limited",
+        "reason": "Clearing and forwarding agent"
+      },
+      {
+        "name": "Nexus Logistics And Exports Private Limited",
+        "reason": "Logistics and exports firm with boilerplate description"
+      },
+      {
+        "name": "Reiki Logistics Private Limited",
+        "reason": "Logistics and shipping operator"
+      },
+      {
+        "name": "Khenmarg Logistics Sourcing Private Limited",
+        "reason": "Freight forwarding services"
+      },
+      {
+        "name": "Sithara Logistics India Private Limited",
+        "reason": "Warehousing, transport and HR services"
+      },
+      {
+        "name": "Chellappa Logistics Private Limited",
+        "reason": "Transportation and storage services"
+      },
+      {
+        "name": "Gajah Logistics LLP",
+        "reason": "Export-import logistics services"
+      },
+      {
+        "name": "Fleetooo Logitech Private Limited",
+        "reason": "Generic freight and warehousing services"
+      },
+      {
+        "name": "Azimar Shipping &Amp; Logistics LLP",
+        "reason": "Shipping firm owned by Kuwaiti business group"
+      },
+      {
+        "name": "Starship L And L Project Logistics India Private Limited",
+        "reason": "Project freight forwarding"
+      },
+      {
+        "name": "Kmp Freight Private Limited",
+        "reason": "Freight forwarding and customs brokerage"
+      },
+      {
+        "name": "Ria Shipping (OPC) Private Limited",
+        "reason": "End-to-end logistics services"
+      },
+      {
+        "name": "Shamcor International Logistics Private",
+        "reason": "Export-import and door-to-door logistics"
+      },
+      {
+        "name": "Abn Amex Heavy Projects Private Limited",
+        "reason": "Heavy project logistics operator"
+      },
+      {
+        "name": "Maxcel Global Logistics Private Limited",
+        "reason": "Logistics services company"
+      },
+      {
+        "name": "Narpavi Logistics Private Limited",
+        "reason": "Logistics services company"
+      },
+      {
+        "name": "Labyrinth Logistics Private Limited",
+        "reason": "Cargo forwarding and customs clearing agent"
+      },
+      {
+        "name": "Penda Private Limited",
+        "reason": "services: consultancy; traditional: security services"
+      },
+      {
+        "name": "I Prompt Facility Management Services Private Limited",
+        "reason": "traditional: facility management; name: services"
+      },
+      {
+        "name": "Fo-Hr And Recruitment Private Limited",
+        "reason": "services: recruitment"
+      },
+      {
+        "name": "Meritlife Technologies Private Limited",
+        "reason": "services: manpower"
+      },
+      {
+        "name": "Bx Consulting LLP",
+        "reason": "services: consulting; traditional: security services"
+      },
+      {
+        "name": "Shastav Tech Private Limited",
+        "reason": "services: manpower; traditional: manufacturing"
+      },
+      {
+        "name": "Itechex Consultancy Services Private Limited",
+        "reason": "services: consultancy; name: consultancy"
+      },
+      {
+        "name": "Rr Recruit Tech Solutions Private Limited",
+        "reason": "services: placement"
+      },
+      {
+        "name": "Students Circles India Private Limited",
+        "reason": "services: recruitment"
+      },
+      {
+        "name": "Softone Hr Solutions Private Limited",
+        "reason": "services: staffing"
+      },
+      {
+        "name": "Velocida Private Limited",
+        "reason": "services: consultancy"
+      },
+      {
+        "name": "Vrv Security Cum Man Power Agency (OPC) Private Limited",
+        "reason": "services: manpower; traditional: security guards; name: agency"
+      },
+      {
+        "name": "Hitaartha Consulting LLP",
+        "reason": "services: consulting"
+      },
+      {
+        "name": "Talenttribe Consulting Private Limited",
+        "reason": "services: consulting"
+      },
+      {
+        "name": "Samy Engineering Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Savi3 Hr Global Solutions (OPC) Private Limited",
+        "reason": "services: outsourcing"
+      },
+      {
+        "name": "Green Ray Technologies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Capital Technical Services",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Rr Precision Engineering & Granites Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Espure Water Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Thisaiindia Ventures LLP",
+        "reason": "traditional: manufacturing"
+      },
+      {
+        "name": "Powertechelectro Mechanical Industries Private Limited",
+        "reason": "traditional: import; name: industries"
+      },
+      {
+        "name": "Baid Foodpac Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Sebhan Ventifan Systems Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ranell Air Conditioning Services Co. LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Evolution Access Technologies Private Limited",
+        "reason": "traditional: steel"
+      },
+      {
+        "name": "Flysbs Aviation Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Cloudnine Machining Private Limited",
+        "reason": "traditional: machining"
+      },
+      {
+        "name": "Innocool (India) Private Ltd",
+        "reason": "traditional: manufactures"
+      },
+      {
+        "name": "Mobismart Card Technology Private Limited",
+        "reason": "traditional: manufacture"
+      },
+      {
+        "name": "Foams India Bed Products",
+        "reason": "traditional: manufacturing"
+      },
+      {
+        "name": "Auxiliary Engineering",
+        "reason": "reviewed"
+      },
+      {
+        "name": "United Offshore Services",
+        "reason": "services: our services; name: services"
+      },
+      {
+        "name": "Ska Renewable Energy Private Limited",
+        "reason": "traditional: construction"
+      },
+      {
+        "name": "Hiacc Engineering And Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Pukazh Solar Private Limited",
+        "reason": "traditional: manufacturing"
+      },
+      {
+        "name": "Jk Solar Power Industries LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Century Solar Projects Private Limited",
+        "reason": "services: system integrator; traditional: construction"
+      },
+      {
+        "name": "Suriearn Smart Solar Systems Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "E-Hands Energy (India) Private Limited",
+        "reason": "traditional: manufacturers"
+      },
+      {
+        "name": "Tenses Safe Energies (OPC) Private Limited",
+        "reason": "CBG/hydrogen plant project developer, no clear product"
+      },
+      {
+        "name": "Aruvi Solar Enterprises Private Limited",
+        "reason": "Solar panel seller"
+      },
+      {
+        "name": "Mrs Equipment Trading Private Limited",
+        "reason": "Generic industrial equipment trading/manufacturing"
+      },
+      {
+        "name": "Handswell'S Chain Industries LLP",
+        "reason": "Conveyor chain manufacturer"
+      },
+      {
+        "name": "Vaithianathaswamy Thunai Roarke Construction Private Limited",
+        "reason": "Solar installation/construction services"
+      },
+      {
+        "name": "Team Energy Electric Venture Private Limited",
+        "reason": "Lithium battery and power supply manufacturer"
+      },
+      {
+        "name": "Vgro Appliances Private Limited",
+        "reason": "Home appliances seller"
+      },
+      {
+        "name": "Upsbhai Energy Solutions LLP",
+        "reason": "UPS and power backup products seller"
+      },
+      {
+        "name": "Hashapp Engineering India Private Limited",
+        "reason": "Industrial engineering firm in Ambattur"
+      },
+      {
+        "name": "Fhais Trading Private Limited",
+        "reason": "Trading/retail of baby products"
+      },
+      {
+        "name": "Naryog Hardware And Tools Private Limited",
+        "reason": "Hardware fittings manufacturer/supplier"
+      },
+      {
+        "name": "Astromed Health Care India Private Limited",
+        "reason": "Healthcare products manufacturer/marketer"
+      },
+      {
+        "name": "Hexaa Bytes Rework Solutions Private Limited",
+        "reason": "Electronics rework station trading"
+      },
+      {
+        "name": "Fabdynamics Engineering Solutions LLP",
+        "reason": "Custom fabrication and tool/mould making"
+      },
+      {
+        "name": "Innotrade Exim Private Limited",
+        "reason": "Precious metals import-export trading"
+      },
+      {
+        "name": "Sajh Fine Jewellery LLP",
+        "reason": "Jewellery e-commerce seller"
+      },
+      {
+        "name": "Imaya E-Shoppe Pvt Ltd",
+        "reason": "Marketplace reseller on Amazon/Flipkart"
+      },
+      {
+        "name": "Redcomobiles Private Limited",
+        "reason": "Mobile phone sales and repair"
+      },
+      {
+        "name": "Ag Steel And Food Ventures Private Limited",
+        "reason": "Jaggery processing and metal recycling"
+      },
+      {
+        "name": "Ge Ka Yes Computer Consumable And Forms Private Limited",
+        "reason": "Computer stationery and consumables dealer"
+      },
+      {
+        "name": "Cnr Engineering Products Private Limited",
+        "reason": "Engineering products manufacturer, no clear innovation"
+      },
+      {
+        "name": "Dazzling Alfa Jewellers Private Limited",
+        "reason": "Jewellery retailer"
+      },
+      {
+        "name": "Joy Pipes &Amp; Coatings Private Limited",
+        "reason": "Pipes and coatings manufacturer"
+      },
+      {
+        "name": "Goldenempire Corporation Private Limited",
+        "reason": "Food products business"
+      },
+      {
+        "name": "Jfs Rubber Products Private Limited",
+        "reason": "Rubber products with service support"
+      },
+      {
+        "name": "Automedelec Industries Private Limited",
+        "reason": "Plastic injection moulding manufacturer"
+      },
+      {
+        "name": "Synergy Infocomm Private Limited",
+        "reason": "Mobile phone wholesale dealer"
+      },
+      {
+        "name": "Skanthaguru Innovations Private Limited",
+        "reason": "Metals sale and distribution"
+      },
+      {
+        "name": "Unique Lab And Furniture (OPC) Private Limited",
+        "reason": "Lab furniture manufacturer for tenders"
+      },
+      {
+        "name": "Gasp Export Import Private Limited",
+        "reason": "Export-import trading"
+      },
+      {
+        "name": "Think Smart Sanitary Wares LLP",
+        "reason": "Imports and sells smart sanitaryware"
+      },
+      {
+        "name": "Precise Procure Private Limited",
+        "reason": "Office equipment trading and servicing"
+      },
+      {
+        "name": "Navrabeads Online Shopping Private Limited",
+        "reason": "Online seller of beads and jewellery components"
+      },
+      {
+        "name": "Sil-More Trade Private Limited",
+        "reason": "Distributor of adhesives and specialty materials"
+      },
+      {
+        "name": "Honest Needs",
+        "reason": "Natural food retail, no tech angle"
+      },
+      {
+        "name": "Raja Group",
+        "reason": "Family retail/grocery group"
+      },
+      {
+        "name": "Senbaga Home Depot Private Limited",
+        "reason": "Interior design firm"
+      },
+      {
+        "name": "Bherav Telecom India Private Limited",
+        "reason": "Consumer electronics distributor"
+      },
+      {
+        "name": "Ergoofis India Private Limited",
+        "reason": "Office furniture manufacturer since 2005"
+      },
+      {
+        "name": "Gsons Industries Private Limited",
+        "reason": "Textile apparel and kitchen appliance manufacturer"
+      },
+      {
+        "name": "Teafda Distribution Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ky Traders (OPC) Private Limited",
+        "reason": "traditional: traders; name: traders"
+      },
+      {
+        "name": "Vishrag Insurance Broking Services Private Limited",
+        "reason": "traditional: promoters; name: services"
+      },
+      {
+        "name": "One Point Tax Solutions LLP",
+        "reason": "services: consulting"
+      },
+      {
+        "name": "Quickfilings Legal Services Private Limited",
+        "reason": "services: legal services; name: services"
+      },
+      {
+        "name": "Sree Vignesh Consultancy Private Limited",
+        "reason": "services: consultancy; name: consultancy"
+      },
+      {
+        "name": "Pontus Pack Private Limited",
+        "reason": "traditional: packaging"
+      },
+      {
+        "name": "Air-Fin Technical Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Claim Accurate Medical Billing India Private Limited",
+        "reason": "services: outsourcing"
+      },
+      {
+        "name": "K2D Multidisciplinary Services Private Limited",
+        "reason": "services: our services; name: services"
+      },
+      {
+        "name": "Regalfinserrv Tax Consultants Private Limited",
+        "reason": "services: tax consult; name: consultants"
+      },
+      {
+        "name": "Rektech Private Limited",
+        "reason": "services: recruitment"
+      },
+      {
+        "name": "Acme Duct Maintenance Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Hanper Lifts",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Nibav Lifts Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Genuinerobotics Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Siloura Lifestyle Private Limited",
+        "reason": "services: we offer; traditional: silver"
+      },
+      {
+        "name": "Slackjack",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Sams E-Bikes Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Scrub Science Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Brinjal Agro Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Kris Mart (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Maravuri Furniture Private Limited",
+        "reason": "traditional: furniture"
+      },
+      {
+        "name": "Zella Techpro Private Limited",
+        "reason": "traditional: manufacturers"
+      },
+      {
+        "name": "Lak Technology Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Land To Kitchen Products Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Mahathishree Brown Post Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Goli Soda Sustainable Solutions Private Limited",
+        "reason": "traditional: manufactures"
+      },
+      {
+        "name": "Digirake Store Private Limited",
+        "reason": "services: we offer"
+      },
+      {
+        "name": "Zerky Goodies Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Green Wave Security And Facility Management Private Limited",
+        "reason": "services: service provider; traditional: facility management"
+      },
+      {
+        "name": "Pandian Security Agency Private Limited",
+        "reason": "traditional: security guards; name: agency"
+      },
+      {
+        "name": "Laya Tech Private Limited",
+        "reason": "services: system integration; traditional: security services"
+      },
+      {
+        "name": "Ipro Tech Solution (Electronic Security System)",
+        "reason": "traditional: printers"
+      },
+      {
+        "name": "Gritline Security Services Private Limited",
+        "reason": "traditional: security services; name: services"
+      },
+      {
+        "name": "Triastra Integrated Services Private Limited",
+        "reason": "services: manpower; name: services"
+      },
+      {
+        "name": "Gentleman Protect Services India Private Limited",
+        "reason": "traditional: facility management; name: services"
+      },
+      {
+        "name": "A G R Facility Management Private Limited",
+        "reason": "services: manpower; traditional: facility management"
+      },
+      {
+        "name": "Fortune Guarding Services Private Limited",
+        "reason": "traditional: guarding; name: services"
+      },
+      {
+        "name": "Cruze Scanning Systems",
+        "reason": "traditional: manufacturing"
+      },
+      {
+        "name": "Swift Tec",
+        "reason": "traditional: wholesale"
+      },
+      {
+        "name": "Ngmr Integrated Solutions Private Limited",
+        "reason": "services: manpower; traditional: facility management"
+      },
+      {
+        "name": "Reflect Security Solutions Pvt. Ltd",
+        "reason": "services: consulting"
+      },
+      {
+        "name": "Jadooz Media Solution Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Asiaville Interactive Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Mybraveroots LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Flixott Media Works Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Hippo Prime Media And Network Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Huemonk Media Productions Private Limited",
+        "reason": "traditional: manufacturing"
+      },
+      {
+        "name": "Aerosync LLP",
+        "reason": "services: service provider"
+      },
+      {
+        "name": "Skycast Media Network Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "W3 Studiogate Productions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Graywafer Literary Solutions Private Limited",
+        "reason": "traditional: printers"
+      },
+      {
+        "name": "Visagaa Publishing House LLP",
+        "reason": "traditional: printing"
+      },
+      {
+        "name": "Sirrpinila Media Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Hasika Films LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "True Dream Creations (OPC) Private Limited",
+        "reason": "traditional: distribution"
+      },
+      {
+        "name": "Kanal Media Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Borogi Private Limited",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Fashor Lifestyle Private Limited",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Nkv Exports Private Limited",
+        "reason": "traditional: exports; name: exports"
+      },
+      {
+        "name": "Saraogi Uniform Private Limited",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Curves&Amp;Amp;Fitz Technology Private Limited",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Arisu Retail Private Limited",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Indygenous Fashions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Kinglets Apparel (OPC) Private Limited",
+        "reason": "traditional: apparel"
+      },
+      {
+        "name": "Tanori Hair LLP",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Goldenorbit Business Private Limited",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Hft Clothing LLP",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Niranizhal Sustainable Fashion Private Limited",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Nuberry Kids LLP",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Jos Nighty Store",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bastex Consultancy Services Private Limited",
+        "reason": "services: consultancy; traditional: textiles; name: consultancy"
+      },
+      {
+        "name": "Altheas Apparels Private Limited",
+        "reason": "traditional: apparels"
+      },
+      {
+        "name": "Arunae Heritage Private Limited",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Quilt India Foundation",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Midwest Biomaterials Private Limited",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Maara Global Fashions India Private Limited",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "C-Diab Footwear Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Gvtrnz Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Samavastra Uniforms &Amp; Accessories LLP",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Episode Clothing India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Shree Anantham Textile LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Mellowdoze Private Limited",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Gita-Rrsm Ventures Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Jit Impex Trade Solutions (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Fitgile Apparels Private Limited",
+        "reason": "traditional: apparels"
+      },
+      {
+        "name": "Colinte Solutions Private Limited",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Weldon Fabrics Private Limited",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Shaivam Apparels Private Limited",
+        "reason": "traditional: apparels"
+      },
+      {
+        "name": "Jute King",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Luxeo Apparels",
+        "reason": "traditional: apparels"
+      },
+      {
+        "name": "Nki Expertise Clothing (OPC) Private Limited",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Swastimed Industries",
+        "reason": "traditional: apparel; name: industries"
+      },
+      {
+        "name": "Oftn Clothing India Private Limited",
+        "reason": "services: our services; traditional: textiles"
+      },
+      {
+        "name": "Scout Craft",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Manoj",
+        "reason": "traditional: textiles"
+      },
+      {
+        "name": "Xbow Logistics Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Divyashri Logistics India Private Limited",
+        "reason": "traditional: logistics services; name: logistics"
+      },
+      {
+        "name": "Wiz Logtec Solutions Private Limited",
+        "reason": "traditional: logistics services"
+      },
+      {
+        "name": "Rdrglobal Transport And Logistics Private Limited",
+        "reason": "traditional: logistics services; name: logistics"
+      },
+      {
+        "name": "Deepam Logistics Private Limited",
+        "reason": "traditional: cargo; name: logistics"
+      },
+      {
+        "name": "Snk Freight Lines India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Quzeedrive Private Limited",
+        "reason": "traditional: catering"
+      },
+      {
+        "name": "Thulasi Global Shipping And Logistics Private Limited",
+        "reason": "traditional: freight forwarding; name: logistics"
+      },
+      {
+        "name": "Dutchman Logistics Ventures LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Pravegam Shipping Private Limited",
+        "reason": "traditional: freight forwarder"
+      },
+      {
+        "name": "Ubis India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Redstag Logistics LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ind Fft Worldwide India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Wehaul Logistics Private Limited",
+        "reason": "traditional: cargo; name: logistics"
+      },
+      {
+        "name": "Pulicat Travels Private Limited",
+        "reason": "traditional: travels; name: travels"
+      },
+      {
+        "name": "Varroh Cargo Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Onelink Freight Solutions Private Limited",
+        "reason": "traditional: transportation services"
+      },
+      {
+        "name": "Vlpl Logistics Private Limited",
+        "reason": "traditional: cargo; name: logistics"
+      },
+      {
+        "name": "Undhu Mobility Private Limited",
+        "reason": "services: service provider"
+      },
+      {
+        "name": "Aneeha Logistics Private Limited",
+        "reason": "traditional: cargo; name: logistics"
+      },
+      {
+        "name": "Nolsa Ventures Private Limited",
+        "reason": "traditional: manufacture"
+      },
+      {
+        "name": "Harbourway Shipping Private Limited",
+        "reason": "traditional: logistics services"
+      },
+      {
+        "name": "Nexus Transport Solutions Private Limited",
+        "reason": "traditional: freight forwarding"
+      },
+      {
+        "name": "Norasiah Shipping Line Private Limited",
+        "reason": "traditional: cargo"
+      },
+      {
+        "name": "Delhi Punjab Roadlines Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Sugarun Enterprises LLP",
+        "reason": "services: we offer; traditional: logistics services; name: enterprises"
+      },
+      {
+        "name": "Shreerr Human Resourses Private Limited",
+        "reason": "services: we offer; traditional: distribution"
+      },
+      {
+        "name": "Samayam Container Lines Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Transcircle Logistics LLP",
+        "reason": "traditional: transportation services; name: logistics"
+      },
+      {
+        "name": "Fibtec Enterprises",
+        "reason": "traditional: manufacturers; name: enterprises"
+      },
+      {
+        "name": "Paperman Environmental Solutions Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Cermosis Environment (OPC) Private Limited",
+        "reason": "services: service provider; traditional: manufacturer"
+      },
+      {
+        "name": "Sri Abikshara Engineering Private Limited",
+        "reason": "traditional: wholesale"
+      },
+      {
+        "name": "Aavyukth Cow Products Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Trust-Ars Rubber Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Paati Innovations LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Spreco Recycling (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Sri Balamurugan Polymer Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Dibra Solutions Private Limited",
+        "reason": "services: our services"
+      },
+      {
+        "name": "Anjani Putrasai Enterprises Private Limited",
+        "reason": "traditional: trading; name: enterprises"
+      },
+      {
+        "name": "Diru Technocrats Private Limited",
+        "reason": "traditional: manufacturing"
+      },
+      {
+        "name": "Shiva Balaji Recycling Private Limited",
+        "reason": "traditional: trading"
+      },
+      {
+        "name": "Nanjil Rare Earth Elements LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Gorantla Geosynthetics Private Limited",
+        "reason": "services: service provider"
+      },
+      {
+        "name": "Pratiks Waste Resources Management Limited Liability Partnership",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Kalam Agro Skills Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Kanchi Systems And Solutions Private Limited",
+        "reason": "traditional: manufacturer"
+      },
+      {
+        "name": "Jaskan Sd Technologies India Private Limited",
+        "reason": "traditional: manufacturing"
+      },
+      {
+        "name": "Solwise Engineering Private Limited",
+        "reason": "services: manpower; traditional: fabrication"
+      },
+      {
+        "name": "Pelilab Scientific Private Limited",
+        "reason": "traditional: manufacturing"
+      },
+      {
+        "name": "Engex Power Private Limited",
+        "reason": "traditional: manufacturing"
+      },
+      {
+        "name": "Zevenengineering Instrumentation Private Limited",
+        "reason": "services: service provider"
+      },
+      {
+        "name": "Thansiv Exim Private Limited",
+        "reason": "traditional: manufacturer"
+      },
+      {
+        "name": "Maza Batteries Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Edr Power Integrators",
+        "reason": "services: system integration"
+      },
+      {
+        "name": "Dharmshri Electricals Private Limited",
+        "reason": "traditional: wholesale"
+      },
+      {
+        "name": "Raptvision Technology Private Limited",
+        "reason": "services: website development"
+      },
+      {
+        "name": "Supremesofttech Solutions Private Limited",
+        "reason": "traditional: gold"
+      },
+      {
+        "name": "Apexsha Smarttech Private Limited",
+        "reason": "traditional: manufacturer"
+      },
+      {
+        "name": "We Tailwind Technologies Private Limited",
+        "reason": "traditional: distribution"
+      },
+      {
+        "name": "Bakkiya Telecommunication Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Netcon Enterprise (OPC) Private Limited",
+        "reason": "traditional: manufacture"
+      },
+      {
+        "name": "Gsus Star Technologie Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Indian Network Technology",
+        "reason": "services: system integrator"
+      },
+      {
+        "name": "Resolute Connect Private Limited",
+        "reason": "services: consultancy"
+      },
+      {
+        "name": "Prudent Distribution Private Limited",
+        "reason": "traditional: distribution"
+      },
+      {
+        "name": "Gofix Solutions Private Limited",
+        "reason": "traditional: wholesale"
+      },
+      {
+        "name": "Gnss Telecom Towers Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Blooming Towers Infrastructure Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Astro Computers India Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Veetee Technologies Private Limited",
+        "reason": "traditional: catering"
+      },
+      {
+        "name": "Hscb Trekking At 10K Feet Private Limited",
+        "reason": "traditional: travel"
+      },
+      {
+        "name": "Luxunlock Private Limited",
+        "reason": "traditional: travel"
+      },
+      {
+        "name": "Gunnell Enterprises Private Limited",
+        "reason": "traditional: travel; name: enterprises"
+      },
+      {
+        "name": "Lotsatravel Holidays LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Le Phoenix Holidays Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Katara Tourism Ventures Private Limited",
+        "reason": "traditional: tourism"
+      },
+      {
+        "name": "Daily Drive Rentals India LLP",
+        "reason": "traditional: travel"
+      },
+      {
+        "name": "Rightwaay Mobility Private Limited",
+        "reason": "traditional: travel"
+      },
+      {
+        "name": "Zingara Solutions Private Limited",
+        "reason": "traditional: travel"
+      },
+      {
+        "name": "Twk Retreats (India) Private Limited",
+        "reason": "traditional: travel"
+      },
+      {
+        "name": "Campervan Factory Private Limited",
+        "reason": "traditional: travel"
+      },
+      {
+        "name": "Shyamala Hospitality Services Private Limited",
+        "reason": "traditional: travel; name: services"
+      },
+      {
+        "name": "Ar Raafi Umrah Services Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Date A Bike Private Limited",
+        "reason": "traditional: travel"
+      },
+      {
+        "name": "Chennai Ornamental Garden LLP",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Aram Visas Private Limited",
+        "reason": "traditional: travel"
+      },
+      {
+        "name": "Futrav Technologies Private Limited",
+        "reason": "traditional: travel"
+      },
+      {
+        "name": "Oswald Destinations & Services Private Limited",
+        "reason": "services: recruitment; traditional: travel; name: services"
+      },
+      {
+        "name": "Indsri Ferry Services Private Limited",
+        "reason": "traditional: travel; name: services"
+      },
+      {
+        "name": "Hindputra Hospitality And Healthcare Private Limited",
+        "reason": "traditional: travel"
+      },
+      {
+        "name": "Bubble Trail LLP",
+        "reason": "traditional: travel"
+      },
+      {
+        "name": "Journey Holidays Tours &Amp; Travels Private Limited",
+        "reason": "traditional: tours; name: travels"
+      },
+      {
+        "name": "Tripola Holidays &Amp; Events Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Ortus India Tourism Private Limited",
+        "reason": "traditional: tourism"
+      },
+      {
+        "name": "Crescent Meditours",
+        "reason": "traditional: travel"
+      },
+      {
+        "name": "Gracewave Collective (OPC) Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Tailored Experiences Private Limited",
+        "reason": "traditional: travel"
+      },
+      {
+        "name": "Eutla Yes Me Holidays Private Limited",
+        "reason": "traditional: travel"
+      }
+    ],
+    "not_chennai": [
+      {
+        "name": "Padharasa Tech Solutions Private Limited",
+        "reason": "10/22: registered address Kanyakumari (not Chennai) per mycorporateinfo U72900TN2017PTC118278; no verified site/activity; location discrepancy preserved - held per non-Chennai rule."
+      },
+      {
+        "name": "Regeno Ventures Private Limited",
+        "reason": "10/21 re-audit: Regeno Ventures Private Limited CIN U37200TZ2017PTC029476 RoC-Coimbatore, regd office Chinniyampalayam, Coimbatore 641062 (mycorporateinfo); regeno.in = Regeno Bags, Coimbatore-linked. Not Chennai-bound per owner ruling 10/21 - held, not deleted."
+      }
+    ],
+    "other": [
+      {
+        "name": "Epimoney Private Limited",
+        "reason": "FlexiLoans is headquartered in Mumbai"
+      },
+      {
+        "name": "Northern Arc Securities Private Limited",
+        "reason": "Subsidiary of listed Northern Arc Capital"
+      },
+      {
+        "name": "Sveglium Private Limited",
+        "reason": "Fashion label registered in Adilabad, Telangana"
+      },
+      {
+        "name": "United Beings Foundation",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Superlife India Agency Private Limited",
+        "reason": "Indian arm of Malaysian direct-selling company"
+      },
+      {
+        "name": "Sidspire Ventures LLP",
+        "reason": "Indian arm of Hong Kong furniture group"
+      },
+      {
+        "name": "Tree Ambulance Foundation",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Historika Foundations",
+        "reason": "Foundation, not a startup"
+      },
+      {
+        "name": "Zuba Care Foundation",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bridge Green Upcycle Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Centre Of Excellence In Rf &Amp; Microwave",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Iitm Cdot Samgnya Technologies Foundation",
+        "reason": "reviewed"
+      }
+    ]
+  },
+  "review": [],
+  "uncurated": [
+    "Interax AI Private Limited",
+    "Meras Plugins Private Limited",
+    "Arma Citizens Wellness Private Limited",
+    "Gfm Retail Private Limited",
+    "Jaikrishna Technology (OPC) Private Limited",
+    "Indiavp Semiconductor Private Limited",
+    "Sixty Plus - DUPLICATE of 60Plus India (row 2811), merged 26 Oct 2026; kept in place per directive, excluded from unique-company totals",
+    "JandKops Operations Private Limited",
+    "Envitran Smart Systems Private Limited",
+    "GrowXCD Finance Private Limited",
+    "Cloudbankin",
+    "Radiant Design (RDES Engineering Private Limited)"
+  ],
+  "problems": [
+    "Neurasix: pin 12.9790866,77.6364227 is outside Chennai — pin dropped",
+    "Wheelocity: pin 10.812027,78.6698483 is outside Chennai — pin dropped",
+    "Medxai Innovations Private Limited: same website as MEDxAI Innovations Pvt Ltd — merged"
+  ],
+  "removedCount": 1479
+}
