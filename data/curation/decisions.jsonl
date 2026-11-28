@@ -290,7 +290,7 @@
 {"key": "beyonitymotorsprivatelimited", "verdict": "remove", "reason_code": "thin", "reason": "Lists everything from space to EVs; unclear focus", "name": "Beyonity Motors", "sector": "Deeptech & Hardware", "tags": ["drones", "robotics"], "tagline": "", "scaleup": false, "incubator": "", "by": "review"}
 {"key": "bhachutechnologiesprivatelimited", "verdict": "remove", "reason_code": "no_profile", "reason": "No description on record", "by": "rules"}
 {"key": "bhairavaantiageingprivatelimited", "verdict": "remove", "reason_code": "traditional", "reason": "traditional: manufacturer", "by": "rules"}
-{"key": "bharatmatrimonymatrimonycom", "verdict": "keep", "reason_code": "", "reason": "curated source", "by": "rules"}
+{"key": "bharatmatrimonymatrimonycom", "verdict": "remove", "reason_code": "other", "reason": "Duplicate of Matrimony.com (BharatMatrimony)", "by": "review"}
 {"key": "bhautik3dinnovationsopcprivatelimited", "verdict": "remove", "reason_code": "services", "reason": "reviewed", "by": "review"}
 {"key": "bheravtelecomindiaprivatelimited", "verdict": "remove", "reason_code": "traditional", "reason": "Consumer electronics distributor", "name": "Bherav Telecom India", "sector": "", "tags": [], "tagline": "", "scaleup": false, "incubator": "", "by": "review"}
 {"key": "bhishmamedialabtamilprivatelimited", "verdict": "remove", "reason_code": "services", "reason": "reviewed", "by": "review"}

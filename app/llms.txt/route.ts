@@ -1,5 +1,5 @@
 import { allCompanies } from "@/lib/companies";
-import { SITE_NAME, UPDATED_LABEL, absolute, sectorList } from "@/lib/seo";
+import { SITE_NAME, UPDATED_LABEL, absolute, sectorList, sectorPath } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -18,9 +18,12 @@ export function GET() {
 ## Pages
 - [Map](${absolute("/")}): search with ?q=, filter with ?sector=<sector-slug>&area=<neighbourhood>
 - Company profiles: ${absolute("/company/{slug}")}
+- [Directory by sector and neighbourhood](${absolute("/startups")})
+- [Startups hiring](${absolute("/hiring")})
+- [Ecosystem in numbers](${absolute("/insights")}): citable statistics
 - [Chennai startup news](${absolute("/news")}): refreshed every 30 minutes; JSON at ${absolute("/api/news")}
 - [Promote your startup](${absolute("/advertise")}): sponsored slots on the map
-${sectorList().map((sector) => `- ${sector.name}: ${sector.count} startups`).join("\n")}
+${sectorList().map((sector) => `- [${sector.name}: ${sector.count} startups](${absolute(sectorPath(sector.name))})`).join("\n")}
 
 ## Notes
 - "Hiring" means the company has a careers page; check it for current roles.

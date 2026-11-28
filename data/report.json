@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T03:56:16.790Z",
+  "generatedAt": "2026-11-28T04:01:44.375Z",
   "totalRows": 2952,
-  "kept": 1409,
+  "kept": 1408,
   "removed": {
     "not_operating": [
       {
@@ -271,6 +271,72 @@
       {
         "name": "Karuvi",
         "reason": "10/25 reconcile: tonight's unqualified addition was an error. Business Standard Apr 2024: Zoho Corp (Chennai-HQ) CEO Sridhar Vembu announced power tools under Zoho's own new venture/brand 'Karuvi', factory Tenkasi. Legal entity Karuvi Power Tools Systems Pvt Ltd (CIN U29299TN2022PTC150142, RoC-Chennai) is the venture vehicle, not an independent startup. Tracxn founder/seed tag does not disprove corporate-venture status. Matches the closed Oct 24 03:10 20-name disposition (Karuvi = excluded, Zoho venture). Row retained for provenance, not a new company."
+      }
+    ],
+    "other": [
+      {
+        "name": "BharatMatrimony (Matrimony.com)",
+        "reason": "Duplicate of Matrimony.com (BharatMatrimony)"
+      },
+      {
+        "name": "Raptee Energy Private Limited",
+        "reason": "Duplicate of Raptee.HV (same company, older site)"
+      },
+      {
+        "name": "Epimoney Private Limited",
+        "reason": "FlexiLoans is headquartered in Mumbai"
+      },
+      {
+        "name": "Northern Arc Securities Private Limited",
+        "reason": "Subsidiary of listed Northern Arc Capital"
+      },
+      {
+        "name": "Sveglium Private Limited",
+        "reason": "Fashion label registered in Adilabad, Telangana"
+      },
+      {
+        "name": "United Beings Foundation",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Superlife India Agency Private Limited",
+        "reason": "Indian arm of Malaysian direct-selling company"
+      },
+      {
+        "name": "Sidspire Ventures LLP",
+        "reason": "Indian arm of Hong Kong furniture group"
+      },
+      {
+        "name": "Tree Ambulance Foundation",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Historika Foundations",
+        "reason": "Foundation, not a startup"
+      },
+      {
+        "name": "Zuba Care Foundation",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Bridge Green Upcycle Private Limited",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Centre Of Excellence In Rf &Amp; Microwave",
+        "reason": "reviewed"
+      },
+      {
+        "name": "Iitm Cdot Samgnya Technologies Foundation",
+        "reason": "reviewed"
+      },
+      {
+        "name": "DocsApp (Phasorz Technologies Private Limited)",
+        "reason": "DocsApp was acquired; brand no longer operates"
+      },
+      {
+        "name": "AtWorks",
+        "reason": "Entrepreneur support programme, not a startup"
       }
     ],
     "no_profile": [
@@ -5971,68 +6037,6 @@
         "reason": "10/21 re-audit: Regeno Ventures Private Limited CIN U37200TZ2017PTC029476 RoC-Coimbatore, regd office Chinniyampalayam, Coimbatore 641062 (mycorporateinfo); regeno.in = Regeno Bags, Coimbatore-linked. Not Chennai-bound per owner ruling 10/21 - held, not deleted."
       }
     ],
-    "other": [
-      {
-        "name": "Raptee Energy Private Limited",
-        "reason": "Duplicate of Raptee.HV (same company, older site)"
-      },
-      {
-        "name": "Epimoney Private Limited",
-        "reason": "FlexiLoans is headquartered in Mumbai"
-      },
-      {
-        "name": "Northern Arc Securities Private Limited",
-        "reason": "Subsidiary of listed Northern Arc Capital"
-      },
-      {
-        "name": "Sveglium Private Limited",
-        "reason": "Fashion label registered in Adilabad, Telangana"
-      },
-      {
-        "name": "United Beings Foundation",
-        "reason": "reviewed"
-      },
-      {
-        "name": "Superlife India Agency Private Limited",
-        "reason": "Indian arm of Malaysian direct-selling company"
-      },
-      {
-        "name": "Sidspire Ventures LLP",
-        "reason": "Indian arm of Hong Kong furniture group"
-      },
-      {
-        "name": "Tree Ambulance Foundation",
-        "reason": "reviewed"
-      },
-      {
-        "name": "Historika Foundations",
-        "reason": "Foundation, not a startup"
-      },
-      {
-        "name": "Zuba Care Foundation",
-        "reason": "reviewed"
-      },
-      {
-        "name": "Bridge Green Upcycle Private Limited",
-        "reason": "reviewed"
-      },
-      {
-        "name": "Centre Of Excellence In Rf &Amp; Microwave",
-        "reason": "reviewed"
-      },
-      {
-        "name": "Iitm Cdot Samgnya Technologies Foundation",
-        "reason": "reviewed"
-      },
-      {
-        "name": "DocsApp (Phasorz Technologies Private Limited)",
-        "reason": "DocsApp was acquired; brand no longer operates"
-      },
-      {
-        "name": "AtWorks",
-        "reason": "Entrepreneur support programme, not a startup"
-      }
-    ],
     "pending": [
       {
         "name": "Pi Beam Labs Private LImited",
@@ -6108,5 +6112,5 @@
     "60Plus India (Arma Citizens Wellness): duplicate of 60Plus India — merged",
     "Cosmic Soul AI (Cosmic Soul Private Limited): duplicate of Cosmic Soul Private Limited — merged"
   ],
-  "removedCount": 1512
+  "removedCount": 1513
 }

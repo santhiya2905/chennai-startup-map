@@ -5,7 +5,7 @@ import { FormEvent, useState } from "react";
 type Slot = { id: string; label: string; taken: boolean; takenBy: string };
 type Status = "idle" | "submitting" | "done" | "error";
 
-export default function AdvertiseForm({ slots, initialSlot, price, openCount }: { slots: Slot[]; initialSlot: string; price: string; openCount: number }) {
+export default function AdvertiseForm({ slots, initialSlot, price, listPrice, offerLabel, openCount }: { slots: Slot[]; initialSlot: string; price: string; listPrice: string; offerLabel: string; openCount: number }) {
   const [slot, setSlot] = useState(initialSlot);
   const [name, setName] = useState("");
   const [status, setStatus] = useState<Status>("idle");
@@ -45,9 +45,10 @@ export default function AdvertiseForm({ slots, initialSlot, price, openCount }: 
     <div className="ad-card">
       <div className="ad-card-head">
         <h2>Book a slot</h2>
-        <p><b>{price}</b> · {openCount} of {slots.length} open</p>
+        <p>{listPrice && <s>{listPrice}</s>}<b>{price}</b> · {openCount} of {slots.length} open</p>
       </div>
 
+      {offerLabel && <p className="ad-offer"><b>{offerLabel}</b> Lock in ₹500 a month while early slots last. The price goes to {listPrice} later; booked slots keep their rate while you renew.</p>}
       <div className="ad-preview" aria-label="Preview of the slot bar on the map">
         <span className="ad-preview-map" aria-hidden="true" />
         <div className="ad-preview-dock">

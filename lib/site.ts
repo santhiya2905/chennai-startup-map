@@ -1,4 +1,4 @@
-// Canonical site URL for metadata, sitemap and share links. Set NEXT_PUBLIC_SITE_URL once a custom domain is live.
+// Canonical site URL for metadata, sitemap, llms.txt and share links. NEXT_PUBLIC_SITE_URL overrides it (e.g. for staging).
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL
-  ?? (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
+  ?? "https://www.startupschennai.com";
