@@ -10,7 +10,8 @@
     "sync-data": "node scripts/sync-data.mjs",
     "data": "node scripts/build-data.mjs",
     "logos": "node scripts/fetch-logos.mjs && node scripts/build-data.mjs",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "outreach": "node scripts/outreach-list.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

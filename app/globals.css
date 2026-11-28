@@ -650,3 +650,9 @@ button { cursor: pointer; }
 .ad-slot-open s, .ad-card-head s { margin-right: 4px; color: #b3a8bd; font-weight: 500; text-decoration-thickness: 1.5px; }
 .ad-offer { margin: 12px 0 0; padding: 9px 12px; border-radius: 10px; background: #fff6e5; color: #6b4a12; font-size: 12px; line-height: 1.5; }
 .ad-offer b { margin-right: 6px; padding: 1px 7px; border-radius: 99px; background: #f0a500; color: #fff; font-size: 10.5px; }
+.badge-embed img { display: block; margin-bottom: 10px; }
+.badge-embed p { margin: 0 0 10px; color: #c7bfd0; font-size: 12.5px; line-height: 1.55; }
+.badge-embed pre { margin: 0; padding: 10px; overflow-x: auto; border: 1px solid var(--line-soft); border-radius: 9px; background: #0b0610; color: #d8c8e6; font-size: 10.5px; line-height: 1.5; white-space: pre-wrap; word-break: break-all; }
+.badge-embed button { margin-top: 8px; padding: 7px 12px; border: 0; border-radius: 8px; background: var(--accent); color: #fff; font-size: 12px; font-weight: 700; }
+.profile { align-items: start; }
+.profile-side .facts { grid-template-columns: 104px 1fr; }

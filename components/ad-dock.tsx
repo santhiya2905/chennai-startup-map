@@ -1,5 +1,6 @@
 "use client";
 
+import { track } from "@vercel/analytics";
 import { useEffect, useState } from "react";
 
 export type AdSlot = {
@@ -19,12 +20,12 @@ export default function AdDock({ slots, contact, price, listPrice, offerLabel }:
       {slots.map((slot) => {
         const sponsor = slot.sponsor && (!slot.sponsor.until || new Date(slot.sponsor.until) > new Date()) ? slot.sponsor : null;
         return sponsor ? (
-          <a key={slot.id} className="ad-slot ad-slot-sold" href={sponsor.url} target="_blank" rel="sponsored noopener" title={sponsor.name}>
+          <a key={slot.id} className="ad-slot ad-slot-sold" href={sponsor.url} target="_blank" rel="sponsored noopener" title={sponsor.name} onClick={() => track("sponsor_click", { slot: slot.id, sponsor: sponsor.name })}>
             <i>Ad</i>
             {sponsor.logo ? <img src={sponsor.logo} alt={sponsor.name} /> : <span>{sponsor.name}</span>}
           </a>
         ) : (
-          <a key={slot.id} className="ad-slot ad-slot-open" href={`${contact}?slot=${slot.id}`}>
+          <a key={slot.id} className="ad-slot ad-slot-open" href={`${contact}?slot=${slot.id}`} onClick={() => track("ad_slot_enquiry", { slot: slot.id })}>
             <span>Your startup here</span>
             <b>{offerLabel && listPrice && <s>{listPrice.replace(/\s*\/.*$/, "")}</s>}{price}</b>
           </a>

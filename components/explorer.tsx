@@ -1,5 +1,6 @@
 "use client";
 
+import { track } from "@vercel/analytics";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
@@ -524,12 +525,12 @@ function CompanyView({ company, onOpen, related, onShowOnMap }: {
 
       <div className="cv-actions">
         {detail?.website && (
-          <a className="cv-primary" href={detail.website} target="_blank" rel="noopener noreferrer">
+          <a className="cv-primary" href={detail.website} target="_blank" rel="noopener noreferrer" onClick={() => track("outbound_website", { company: company.slug })}>
             <span>Visit website<em>{hostOf(detail.website)}</em></span><i aria-hidden="true">↗</i>
           </a>
         )}
         <div className="cv-secondary">
-          {company.careersUrl && <a href={company.careersUrl} target="_blank" rel="noopener noreferrer">Open roles</a>}
+          {company.careersUrl && <a href={company.careersUrl} target="_blank" rel="noopener noreferrer" onClick={() => track("outbound_careers", { company: company.slug })}>Open roles</a>}
           {directions && <a href={directions} target="_blank" rel="noopener noreferrer">Directions</a>}
           {onShowOnMap && <button onClick={onShowOnMap}>Show on map</button>}
           <button onClick={share}>{copied ? "Link copied" : "Share"}</button>
