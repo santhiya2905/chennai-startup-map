@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import BadgeEmbed from "@/components/badge-embed";
 import CompanyLogo from "@/components/company-logo";
 import { allCompanies, getCompany, relatedCompanies } from "@/lib/companies";
 import { SITE_URL } from "@/lib/site";
@@ -96,6 +97,11 @@ export default async function CompanyPage({ params }: Params) {
               ))}<br /></>}
               Something wrong or missing? <Link href={`/submit?company=${company.slug}`}>Suggest an edit</Link>
             </p>
+          </section>
+          <section>
+            <h2>Is this your startup?</h2>
+            <BadgeEmbed profileUrl={`${SITE_URL}/company/${company.slug}`} badgeUrl={`${SITE_URL}/badge.svg`} name={company.name} />
+            <p className="panel-sources"><Link href={`/submit?company=${company.slug}`}>Update your listing</Link> · <Link href="/advertise">Promote it on the map</Link></p>
           </section>
           {related.length > 0 && (
             <section>

@@ -1,5 +1,6 @@
 "use client";
 
+import { track } from "@vercel/analytics";
 import { FormEvent, useState } from "react";
 
 type Slot = { id: string; label: string; taken: boolean; takenBy: string };
@@ -24,6 +25,7 @@ export default function AdvertiseForm({ slots, initialSlot, price, listPrice, of
       });
       const result = await response.json().catch(() => ({}));
       if (!response.ok) throw new Error(result.error || "The request didn't go through. Check your connection and try again.");
+      track("ad_slot_requested", { slot });
       setStatus("done");
     } catch (error) {
       setMessage(error instanceof Error ? error.message : "The request didn't go through. Check your connection and try again.");
