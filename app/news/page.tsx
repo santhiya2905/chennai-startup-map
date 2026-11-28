@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import SubscribeForm from "@/components/subscribe-form";
 import { getNews } from "@/lib/news";
 
 export const revalidate = 1800;
@@ -24,6 +25,7 @@ export default async function NewsPage() {
       <section className="news-page">
         <h1>Chennai startup news</h1>
         <p className="news-page-intro">Funding rounds, launches, acquisitions and hiring from Chennai&rsquo;s startup ecosystem. Refreshed every 30 minutes from Google News, Inc42, YourStory and ET Startups.</p>
+        <div id="subscribe"><SubscribeForm source="news-page" /></div>
         {items.length === 0 ? <p className="news-page-intro">No stories right now. Check back soon.</p> : (
           <ol className="news-list">
             {items.map((item) => (

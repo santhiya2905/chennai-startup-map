@@ -79,6 +79,7 @@ export default function NewsPanel({ onOpenCompany }: { onOpenCompany: (slug: str
       {items && (
         <footer>
           <span>{page * PAGE + 1}–{Math.min(items.length, page * PAGE + PAGE)} of {items.length}</span>
+          <a href="/news#subscribe">Get it weekly</a>
           <a href="/news">All news</a>
           <button onClick={() => setPage((page + 1) % pages)}>{page + 1 < pages ? "Next" : "First"}</button>
         </footer>

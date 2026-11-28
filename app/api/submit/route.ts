@@ -1,5 +1,6 @@
 import { randomUUID } from "node:crypto";
 import { NextResponse } from "next/server";
+import { INBOX } from "@/lib/site";
 
 export const runtime = "nodejs";
 
@@ -71,7 +72,7 @@ export async function POST(request: Request) {
       headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
       body: JSON.stringify({
         from,
-        to: ["shivaani2905@gmail.com"],
+        to: [INBOX],
         reply_to: submission.email,
         subject: `${rules.subject}: ${submission.name.replace(/[\r\n]/g, " ")}`,
         text,
