@@ -1,5 +1,5 @@
 import { allCompanies } from "@/lib/companies";
-import { SITE_NAME, UPDATED_LABEL, absolute, sectorList, sectorPath } from "@/lib/seo";
+import { SITE_NAME, UPDATED_LABEL, absolute, sectorList, sectorPath, incubatorList, incubatorPath } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -20,6 +20,8 @@ export function GET() {
 - Company profiles: ${absolute("/company/{slug}")}
 - [Directory by sector and neighbourhood](${absolute("/startups")})
 - [Startups hiring](${absolute("/hiring")})
+- [Funded startups](${absolute("/funded")}): venture rounds, angel, grants and listed companies
+${incubatorList().map((incubator) => `- [${incubator.title}: ${incubator.count} startups](${absolute(incubatorPath(incubator.slug))})`).join("\n")}
 - [Ecosystem in numbers](${absolute("/insights")}): citable statistics
 - [Chennai startup news](${absolute("/news")}): refreshed every 30 minutes; JSON at ${absolute("/api/news")}
 - [Promote your startup](${absolute("/advertise")}): sponsored slots on the map

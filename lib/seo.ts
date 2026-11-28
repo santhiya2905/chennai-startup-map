@@ -40,6 +40,32 @@ export const SECTOR_INTROS: Record<string, string> = {
   "Social Impact": "Social-impact startups in Chennai build products for rural communities, accessibility and public services.",
 };
 
+/** Incubators with their own hub page. `match` is the value of `incubator` on company records. */
+export const INCUBATORS = [
+  {
+    slug: "iit-madras",
+    name: "IIT Madras",
+    match: "IIT Madras",
+    title: "IIT Madras startups",
+    intro: "IIT Madras runs one of India's biggest startup ecosystems: the IIT Madras Incubation Cell, IITM Pravartak and the Research Park in Taramani. Its startups are mostly deeptech, from rockets and EV batteries to medical devices, AI and industrial hardware.",
+    url: "https://incubation.iitm.ac.in/",
+  },
+  {
+    slug: "ciic-crescent",
+    name: "CIIC (Crescent)",
+    match: "CIIC",
+    title: "CIIC Crescent incubator startups",
+    intro: "The Crescent Innovation & Incubation Council (CIIC) is a not-for-profit technology business incubator at B.S. Abdur Rahman Crescent Institute in Vandalur, Chennai. It backs startups in life sciences, Industry 4.0, and smart and clean mobility.",
+    url: "https://ciic.ventures/",
+  },
+] as const;
+
+export const incubatorPath = (slug: string) => `/incubators/${slug}`;
+export const incubatorOf = (name: string) => INCUBATORS.find((incubator) => incubator.match === name) ?? null;
+export function incubatorList() {
+  return INCUBATORS.map((incubator) => ({ ...incubator, count: allCompanies().filter((company) => company.incubator === incubator.match).length })).filter((incubator) => incubator.count >= 3);
+}
+
 export function getSector(slug: string) {
   return SECTORS.find((sector) => slugifySector(sector.name) === slug) ?? null;
 }
