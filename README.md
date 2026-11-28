@@ -1,6 +1,6 @@
 # Chennai Startup Map
 
-An interactive Next.js directory for Chennai's startup ecosystem, inspired by the interaction model of Bangalore Startup Map.
+An interactive map and directory of Chennai's startup ecosystem. Next.js + MapLibre GL on free OpenFreeMap vector tiles.
 
 ## Run locally
 
@@ -13,13 +13,29 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Data
 
-The checked-in dataset lives at `public/data/startups.csv`. To refresh it from the shared Google Sheet:
+The site ships with a curated dataset built at commit time. Nothing is fetched from Google Sheets at runtime.
+
+| File | What it is |
+| --- | --- |
+| `data/source/startups.csv` | "Startups" tab of the shared sheet |
+| `data/source/cleaning.csv` | "Cleaning results" tab: `1 CLEAN`, `2 FREELANCE-TARGET` (site dead/parked/hijacked, so it's listed without a website link), `3 REMOVE`, `4 NOT CHENNAI` |
+| `data/source/exclusions.csv` | "Exclusions" tab: rows archived after review |
+| `data/curation/decisions.jsonl` | optional per-company keep/remove decisions, sector, clean name, tagline |
+| `data/localities.json` | Chennai neighbourhoods; every company is assigned one from its address text or map pin |
+| `data/startups.json` | **generated**: what the site reads |
+| `data/report.json` | **generated**: what was removed and why, merged duplicates, bad pins |
 
 ```bash
-npm run sync-data
+npm run sync-data   # refresh data/source/startups.csv from the sheet
+npm run data        # rebuild data/startups.json + data/report.json
+npm run logos       # download any missing logos into public/logos, then rebuild
 ```
 
-The map currently supports search, area and sector filters, circular logo clustering, a grid directory, company detail panels, dataset-backed jobs filtering, mobile layouts, and records without coordinates (available through grid/search).
+Logos are self-hosted in `public/logos/` (no hotlinking). Dead or hijacked domains never get a favicon.
+
+## Ad slots
+
+The bottom dock on the map reads `data/ads.json`. To sell a slot, set its `sponsor` to `{ "name", "logo", "url", "until" }` and redeploy; the slot reverts to "available" after `until`. Requests come in through `/submit?type=ad`.
 
 ## Startup submissions
 

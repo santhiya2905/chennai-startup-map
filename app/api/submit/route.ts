@@ -3,7 +3,16 @@ import { NextResponse } from "next/server";
 
 export const runtime = "nodejs";
 
-const MAX_LENGTHS = { name: 120, website: 300, tagline: 200, description: 1200, stage: 40, email: 180, jobs_url: 300 } as const;
+const MAX_LENGTHS = {
+  name: 120, website: 300, tagline: 200, description: 1200, stage: 40, sector: 60, address: 300,
+  email: 180, jobs_url: 300, slot: 40, company_slug: 80,
+} as const;
+
+const KINDS = {
+  new: { subject: "New startup", required: ["name", "website", "tagline", "email"], message: "Company name, website, one-line description and your email are required." },
+  edit: { subject: "Edit suggestion", required: ["name", "description", "email"], message: "Describe the change and add your email." },
+  ad: { subject: "Ad slot request", required: ["name", "website", "email"], message: "Add the company name, website and your email." },
+} as const;
 
 export async function POST(request: Request) {
   try {
@@ -18,18 +27,22 @@ export async function POST(request: Request) {
       return [key, value];
     }));
 
-    if (!submission.name || !submission.website || !submission.tagline || !submission.email) {
-      return NextResponse.json({ error: "Company name, website, one-line description and your email are required." }, { status: 400 });
+    const kind = KINDS[body.kind as keyof typeof KINDS] ? (body.kind as keyof typeof KINDS) : "new";
+    const rules = KINDS[kind];
+    if (rules.required.some((field) => !submission[field])) {
+      return NextResponse.json({ error: rules.message }, { status: 400 });
     }
 
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(submission.email)) {
       return NextResponse.json({ error: "Please enter a valid email address." }, { status: 400 });
     }
-    try {
-      const website = new URL(submission.website);
-      if (!["http:", "https:"].includes(website.protocol)) throw new Error("Invalid website protocol");
-    } catch {
-      return NextResponse.json({ error: "Please enter a valid website URL starting with http:// or https://." }, { status: 400 });
+    if (submission.website) {
+      try {
+        const website = new URL(submission.website);
+        if (!["http:", "https:"].includes(website.protocol)) throw new Error("Invalid website protocol");
+      } catch {
+        return NextResponse.json({ error: "Enter the website as a full address starting with https://." }, { status: 400 });
+      }
     }
 
     const apiKey = process.env.RESEND_API_KEY;
@@ -40,15 +53,16 @@ export async function POST(request: Request) {
     }
 
     const record = { id: randomUUID(), submittedAt: new Date().toISOString(), ...submission };
+    const labels: Record<string, string> = {
+      slot: "Ad slot", name: "Company name", company_slug: "Listing", website: "Website", tagline: "One-line description",
+      sector: "Sector", stage: "Stage", address: "Address / neighbourhood", description: kind === "edit" ? "Requested change" : "Details",
+      jobs_url: "Careers page", email: "Submitter email",
+    };
     const text = [
-      "New company submission — Chennai Startup Map",
-      `Company name: ${submission.name}`,
-      `Website: ${submission.website}`,
-      `One-line description: ${submission.tagline}`,
-      `More details: ${submission.description || "Not provided"}`,
-      `Stage: ${submission.stage || "Not provided"}`,
-      `Submitter email: ${submission.email}`,
-      `Hiring link: ${submission.jobs_url || "Not provided"}`,
+      `${rules.subject} — Chennai Startup Map`,
+      ...Object.entries(labels)
+        .filter(([key]) => submission[key])
+        .map(([key, label]) => key === "company_slug" ? `${label}: /company/${submission[key]}` : `${label}: ${submission[key]}`),
       `Submitted at: ${record.submittedAt}`,
       `Submission ID: ${record.id}`,
     ].join("\n\n");
@@ -59,7 +73,7 @@ export async function POST(request: Request) {
         from,
         to: ["shivaani2905@gmail.com"],
         reply_to: submission.email,
-        subject: `New company submission: ${submission.name.replace(/[\r\n]/g, " ")}`,
+        subject: `${rules.subject}: ${submission.name.replace(/[\r\n]/g, " ")}`,
         text,
       }),
       signal: AbortSignal.timeout(15000),

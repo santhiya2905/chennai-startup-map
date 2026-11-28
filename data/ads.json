@@ -1,0 +1,30 @@
+{
+  "_readme": "Bottom ad dock on the map and the /advertise page. Fill a slot by giving it a sponsor { name, logo, url, until }; leave sponsor null to show it as available. 'until' is an ISO date; once it passes, the slot shows as available again. Set audience.monthlyVisitors once you have real analytics numbers and it shows on /advertise.",
+  "contact": "/advertise",
+  "price": "₹500 / month",
+  "slots": [
+    {
+      "id": "slot-1",
+      "sponsor": null
+    },
+    {
+      "id": "slot-2",
+      "sponsor": null
+    },
+    {
+      "id": "slot-3",
+      "sponsor": null
+    },
+    {
+      "id": "slot-4",
+      "sponsor": null
+    },
+    {
+      "id": "slot-5",
+      "sponsor": null
+    }
+  ],
+  "audience": {
+    "monthlyVisitors": null
+  }
+}
