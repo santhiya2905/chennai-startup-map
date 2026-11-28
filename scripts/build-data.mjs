@@ -27,8 +27,9 @@ export const SECTORS = [
 const BBOX = { minLat: 12.6, maxLat: 13.35, minLng: 79.8, maxLng: 80.36 };
 const MAX_LOCALITY_KM = 4.5;
 
-// Until every row has a curation decision, uncurated rows are shown with rule-based normalisation.
-const INCLUDE_UNCURATED = process.env.INCLUDE_UNCURATED !== "0";
+// New sheet rows stay hidden until they get a decision in data/curation/decisions.jsonl.
+// INCLUDE_UNCURATED=1 shows them with rule-based normalisation (useful before curation exists).
+const INCLUDE_UNCURATED = process.env.INCLUDE_UNCURATED === "1";
 
 const SECTOR_RULES = [
   ["Space & Defence", /space|satellite|rocket|defen[cs]e|aerospace/i],
@@ -64,7 +65,7 @@ function fallbackDecision(row, rawName) {
     .replace(/\b(limited|ltd\.?|llp)\b\.?/gi, "")
     .replace(/\s{2,}/g, " ").trim()
     .replace(/^(.)/, (c) => c.toUpperCase());
-  const description = clean(row["What they do"]);
+  const description = publicDescription(row["What they do"]);
   return {
     verdict: "keep", name, sector,
     tags: [clean(row.Sector).toLowerCase()].filter((tag) => tag && tag.length < 28),
@@ -81,10 +82,21 @@ const slugify = (value) =>
   value.toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/&/g, " and ")
     .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 60) || "company";
 
+const ENTITIES = { "&amp;": "&", "&lt;": "<", "&gt;": ">", "&quot;": '"', "&#39;": "'", "&apos;": "'", "&nbsp;": " " };
+
 const clean = (value) => {
-  const text = (value ?? "").replace(/\s+/g, " ").trim();
+  const text = (value ?? "").replace(/&(amp|lt|gt|quot|apos|nbsp|#39);/g, (entity) => ENTITIES[entity]).replace(/\\"/g, '"').replace(/\s+/g, " ").trim();
   return /^#(REF|N\/A|VALUE|ERROR)!?/i.test(text) ? "" : text;
 };
+
+// The sheet's "What they do" column mixes public descriptions with researchers' verification notes.
+const RESEARCH_NOTE = /\b(unverified|verified|verify|legal[- ]entity|legal cin|cin\b|u\d{5}[a-z]{2}\d{4}|roc\b|mca\b|registry|tofler|zauba|corporatedir|ynos|secondary (source|business|directory)|first-party|directory (listing|describes)|per a company|own site describes|own-site|not deep-checked|user[- ]fit|as of \d{1,2} \w+ 20\d\d|\(\w+ 20\d\d\)$)/i;
+
+function publicDescription(value) {
+  const sentences = clean(value).split(/(?<=[.;!?])\s+/);
+  const kept = sentences.filter((sentence) => !RESEARCH_NOTE.test(sentence));
+  return kept.join(" ").replace(/\s*[;,]\s*$/, "").trim();
+}
 
 const firstUrl = (value) => {
   const match = clean(value).match(/https?:\/\/[^\s;,|)"']+/i)?.[0]?.replace(/[.]+$/, "") ?? "";
@@ -233,6 +245,10 @@ function main() {
       report.uncurated.push(rawName);
       if (decisions.size > 0 && !INCLUDE_UNCURATED) continue;
       decision = fallbackDecision(row, rawName);
+    } else if (decision.verdict === "keep") {
+      // Kept by a rule rather than a reviewer: fill whatever the decision left out.
+      const fallback = fallbackDecision(row, rawName);
+      decision = { ...fallback, ...Object.fromEntries(Object.entries(decision).filter(([, value]) => value !== "" && value != null && !(Array.isArray(value) && value.length === 0))) };
     }
     if (decision.verdict === "remove") {
       (report.removed[decision.reason_code || "other"] ??= []).push({ name: rawName, reason: decision.reason });
@@ -271,7 +287,7 @@ function main() {
       name,
       legalName: rawName !== name ? rawName : "",
       tagline: clean(decision.tagline),
-      description: clean(row["What they do"]),
+      description: publicDescription(row["What they do"]),
       sector: decision.sector,
       tags: (decision.tags ?? []).map((tag) => String(tag).toLowerCase().trim()).filter(Boolean).slice(0, 3),
       area: resolveArea(localities, clean(row.Area), lat, lng),
@@ -326,8 +342,8 @@ function main() {
   console.log(`With pins: ${companies.filter((c) => c.lat != null).length}. With logos: ${companies.filter((c) => c.logo).length}.`);
   if (report.uncurated.length) {
     console.log(INCLUDE_UNCURATED || decisions.size === 0
-      ? "Uncurated rows are included with rule-based normalisation (set INCLUDE_UNCURATED=0 to hide them)."
-      : "Uncurated rows are excluded until they get a decision in data/curation/decisions.jsonl.");
+      ? "Uncurated rows are included with rule-based normalisation."
+      : "Uncurated rows are hidden until they get a decision in data/curation/decisions.jsonl (or run with INCLUDE_UNCURATED=1).");
   }
 }
 
