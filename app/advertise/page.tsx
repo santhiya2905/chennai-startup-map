@@ -40,7 +40,7 @@ export default async function AdvertisePage({ searchParams }: Props) {
     { value: String(sectorList().length), label: "sectors, from SaaS to space" },
     { value: String(areaList().length), label: "neighbourhoods mapped" },
     { value: companies.filter((company) => company.funded).length.toLocaleString("en-IN"), label: "funded startups" },
-    { value: "₹500", label: "a month per slot, no lock-in" },
+    { value: "₹500", label: ads.offerLabel ? `a month at launch, normally ${ads.listPrice.replace(/\s*\/.*$/, "")}` : "a month per slot, no lock-in" },
   ].slice(0, 6);
 
   const initialSlot = typeof params.slot === "string" && slots.some((slot) => slot.id === params.slot && !slot.taken)
@@ -62,7 +62,7 @@ export default async function AdvertisePage({ searchParams }: Props) {
           <h1>Get seen by the people building Chennai&rsquo;s startups.</h1>
           <p className="ad-lede">
             Founders scouting the ecosystem, engineers looking for their next job, and investors mapping deal flow all start here.
-            Put your logo where they look, for ₹500 a month.
+            Put your logo where they look, for ₹500 a month{ads.offerLabel ? ` (launch price; normally ${ads.listPrice.replace(/\s*\/.*$/, "")})` : ""}.
           </p>
 
           <dl className="ad-stats">
@@ -97,7 +97,7 @@ export default async function AdvertisePage({ searchParams }: Props) {
         </section>
 
         <aside className="ad-side">
-          <AdvertiseForm slots={slots} initialSlot={initialSlot} price={ads.price} openCount={open} />
+          <AdvertiseForm slots={slots} initialSlot={initialSlot} price={ads.price} listPrice={ads.offerLabel ? ads.listPrice : ""} offerLabel={ads.offerLabel ?? ""} openCount={open} />
         </aside>
       </div>
     </main>

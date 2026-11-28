@@ -4,7 +4,8 @@ import { notFound } from "next/navigation";
 import CompanyLogo from "@/components/company-logo";
 import { allCompanies, getCompany, relatedCompanies } from "@/lib/companies";
 import { SITE_URL } from "@/lib/site";
-import { isIndexable } from "@/lib/seo";
+import { Breadcrumbs, SiteFooter, SiteHeader } from "@/components/site-chrome";
+import { areaPath, breadcrumbLd, companySummary, isIndexable, jsonLdScript, sectorPath } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -41,6 +42,11 @@ export default async function CompanyPage({ params }: Params) {
     ["Incubator", company.incubator],
   ].filter(([, value]) => value);
 
+  const crumbs = [
+    { name: "Chennai Startup Map", path: "/" },
+    { name: `${company.sector} startups`, path: sectorPath(company.sector) },
+    { name: company.name, path: `/company/${company.slug}` },
+  ];
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -56,23 +62,19 @@ export default async function CompanyPage({ params }: Params) {
 
   return (
     <main className="profile-page">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
-      <nav className="profile-nav">
-        <Link href="/" className="brand">
-          <span className="brand-mark" aria-hidden="true">C</span>
-          <span className="brand-copy"><b>Chennai</b><em> Startup Map</em></span>
-        </Link>
-        <Link href="/submit" className="submit-button">Add a company <span aria-hidden="true">↗</span></Link>
-      </nav>
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLdScript([jsonLd, breadcrumbLd(crumbs)])} />
+      <SiteHeader />
 
       <div className="profile">
+        <div className="profile-crumbs"><Breadcrumbs items={crumbs} /></div>
         <article className="profile-main">
           <CompanyLogo name={company.name} logo={company.logo} />
-          <p className="eyebrow">{company.sector}</p>
+          <p className="eyebrow"><Link href={sectorPath(company.sector)}>{company.sector}</Link></p>
           <h1>{company.name}</h1>
-          <p className="panel-location">⌖ {company.area}, Chennai{company.legalName && <> · {company.legalName}</>}</p>
+          <p className="panel-location">⌖ <Link href={areaPath(company.area)}>{company.area}</Link>, Chennai{company.legalName && <> · {company.legalName}</>}</p>
           {company.tagline && <p className="panel-tagline">{company.tagline}</p>}
           {company.description && company.description !== company.tagline && <p className="panel-description">{company.description}</p>}
+          <p className="profile-summary">{companySummary(company)}</p>
           {company.hiringNote && <p className="panel-hiring"><b>Hiring</b> {company.hiringNote}</p>}
           <div className="panel-links">
             {company.website && <a href={company.website} target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a>}
@@ -112,6 +114,7 @@ export default async function CompanyPage({ params }: Params) {
           )}
         </aside>
       </div>
+      <SiteFooter />
     </main>
   );
 }

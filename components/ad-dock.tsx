@@ -9,7 +9,7 @@ export type AdSlot = {
 
 const DISMISS_KEY = "csm-ad-dock-dismissed";
 
-export default function AdDock({ slots, contact, price }: { slots: AdSlot[]; contact: string; price: string }) {
+export default function AdDock({ slots, contact, price, listPrice, offerLabel }: { slots: AdSlot[]; contact: string; price: string; listPrice?: string; offerLabel?: string }) {
   const [hidden, setHidden] = useState(true);
   useEffect(() => setHidden(sessionStorage.getItem(DISMISS_KEY) === "1"), []);
   if (hidden || slots.length === 0) return null;
@@ -26,7 +26,7 @@ export default function AdDock({ slots, contact, price }: { slots: AdSlot[]; con
         ) : (
           <a key={slot.id} className="ad-slot ad-slot-open" href={`${contact}?slot=${slot.id}`}>
             <span>Your startup here</span>
-            <b>{price}</b>
+            <b>{offerLabel && listPrice && <s>{listPrice.replace(/\s*\/.*$/, "")}</s>}{price}</b>
           </a>
         );
       })}

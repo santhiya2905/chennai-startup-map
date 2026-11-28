@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Explorer from "@/components/explorer";
+import { SiteFooter } from "@/components/site-chrome";
 import type { AdSlot } from "@/components/ad-dock";
 import ads from "@/data/ads.json";
 import { datasetStats, summaries } from "@/lib/companies";
@@ -37,7 +38,8 @@ export default function Home() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLdScript(jsonLd)} />
       <h1 className="sr-only">{SITE_NAME}: {stats.total.toLocaleString("en-IN")} startups in Chennai</h1>
-      <Explorer companies={summaries()} stats={stats} ads={{ slots: ads.slots as AdSlot[], contact: ads.contact, price: ads.price }} />
+      <SiteFooter hidden />
+      <Explorer companies={summaries()} stats={stats} ads={{ slots: ads.slots as AdSlot[], contact: ads.contact, price: ads.price, listPrice: ads.listPrice, offerLabel: ads.offerLabel }} />
     </>
   );
 }

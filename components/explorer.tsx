@@ -27,7 +27,7 @@ const FLAGS = [
 type Props = {
   companies: CompanySummary[];
   stats: { total: number; mapped: number; areas: number };
-  ads: { slots: AdSlot[]; contact: string; price: string };
+  ads: { slots: AdSlot[]; contact: string; price: string; listPrice?: string; offerLabel?: string };
 };
 
 export default function Explorer({ companies, stats, ads }: Props) {
@@ -58,6 +58,12 @@ export default function Explorer({ companies, stats, ads }: Props) {
       .map((item) => item.company);
   }, [companies, index, query]);
   const results = useMemo(() => searched.filter((company) => matchesFilters(company, filters)), [searched, filters]);
+  const [sort, setSort] = useState<"notable" | "newest" | "az">("notable");
+  const sorted = useMemo(() => {
+    if (sort === "az") return [...results].sort((a, b) => a.name.localeCompare(b.name));
+    if (sort === "newest") return [...results].sort((a, b) => (b.founded ?? 0) - (a.founded ?? 0) || b.rank - a.rank);
+    return results;
+  }, [results, sort]);
   const mappedCount = useMemo(() => results.filter((company) => company.lat != null).length, [results]);
   const inView = useMemo(() => {
     if (!bounds) return null;
@@ -236,58 +242,75 @@ export default function Explorer({ companies, stats, ads }: Props) {
             </div>
             <Link className="by-pill" href="/creators">by S &amp; Y</Link>
           </div>
-          <AdDock slots={ads.slots} contact={ads.contact} price={ads.price} />
+          <AdDock slots={ads.slots} contact={ads.contact} price={ads.price} listPrice={ads.listPrice} offerLabel={ads.offerLabel} />
           {!panelOpen && <NewsPanel onOpenCompany={openCompany} />}
           {results.length === 0 && <EmptyState onClear={() => update(EMPTY_FILTERS)} />}
         </section>
       ) : (
         <section className="directory-view">
-          <div className="directory-heading">
-            <div>
-              <p className="eyebrow">The directory</p>
-              <h1>{formatCount(stats.total)} startups building from Chennai.</h1>
-            </div>
-            <p>
-              {results.length === stats.total
-                ? "SaaS, deeptech, IIT Madras spinouts and everything between. Every listing is checked by hand."
-                : <><b>{formatCount(results.length)}</b> match your search and filters.</>}
-            </p>
-          </div>
-          {results.length === 0 ? <EmptyState onClear={() => update(EMPTY_FILTERS)} /> : (
-            <>
-              <div className="startup-grid">
-                {results.slice(0, visible).map((company) => (
-                  <a
-                    key={company.slug}
-                    href={`/company/${company.slug}`}
-                    className={`startup-card ${company.slug === selectedSlug ? "is-active" : ""}`}
-                    onClick={(event) => {
-                      if (event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;
-                      event.preventDefault();
-                      openCompany(company.slug);
-                    }}
-                  >
-                    <CompanyLogo name={company.name} logo={company.logo} />
-                    <div className="card-copy">
-                      <h2>{company.name}</h2>
-                      <p>{company.blurb || company.sector}</p>
-                    </div>
-                    <div className="card-meta">
-                      <span>{company.sector}</span>
-                      <span>{company.area}</span>
-                      {company.hiring && <span className="is-hiring">Hiring</span>}
-                    </div>
-                    <span className="card-arrow" aria-hidden="true">↗</span>
-                  </a>
-                ))}
+          <div className="dir-wrap">
+            <header className="dir-head">
+              <div>
+                <h1>{results.length === stats.total ? `${formatCount(stats.total)} Chennai startups` : `${formatCount(results.length)} of ${formatCount(stats.total)} startups`}</h1>
+                <p>Every listing checked by hand. Open one for details, or switch to the map to explore by location.</p>
               </div>
-              {visible < results.length && (
-                <button className="load-more" onClick={() => setVisible((count) => count + PAGE)}>
-                  Show more startups ({formatCount(results.length - visible)} left)
-                </button>
-              )}
-            </>
-          )}
+              <label className="dir-sort">
+                <span>Sort</span>
+                <select value={sort} onChange={(event) => setSort(event.target.value as typeof sort)}>
+                  <option value="notable">Notable first</option>
+                  <option value="newest">Newest first</option>
+                  <option value="az">A–Z</option>
+                </select>
+              </label>
+            </header>
+            <div className="dir-chips" role="group" aria-label="Sector">
+              <button className={!filters.sector ? "is-on" : ""} onClick={() => update({ sector: "" })}>All</button>
+              {SECTORS.filter(({ name }) => sectorCounts.get(name) || filters.sector === name)
+                .sort((a, b) => (sectorCounts.get(b.name) ?? 0) - (sectorCounts.get(a.name) ?? 0))
+                .map(({ name, color }) => (
+                  <button key={name} className={filters.sector === name ? "is-on" : ""} style={{ "--dot": color } as React.CSSProperties} onClick={() => update({ sector: filters.sector === name ? "" : name })}>
+                    <i />{name}<span>{formatCount(sectorCounts.get(name) ?? 0)}</span>
+                  </button>
+                ))}
+            </div>
+            {sorted.length === 0 ? <EmptyState onClear={() => update(EMPTY_FILTERS)} /> : (
+              <>
+                <div className="dir-grid">
+                  {sorted.slice(0, visible).map((company) => (
+                    <a
+                      key={company.slug}
+                      href={`/company/${company.slug}`}
+                      className={`dir-card ${company.slug === selectedSlug ? "is-active" : ""}`}
+                      onClick={(event) => {
+                        if (event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;
+                        event.preventDefault();
+                        openCompany(company.slug);
+                      }}
+                    >
+                      <div className="dir-card-top">
+                        <CompanyLogo name={company.name} logo={company.logo} />
+                        <div>
+                          <h2>{company.name}</h2>
+                          <p><i style={{ background: sectorColor(company.sector) }} />{company.sector}</p>
+                        </div>
+                      </div>
+                      {company.blurb && <p className="dir-card-blurb">{company.blurb}</p>}
+                      <div className="dir-card-foot">
+                        <span>⌖ {company.area}</span>
+                        {company.hiring && <b className="is-hiring">Hiring</b>}
+                        {company.funded && <b>Funded</b>}
+                      </div>
+                    </a>
+                  ))}
+                </div>
+                {visible < sorted.length && (
+                  <button className="load-more" onClick={() => setVisible((count) => count + PAGE)}>
+                    Show {formatCount(Math.min(PAGE, sorted.length - visible))} more
+                  </button>
+                )}
+              </>
+            )}
+          </div>
         </section>
       )}
 
