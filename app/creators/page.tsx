@@ -12,7 +12,7 @@ const creators = [
     initial: "S",
     color: "#9665bd",
     linkedin: "https://www.linkedin.com/in/santhiya-kj",
-    photo: "https://media.licdn.com/dms/image/v2/D5603AQEM_q_xvJS8gA/profile-displayphoto-crop_800_800/B56ZffI5PPHUAI-/0/1751795341954?e=1792627200&v=beta&t=Y1taFuA0xpsjptaqfuqFeFRS3NI4Dybia0p1UeVY0Q8",
+    photo: "/creators/santhiya.jpg",
     bio: "Building at the intersection of community and tech. Co-created Chennai Startup Map to surface the builders shaping Chennai's future.",
   },
   {
